@@ -8,7 +8,6 @@ Welcome to the **RadaeePDF SDK** documentation for Windows (UWP).
 |---------|-------------|
 | [Classes](index_classes) | All classes in the SDK |
 | [Namespaces](index_namespaces) | Namespace structure |
-| [Files](index_files) | Source file documentation |
 
 ## 🔧 Main Components
 
@@ -34,10 +33,10 @@ Welcome to the **RadaeePDF SDK** documentation for Windows (UWP).
 
 | Namespace | Description |
 |-----------|-------------|
-| `RDDLib::pdf` | Core PDF classes and operations |
-| `RDDLib::pdfv` | PDF Viewer internal components |
-| `RDDLib::reader` | High-level reader interfaces |
-| `com::radaee::master` | Application-level reader implementations |
+| `RDDLib.pdf` | Core PDF classes and operations |
+| `RDDLib.pdfv` | PDF Viewer internal components |
+| `RDDLib.reader` | High-level reader interfaces |
+| `com.radaee.master` | Application-level reader implementations |
 | `RDPDFReader` | UWP Reader UI components |
 
 ## 📖 Getting Started
@@ -49,4 +48,4 @@ Welcome to the **RadaeePDF SDK** documentation for Windows (UWP).
 
 ---
 
-*Generated with Doxygen and doxybook2*
+*Generated for RadaeePDF Windows SDK*
