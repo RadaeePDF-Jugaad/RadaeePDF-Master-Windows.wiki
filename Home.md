@@ -1,56 +1,52 @@
 # RadaeePDF SDK - Windows Documentation
 
-Welcome to the RadaeePDF SDK for Windows documentation.
+Welcome to the **RadaeePDF SDK** documentation for Windows (UWP).
 
-## Overview
+## 📚 Quick Navigation
 
-This documentation covers the RadaeePDF SDK for Windows (UWP), including:
+| Section | Description |
+|---------|-------------|
+| [Classes](index_classes) | All classes in the SDK |
+| [Namespaces](index_namespaces) | Namespace structure |
+| [Files](index_files) | Source file documentation |
 
-- **RDDLib** - Core C++ library for PDF and DOCX rendering
-- **RDPDFMaster** - UWP application with PDF reader capabilities
+## 🔧 Main Components
 
-## Namespaces
+### Core PDF Classes
+- [PDFDoc](RDDLib.pdf.sealed) - Main class for PDF Document operations (sealed)
+- [PDFPage](RDDLib.pdf.sealed) - PDF Page handling
+- [PDFGlobal](com.radaee.master.PDFGlobal) - Global SDK settings
 
-### Core PDF Library
-- [RDDLib::pdf::sealed](RDDLib::pdf::sealed) - Main PDF Document and Page classes
-- [RDDLib::comm::RDRect](RDDLib::comm::RDRect) - Rectangle structure
-- [RDDLib::comm::RDPoint](RDDLib::comm::RDPoint) - Point structure
+### View Components
+- [CRDVLayout](RDDLib.pdfv.CRDVLayout) - Layout manager for PDF viewing
+- [CRDVPage](RDDLib.pdfv.CRDVPage) - PDF Page view implementation
+- [PDFPagesView](RDPDFReader.PDFPagesView) - UWP PDF view control
 
-### PDF Viewer Components
-- [RDDLib::pdfv::CRDVLayout](RDDLib::pdfv::CRDVLayout) - PDF Layout manager
-- [RDDLib::pdfv::CRDVPage](RDDLib::pdfv::CRDVPage) - PDF Page viewer
-- [RDDLib::pdfv::CRDVFinder](RDDLib::pdfv::CRDVFinder) - Text search
+### Annotation UI
+- [MenuAnnot](RDPDFReader.annotui.MenuAnnot) - Annotation context menu
+- [DlgMarkup](RDPDFReader.annotui.DlgMarkup) - Annotation properties dialog
 
-### DOCX Viewer Components
-- [RDDLib::docx::sealed](RDDLib::docx::sealed) - DOCX Document class
-- [RDDLib::docxv::CRDVLayout](RDDLib::docxv::CRDVLayout) - DOCX Layout manager
+### Utilities
+- [CommonUtil](RDPDFMaster.util.CommonUtil) - Common utility functions
+- [PDFStreamWrap](RDDLib.util.PDFStreamWrap) - Stream wrapper utilities
 
-### Reader Interfaces
-- [RDDLib::reader::sealed](RDDLib::reader::sealed) - Reader implementation
-- [RDDLib::reader::IPDFViewListener](RDDLib::reader::IPDFViewListener) - PDF View listener
-- [RDDLib::reader::IDOCXViewListener](RDDLib::reader::IDOCXViewListener) - DOCX View listener
+## 📦 Namespaces
 
-### Application Classes
-- [com::radaee::master::PDFReader](com::radaee::master::PDFReader) - PDF Reader implementation
-- [com::radaee::master::DOCXReader](com::radaee::master::DOCXReader) - DOCX Reader implementation
-- [RDPDFReader::PDFReaderPage](RDPDFReader::PDFReaderPage) - Reader page control
+| Namespace | Description |
+|-----------|-------------|
+| `RDDLib::pdf` | Core PDF classes and operations |
+| `RDDLib::pdfv` | PDF Viewer internal components |
+| `RDDLib::reader` | High-level reader interfaces |
+| `com::radaee::master` | Application-level reader implementations |
+| `RDPDFReader` | UWP Reader UI components |
 
-### UI Components
-- [RDPDFReader::annotui::MenuAnnot](RDPDFReader::annotui::MenuAnnot) - Annotation menu
-- [RDPDFReader::annotui::PopSearch](RDPDFReader::annotui::PopSearch) - Search popup
-- [RDPDFSetting::ui::SettingsControl](RDPDFSetting::ui::SettingsControl) - Settings panel
+## 📖 Getting Started
 
-## Full API Reference
+1. Initialize the SDK with your license key.
+2. Use `PDFDoc.Open()` to load a PDF file.
+3. Attach the document to a `CRDVLayout` for rendering.
+4. Implement `IPDFViewListener` to handle user interactions and rendering events.
 
-For a complete API reference in a single file, see [api.md](api).
+---
 
-## Getting Started
-
-1. Add the RDDLib library to your UWP project
-2. Initialize the PDF SDK with your license
-3. Use `PDFDoc` to open documents
-4. Use the viewer components to display pages
-
-## License
-
-This SDK requires a valid RadaeePDF license. Contact RadaeePDF for licensing information.
+*Generated with Doxygen and doxybook2*
