@@ -15,11 +15,11 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DlgPoptext](classRDPDFReader.annotui.DlgPoptext#function-dlgpoptext)**() |
-| void | **[setLabel](classRDPDFReader.annotui.DlgPoptext#function-setlabel)**(String sval) |
-| void | **[setPopup](classRDPDFReader.annotui.DlgPoptext#function-setpopup)**(String sval) |
-| String | **[getLabel](classRDPDFReader.annotui.DlgPoptext#function-getlabel)**() |
-| String | **[getPopup](classRDPDFReader.annotui.DlgPoptext#function-getpopup)**() |
+| | **[DlgPoptext](RDPDFReader.annotui.DlgPoptext#function-dlgpoptext)**() |
+| void | **[setLabel](RDPDFReader.annotui.DlgPoptext#function-setlabel)**(String sval) |
+| void | **[setPopup](RDPDFReader.annotui.DlgPoptext#function-setpopup)**(String sval) |
+| String | **[getLabel](RDPDFReader.annotui.DlgPoptext#function-getlabel)**() |
+| String | **[getPopup](RDPDFReader.annotui.DlgPoptext#function-getpopup)**() |
 
 ## Public Functions Documentation
 
@@ -64,4 +64,4 @@ String getPopup()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

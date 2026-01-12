@@ -16,10 +16,10 @@ title: PDF_RECT
 
 |                | Name           |
 | -------------- | -------------- |
-| float | **[left](structPDF__RECT#variable-left)**  |
-| float | **[top](structPDF__RECT#variable-top)**  |
-| float | **[right](structPDF__RECT#variable-right)**  |
-| float | **[bottom](structPDF__RECT#variable-bottom)**  |
+| float | **[left](PDF_RECT#variable-left)**  |
+| float | **[top](PDF_RECT#variable-top)**  |
+| float | **[right](PDF_RECT#variable-right)**  |
+| float | **[bottom](PDF_RECT#variable-bottom)**  |
 
 ## Public Attributes Documentation
 
@@ -53,4 +53,4 @@ float bottom;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

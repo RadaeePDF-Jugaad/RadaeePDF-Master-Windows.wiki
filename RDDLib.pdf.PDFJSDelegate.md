@@ -16,11 +16,11 @@ title: RDDLib.pdf.PDFJSDelegate
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[OnConsole](interfaceRDDLib.pdf.PDFJSDelegate#function-onconsole)**(int cmd, String ^ para)<br>Console command.  |
-| int | **[OnAlert](interfaceRDDLib.pdf.PDFJSDelegate#function-onalert)**(int btn, String ^ msg, String ^ title)<br>Show a alert dialog on screen.  |
-| bool | **[OnDocClose](interfaceRDDLib.pdf.PDFJSDelegate#function-ondocclose)**()<br>Callback when document closed.  |
-| String | **[OnTmpFile](interfaceRDDLib.pdf.PDFJSDelegate#function-ontmpfile)**()<br>Generate a tmp file name that JS needed in background.  |
-| void | **[OnUncaughtException](interfaceRDDLib.pdf.PDFJSDelegate#function-onuncaughtexception)**(int code, String^ msg)<br>Callback when an Uncaught exception appears.  |
+| void | **[OnConsole](RDDLib.pdf.PDFJSDelegate#function-onconsole)**(int cmd, String ^ para)<br>Console command.  |
+| int | **[OnAlert](RDDLib.pdf.PDFJSDelegate#function-onalert)**(int btn, String ^ msg, String ^ title)<br>Show a alert dialog on screen.  |
+| bool | **[OnDocClose](RDDLib.pdf.PDFJSDelegate#function-ondocclose)**()<br>Callback when document closed.  |
+| String | **[OnTmpFile](RDDLib.pdf.PDFJSDelegate#function-ontmpfile)**()<br>Generate a tmp file name that JS needed in background.  |
+| void | **[OnUncaughtException](RDDLib.pdf.PDFJSDelegate#function-onuncaughtexception)**(int code, String^ msg)<br>Callback when an Uncaught exception appears.  |
 
 ## Public Functions Documentation
 
@@ -101,4 +101,4 @@ Callback when an Uncaught exception appears.
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

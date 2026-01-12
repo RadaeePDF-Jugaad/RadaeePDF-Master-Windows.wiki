@@ -16,16 +16,16 @@ title: RDDLib.docxv.IVCallback
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual void | **[vpDrawSelRect](interfaceRDDLib.docxv.IVCallback#function-vpdrawselrect)**(double left, double top, double right, double bottom) =0 |
-| virtual void | **[vpDrawMarkRect](interfaceRDDLib.docxv.IVCallback#function-vpdrawmarkrect)**(double left, double top, double right, double bottom) =0 |
-| virtual void | **[vpOnFound](interfaceRDDLib.docxv.IVCallback#function-vponfound)**(bool found) =0 |
-| virtual CoreDispatcher | **[vpGetDisp](interfaceRDDLib.docxv.IVCallback#function-vpgetdisp)**() =0 |
-| virtual void | **[vpShowBlock](interfaceRDDLib.docxv.IVCallback#function-vpshowblock)**(Image^ img, double x, double y, double w, double h) =0 |
-| virtual void | **[vpRemoveBlock](interfaceRDDLib.docxv.IVCallback#function-vpremoveblock)**(Image^ img) =0 |
-| virtual void | **[vpShowPNO](interfaceRDDLib.docxv.IVCallback#function-vpshowpno)**(TextBlock^ txt, double left, double top, double right, double bottom) =0 |
-| virtual void | **[vpRemovePNO](interfaceRDDLib.docxv.IVCallback#function-vpremovepno)**(TextBlock^ txt) =0 |
-| virtual void | **[vpDetachBmp](interfaceRDDLib.docxv.IVCallback#function-vpdetachbmp)**(WriteableBitmap^ bmp) =0 |
-| virtual void | **[vpAttachBmp](interfaceRDDLib.docxv.IVCallback#function-vpattachbmp)**(WriteableBitmap^ bmp, const Array< byte >^ arr) =0 |
+| virtual void | **[vpDrawSelRect](RDDLib.docxv.IVCallback#function-vpdrawselrect)**(double left, double top, double right, double bottom) =0 |
+| virtual void | **[vpDrawMarkRect](RDDLib.docxv.IVCallback#function-vpdrawmarkrect)**(double left, double top, double right, double bottom) =0 |
+| virtual void | **[vpOnFound](RDDLib.docxv.IVCallback#function-vponfound)**(bool found) =0 |
+| virtual CoreDispatcher | **[vpGetDisp](RDDLib.docxv.IVCallback#function-vpgetdisp)**() =0 |
+| virtual void | **[vpShowBlock](RDDLib.docxv.IVCallback#function-vpshowblock)**(Image^ img, double x, double y, double w, double h) =0 |
+| virtual void | **[vpRemoveBlock](RDDLib.docxv.IVCallback#function-vpremoveblock)**(Image^ img) =0 |
+| virtual void | **[vpShowPNO](RDDLib.docxv.IVCallback#function-vpshowpno)**(TextBlock^ txt, double left, double top, double right, double bottom) =0 |
+| virtual void | **[vpRemovePNO](RDDLib.docxv.IVCallback#function-vpremovepno)**(TextBlock^ txt) =0 |
+| virtual void | **[vpDetachBmp](RDDLib.docxv.IVCallback#function-vpdetachbmp)**(WriteableBitmap^ bmp) =0 |
+| virtual void | **[vpAttachBmp](RDDLib.docxv.IVCallback#function-vpattachbmp)**(WriteableBitmap^ bmp, const Array< byte >^ arr) =0 |
 
 ## Public Functions Documentation
 
@@ -134,4 +134,4 @@ virtual void vpAttachBmp(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

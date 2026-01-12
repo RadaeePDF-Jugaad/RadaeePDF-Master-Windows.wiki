@@ -16,17 +16,17 @@ title: RDDLib.docxv.CRDEvent
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDEvent](classRDDLib.docxv.CRDEvent#function-crdevent)**() |
-| | **[~CRDEvent](classRDDLib.docxv.CRDEvent#function-~crdevent)**() |
-| void | **[reset](classRDDLib.docxv.CRDEvent#function-reset)**() |
-| void | **[notify](classRDDLib.docxv.CRDEvent#function-notify)**() |
-| void | **[wait](classRDDLib.docxv.CRDEvent#function-wait)**() |
+| | **[CRDEvent](RDDLib.docxv.CRDEvent#function-crdevent)**() |
+| | **[~CRDEvent](RDDLib.docxv.CRDEvent#function-~crdevent)**() |
+| void | **[reset](RDDLib.docxv.CRDEvent#function-reset)**() |
+| void | **[notify](RDDLib.docxv.CRDEvent#function-notify)**() |
+| void | **[wait](RDDLib.docxv.CRDEvent#function-wait)**() |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| HANDLE | **[m_event](classRDDLib.docxv.CRDEvent#variable-m-event)**  |
+| HANDLE | **[m_event](RDDLib.docxv.CRDEvent#variable-m-event)**  |
 
 ## Public Functions Documentation
 
@@ -76,4 +76,4 @@ HANDLE m_event;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

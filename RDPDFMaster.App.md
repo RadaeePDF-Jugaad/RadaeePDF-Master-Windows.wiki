@@ -16,20 +16,20 @@ Inherits from Application
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[App](classRDPDFMaster.App#function-app)**()<br>Initializes the singleton application object.  |
-| void | **[SetPage](RDPDFReader.PDFReaderPage) page) |
+| | **[App](RDPDFMaster.App#function-app)**()<br>Initializes the singleton application object.  |
+| void | **[SetPage](RDPDFMaster.App#function-setpage)**([RDPDFReader.PDFReaderPage](RDPDFReader.PDFReaderPage) page) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override void | **[OnLaunched](classRDPDFMaster.App#function-onlaunched)**(LaunchActivatedEventArgs e)<br>Invoked when the application is launched normally by the end user.  |
+| override void | **[OnLaunched](RDPDFMaster.App#function-onlaunched)**(LaunchActivatedEventArgs e)<br>Invoked when the application is launched normally by the end user.  |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [RDPDFReader.PDFReaderPage](RDPDFReader.PDFReaderPage) | **[mReaderPage](classRDPDFMaster.App#variable-mreaderpage)**  |
+| [RDPDFReader.PDFReaderPage](RDPDFReader.PDFReaderPage) | **[mReaderPage](RDPDFMaster.App#variable-mreaderpage)**  |
 
 ## Public Functions Documentation
 
@@ -84,4 +84,4 @@ static RDPDFReader.PDFReaderPage mReaderPage = null;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

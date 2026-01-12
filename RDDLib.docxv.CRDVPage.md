@@ -16,58 +16,58 @@ title: RDDLib.docxv.CRDVPage
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[free_blks](classRDDLib.docxv.CRDVPage#function-free-blks)**() |
-| void | **[free_blks_zoom](classRDDLib.docxv.CRDVPage#function-free-blks-zoom)**() |
-| | **[CRDVPage](classRDDLib.docxv.CRDVPage#function-crdvpage)**() |
-| void | **[init](classRDDLib.docxv.CRDVPage#function-init)**(DOCXDoc ^ doc, int pageno) |
-| void | **[ui_layout](classRDDLib.docxv.CRDVPage#function-ui-layout)**(double x, double y, double scale) |
-| void | **[ui_alloc](classRDDLib.docxv.CRDVPage#function-ui-alloc)**() |
-| void | **[ui_set_dirty](classRDDLib.docxv.CRDVPage#function-ui-set-dirty)**() |
-| void | **[ui_draw_pno](RDDLib.docxv.IVCallback)^ canvas) |
-| void | **[ui_end_pno](RDDLib.docxv.IVCallback)^ canvas) |
-| void | **[ui_draw](RDDLib.docxv.CRDVThread) & thread, int orgx, int orgy, int w, int h) |
-| void | **[ui_reset](RDDLib.docxv.CRDVThread) & thread) |
-| void | **[ui_end](RDDLib.docxv.CRDVThread) & thread) |
-| void | **[ui_end_zoom](RDDLib.docxv.CRDVThread) & thread) |
-| void | **[ui_zoom_start](RDDLib.docxv.CRDVThread) & thread) |
-| int | **[GetPageNo](classRDDLib.docxv.CRDVPage#function-getpageno)**() |
-| int | **[GetLeft](classRDDLib.docxv.CRDVPage#function-getleft)**() |
-| int | **[GetTop](classRDDLib.docxv.CRDVPage#function-gettop)**() |
-| int | **[GetRight](classRDDLib.docxv.CRDVPage#function-getright)**() |
-| int | **[GetBottom](classRDDLib.docxv.CRDVPage#function-getbottom)**() |
-| int | **[GetWidth](classRDDLib.docxv.CRDVPage#function-getwidth)**() |
-| int | **[GetHeight](classRDDLib.docxv.CRDVPage#function-getheight)**() |
-| double | **[GetPDFX](classRDDLib.docxv.CRDVPage#function-getpdfx)**(double vx) |
-| double | **[GetPDFY](classRDDLib.docxv.CRDVPage#function-getpdfy)**(double vy) |
-| double | **[ToPDFX](classRDDLib.docxv.CRDVPage#function-topdfx)**(double x, double scrollx)<br>map x position in view to PDF coordinate  |
-| double | **[ToPDFY](classRDDLib.docxv.CRDVPage#function-topdfy)**(double y, double scrolly)<br>map y position in view to PDF coordinate  |
-| double | **[ToDIBX](classRDDLib.docxv.CRDVPage#function-todibx)**(double x)<br>map x to DIB coordinate  |
-| double | **[ToDIBY](classRDDLib.docxv.CRDVPage#function-todiby)**(double y)<br>map y to DIB coordinate  |
-| double | **[GetVX](classRDDLib.docxv.CRDVPage#function-getvx)**(double pdfx) |
-| double | **[GetVY](classRDDLib.docxv.CRDVPage#function-getvy)**(double pdfy) |
-| double | **[GetScale](classRDDLib.docxv.CRDVPage#function-getscale)**() |
-| double | **[ToPDFSize](classRDDLib.docxv.CRDVPage#function-topdfsize)**(double val) |
-| RDMatrix | **[CreateInvertMatrix](classRDDLib.docxv.CRDVPage#function-createinvertmatrix)**(double scrollx, double scrolly) |
+| void | **[free_blks](RDDLib.docxv.CRDVPage#function-free-blks)**() |
+| void | **[free_blks_zoom](RDDLib.docxv.CRDVPage#function-free-blks-zoom)**() |
+| | **[CRDVPage](RDDLib.docxv.CRDVPage#function-crdvpage)**() |
+| void | **[init](RDDLib.docxv.CRDVPage#function-init)**(DOCXDoc ^ doc, int pageno) |
+| void | **[ui_layout](RDDLib.docxv.CRDVPage#function-ui-layout)**(double x, double y, double scale) |
+| void | **[ui_alloc](RDDLib.docxv.CRDVPage#function-ui-alloc)**() |
+| void | **[ui_set_dirty](RDDLib.docxv.CRDVPage#function-ui-set-dirty)**() |
+| void | **[ui_draw_pno](RDDLib.docxv.CRDVPage#function-ui-draw-pno)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas) |
+| void | **[ui_end_pno](RDDLib.docxv.CRDVPage#function-ui-end-pno)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas) |
+| void | **[ui_draw](RDDLib.docxv.CRDVPage#function-ui-draw)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, [CRDVThread](RDDLib.docxv.CRDVThread) & thread, int orgx, int orgy, int w, int h) |
+| void | **[ui_reset](RDDLib.docxv.CRDVPage#function-ui-reset)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, [CRDVThread](RDDLib.docxv.CRDVThread) & thread) |
+| void | **[ui_end](RDDLib.docxv.CRDVPage#function-ui-end)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, [CRDVThread](RDDLib.docxv.CRDVThread) & thread) |
+| void | **[ui_end_zoom](RDDLib.docxv.CRDVPage#function-ui-end-zoom)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, [CRDVThread](RDDLib.docxv.CRDVThread) & thread) |
+| void | **[ui_zoom_start](RDDLib.docxv.CRDVPage#function-ui-zoom-start)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, [CRDVThread](RDDLib.docxv.CRDVThread) & thread) |
+| int | **[GetPageNo](RDDLib.docxv.CRDVPage#function-getpageno)**() |
+| int | **[GetLeft](RDDLib.docxv.CRDVPage#function-getleft)**() |
+| int | **[GetTop](RDDLib.docxv.CRDVPage#function-gettop)**() |
+| int | **[GetRight](RDDLib.docxv.CRDVPage#function-getright)**() |
+| int | **[GetBottom](RDDLib.docxv.CRDVPage#function-getbottom)**() |
+| int | **[GetWidth](RDDLib.docxv.CRDVPage#function-getwidth)**() |
+| int | **[GetHeight](RDDLib.docxv.CRDVPage#function-getheight)**() |
+| double | **[GetPDFX](RDDLib.docxv.CRDVPage#function-getpdfx)**(double vx) |
+| double | **[GetPDFY](RDDLib.docxv.CRDVPage#function-getpdfy)**(double vy) |
+| double | **[ToPDFX](RDDLib.docxv.CRDVPage#function-topdfx)**(double x, double scrollx)<br>map x position in view to PDF coordinate  |
+| double | **[ToPDFY](RDDLib.docxv.CRDVPage#function-topdfy)**(double y, double scrolly)<br>map y position in view to PDF coordinate  |
+| double | **[ToDIBX](RDDLib.docxv.CRDVPage#function-todibx)**(double x)<br>map x to DIB coordinate  |
+| double | **[ToDIBY](RDDLib.docxv.CRDVPage#function-todiby)**(double y)<br>map y to DIB coordinate  |
+| double | **[GetVX](RDDLib.docxv.CRDVPage#function-getvx)**(double pdfx) |
+| double | **[GetVY](RDDLib.docxv.CRDVPage#function-getvy)**(double pdfy) |
+| double | **[GetScale](RDDLib.docxv.CRDVPage#function-getscale)**() |
+| double | **[ToPDFSize](RDDLib.docxv.CRDVPage#function-topdfsize)**(double val) |
+| RDMatrix | **[CreateInvertMatrix](RDDLib.docxv.CRDVPage#function-createinvertmatrix)**(double scrollx, double scrolly) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| DOCXDoc | **[m_doc](classRDDLib.docxv.CRDVPage#variable-m-doc)**  |
-| int | **[m_pageno](classRDDLib.docxv.CRDVPage#variable-m-pageno)**  |
-| double | **[m_left](classRDDLib.docxv.CRDVPage#variable-m-left)**  |
-| double | **[m_top](classRDDLib.docxv.CRDVPage#variable-m-top)**  |
-| double | **[m_right](classRDDLib.docxv.CRDVPage#variable-m-right)**  |
-| double | **[m_bottom](classRDDLib.docxv.CRDVPage#variable-m-bottom)**  |
-| double | **[m_pw](classRDDLib.docxv.CRDVPage#variable-m-pw)**  |
-| double | **[m_ph](classRDDLib.docxv.CRDVPage#variable-m-ph)**  |
-| double | **[m_scale](classRDDLib.docxv.CRDVPage#variable-m-scale)**  |
-| bool | **[m_dirty](classRDDLib.docxv.CRDVPage#variable-m-dirty)**  |
-| [CRDVBlk](RDDLib.docxv.CRDVBlk) ** | **[m_blks](classRDDLib.docxv.CRDVPage#variable-m-blks)**  |
-| int | **[m_blks_cnt](classRDDLib.docxv.CRDVPage#variable-m-blks-cnt)**  |
-| [CRDVBlk](RDDLib.docxv.CRDVBlk) ** | **[m_blks_zoom](classRDDLib.docxv.CRDVPage#variable-m-blks-zoom)**  |
-| int | **[m_blks_zoom_cnt](classRDDLib.docxv.CRDVPage#variable-m-blks-zoom-cnt)**  |
-| TextBlock | **[m_pno](classRDDLib.docxv.CRDVPage#variable-m-pno)**  |
+| DOCXDoc | **[m_doc](RDDLib.docxv.CRDVPage#variable-m-doc)**  |
+| int | **[m_pageno](RDDLib.docxv.CRDVPage#variable-m-pageno)**  |
+| double | **[m_left](RDDLib.docxv.CRDVPage#variable-m-left)**  |
+| double | **[m_top](RDDLib.docxv.CRDVPage#variable-m-top)**  |
+| double | **[m_right](RDDLib.docxv.CRDVPage#variable-m-right)**  |
+| double | **[m_bottom](RDDLib.docxv.CRDVPage#variable-m-bottom)**  |
+| double | **[m_pw](RDDLib.docxv.CRDVPage#variable-m-pw)**  |
+| double | **[m_ph](RDDLib.docxv.CRDVPage#variable-m-ph)**  |
+| double | **[m_scale](RDDLib.docxv.CRDVPage#variable-m-scale)**  |
+| bool | **[m_dirty](RDDLib.docxv.CRDVPage#variable-m-dirty)**  |
+| [CRDVBlk](RDDLib.docxv.CRDVBlk) ** | **[m_blks](RDDLib.docxv.CRDVPage#variable-m-blks)**  |
+| int | **[m_blks_cnt](RDDLib.docxv.CRDVPage#variable-m-blks-cnt)**  |
+| [CRDVBlk](RDDLib.docxv.CRDVBlk) ** | **[m_blks_zoom](RDDLib.docxv.CRDVPage#variable-m-blks-zoom)**  |
+| int | **[m_blks_zoom_cnt](RDDLib.docxv.CRDVPage#variable-m-blks-zoom-cnt)**  |
+| TextBlock | **[m_pno](RDDLib.docxv.CRDVPage#variable-m-pno)**  |
 
 ## Public Functions Documentation
 
@@ -491,4 +491,4 @@ TextBlock m_pno;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

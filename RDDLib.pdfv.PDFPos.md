@@ -16,9 +16,9 @@ title: RDDLib.pdfv.PDFPos
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[x](structRDDLib.pdfv.PDFPos#variable-x)**  |
-| double | **[y](structRDDLib.pdfv.PDFPos#variable-y)**  |
-| int | **[pageno](structRDDLib.pdfv.PDFPos#variable-pageno)**  |
+| double | **[x](RDDLib.pdfv.PDFPos#variable-x)**  |
+| double | **[y](RDDLib.pdfv.PDFPos#variable-y)**  |
+| int | **[pageno](RDDLib.pdfv.PDFPos#variable-pageno)**  |
 
 ## Public Attributes Documentation
 
@@ -45,4 +45,4 @@ int pageno;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

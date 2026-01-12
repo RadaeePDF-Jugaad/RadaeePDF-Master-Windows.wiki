@@ -13,13 +13,13 @@ title: RDDLib.pdfv.CRDVLayoutDualH.PDFCell
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[left](structRDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-left)**  |
-| double | **[right](structRDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-right)**  |
-| double | **[top](structRDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-top)**  |
-| double | **[bottom](structRDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-bottom)**  |
-| double | **[scale](structRDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-scale)**  |
-| int | **[page_left](structRDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-page-left)**  |
-| int | **[page_right](structRDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-page-right)**  |
+| double | **[left](RDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-left)**  |
+| double | **[right](RDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-right)**  |
+| double | **[top](RDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-top)**  |
+| double | **[bottom](RDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-bottom)**  |
+| double | **[scale](RDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-scale)**  |
+| int | **[page_left](RDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-page-left)**  |
+| int | **[page_right](RDDLib.pdfv.CRDVLayoutDualH.PDFCell#variable-page-right)**  |
 
 ## Public Attributes Documentation
 
@@ -74,4 +74,4 @@ int page_right;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -15,7 +15,7 @@ Inherits from ContentDialog
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFDialog](classcom.radaee.master.PDFDialog#function-pdfdialog)**(FrameworkElement content, TypedEventHandler< ContentDialog, ContentDialogButtonClickEventArgs > onOk, TypedEventHandler< ContentDialog, ContentDialogButtonClickEventArgs > onCancel) |
+| | **[PDFDialog](com.radaee.master.PDFDialog#function-pdfdialog)**(FrameworkElement content, TypedEventHandler< ContentDialog, ContentDialogButtonClickEventArgs > onOk, TypedEventHandler< ContentDialog, ContentDialogButtonClickEventArgs > onCancel) |
 
 ## Public Functions Documentation
 
@@ -32,4 +32,4 @@ PDFDialog(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

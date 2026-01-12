@@ -15,13 +15,13 @@ Inherits from FrameworkElement, ICommandBarElement
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[AppBarEmpty](classRDPDFReader.AppBarEmpty#function-appbarempty)**() |
+| | **[AppBarEmpty](RDPDFReader.AppBarEmpty#function-appbarempty)**() |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[IsCompact](classRDPDFReader.AppBarEmpty#property-iscompact)**  |
+| bool | **[IsCompact](RDPDFReader.AppBarEmpty#property-iscompact)**  |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ bool IsCompact;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -15,16 +15,16 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DOCXThumb](classcom.radaee.master.DOCXThumb#function-docxthumb)**() |
-| bool | **[DOCXOpen](RDDLib.reader.IThumbListener) listener) |
-| void | **[DOCXSetSelPage](classcom.radaee.master.DOCXThumb#function-docxsetselpage)**(int pageno) |
-| void | **[DOCXUpdatePage](classcom.radaee.master.DOCXThumb#function-docxupdatepage)**(int pageno) |
-| void | **[DOCXClose](classcom.radaee.master.DOCXThumb#function-docxclose)**() |
-| void | **[cFillRect](RDDLib.comm.RDRect) rect, Windows.UI.Color clr) |
-| void | **[cSetPos](classcom.radaee.master.DOCXThumb#function-csetpos)**(double vx, double vy) |
-| void | **[cDetachBmp](classcom.radaee.master.DOCXThumb#function-cdetachbmp)**(WriteableBitmap bmp) |
-| void | **[cAttachBmp](classcom.radaee.master.DOCXThumb#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
-| void | **[cFound](classcom.radaee.master.DOCXThumb#function-cfound)**(bool found) |
+| | **[DOCXThumb](com.radaee.master.DOCXThumb#function-docxthumb)**() |
+| bool | **[DOCXOpen](com.radaee.master.DOCXThumb#function-docxopen)**(RelativePanel parent, DOCXDoc doc, [IThumbListener](RDDLib.reader.IThumbListener) listener) |
+| void | **[DOCXSetSelPage](com.radaee.master.DOCXThumb#function-docxsetselpage)**(int pageno) |
+| void | **[DOCXUpdatePage](com.radaee.master.DOCXThumb#function-docxupdatepage)**(int pageno) |
+| void | **[DOCXClose](com.radaee.master.DOCXThumb#function-docxclose)**() |
+| void | **[cFillRect](com.radaee.master.DOCXThumb#function-cfillrect)**(ref [RDRect](RDDLib.comm.RDRect) rect, Windows.UI.Color clr) |
+| void | **[cSetPos](com.radaee.master.DOCXThumb#function-csetpos)**(double vx, double vy) |
+| void | **[cDetachBmp](com.radaee.master.DOCXThumb#function-cdetachbmp)**(WriteableBitmap bmp) |
+| void | **[cAttachBmp](com.radaee.master.DOCXThumb#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
+| void | **[cFound](com.radaee.master.DOCXThumb#function-cfound)**(bool found) |
 
 ## Public Functions Documentation
 
@@ -91,7 +91,7 @@ void cSetPos(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](interfaceRDDLib.reader.IContentListener#function-csetpos)
+**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](RDDLib.reader.IContentListener#function-csetpos)
 
 
 ### function cDetachBmp
@@ -122,9 +122,9 @@ void cFound(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cFound](interfaceRDDLib.reader.IContentListener#function-cfound)
+**Reimplements**: [RDDLib::reader::IContentListener::cFound](RDDLib.reader.IContentListener#function-cfound)
 
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

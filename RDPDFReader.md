@@ -33,10 +33,10 @@ title: RDPDFReader
 
 |                | Name           |
 | -------------- | -------------- |
-| delegate void | **[OnPageConfirmHandler](namespaceRDPDFReader#function-onpageconfirmhandler)**(int[] rotates, bool[] deletes) |
-| delegate void | **[OnPageClickedHandler](namespaceRDPDFReader#function-onpageclickedhandler)**(int pageNo) |
-| delegate void | **[OnPDFPageCloseHandler](RDDLib.pdfv.PDFPos) pos) |
-| delegate void | **[OnPageClicked](namespaceRDPDFReader#function-onpageclicked)**(int pageNo) |
+| delegate void | **[OnPageConfirmHandler](RDPDFReader#function-onpageconfirmhandler)**(int[] rotates, bool[] deletes) |
+| delegate void | **[OnPageClickedHandler](RDPDFReader#function-onpageclickedhandler)**(int pageNo) |
+| delegate void | **[OnPDFPageCloseHandler](RDPDFReader#function-onpdfpageclosehandler)**(int vmode, [PDFPos](RDDLib.pdfv.PDFPos) pos) |
+| delegate void | **[OnPageClicked](RDPDFReader#function-onpageclicked)**(int pageNo) |
 
 
 ## Functions Documentation
@@ -85,4 +85,4 @@ delegate void OnPageClicked(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

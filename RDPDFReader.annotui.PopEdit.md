@@ -15,10 +15,10 @@ Inherits from TextBox
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PopEdit](classRDPDFReader.annotui.PopEdit#function-popedit)**() |
-| void | **[show](classRDPDFReader.annotui.PopEdit#function-show)**(RelativePanel parent, Rect rect, float fsize, bool multi_line) |
-| bool | **[isShow](classRDPDFReader.annotui.PopEdit#function-isshow)**() |
-| void | **[dismiss](classRDPDFReader.annotui.PopEdit#function-dismiss)**() |
+| | **[PopEdit](RDPDFReader.annotui.PopEdit#function-popedit)**() |
+| void | **[show](RDPDFReader.annotui.PopEdit#function-show)**(RelativePanel parent, Rect rect, float fsize, bool multi_line) |
+| bool | **[isShow](RDPDFReader.annotui.PopEdit#function-isshow)**() |
+| void | **[dismiss](RDPDFReader.annotui.PopEdit#function-dismiss)**() |
 
 ## Public Functions Documentation
 
@@ -57,4 +57,4 @@ void dismiss()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

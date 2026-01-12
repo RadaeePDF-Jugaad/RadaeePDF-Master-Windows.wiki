@@ -13,17 +13,17 @@ title: RDPDFReader.PDFPageThread
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFPageThread](classRDPDFReader.PDFPageThread#function-pdfpagethread)**() |
-| bool | **[create](RDPDFReader.PDFPageUIHandler) hand) |
-| void | **[destroy](classRDPDFReader.PDFPageThread#function-destroy)**() |
-| void | **[start_render](RDPDFReader.UIPageItem) page) |
-| void | **[end_render](RDPDFReader.UIPageItem) page) |
+| | **[PDFPageThread](RDPDFReader.PDFPageThread#function-pdfpagethread)**() |
+| bool | **[create](RDPDFReader.PDFPageThread#function-create)**([PDFPageUIHandler](RDPDFReader.PDFPageUIHandler) hand) |
+| void | **[destroy](RDPDFReader.PDFPageThread#function-destroy)**() |
+| void | **[start_render](RDPDFReader.PDFPageThread#function-start-render)**([UIPageItem](RDPDFReader.UIPageItem) page) |
+| void | **[end_render](RDPDFReader.PDFPageThread#function-end-render)**([UIPageItem](RDPDFReader.UIPageItem) page) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[onRun](classRDPDFReader.PDFPageThread#function-onrun)**(object obj) |
+| void | **[onRun](RDPDFReader.PDFPageThread#function-onrun)**(object obj) |
 
 ## Public Functions Documentation
 
@@ -81,4 +81,4 @@ void onRun(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

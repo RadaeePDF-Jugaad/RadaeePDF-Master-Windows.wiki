@@ -15,7 +15,7 @@ Inherits from ContentDialog
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DlgSignature](RDDLib.comm.RDRect) rect, PDFAnnot annot) |
+| | **[DlgSignature](RDPDFMaster.PDFReaderPage.DlgSignature#function-dlgsignature)**(PDFDoc doc, [RDRect](RDDLib.comm.RDRect) rect, PDFAnnot annot) |
 
 ## Public Functions Documentation
 
@@ -32,4 +32,4 @@ DlgSignature(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -17,7 +17,7 @@ value to record object reference.
 
 |                | Name           |
 | -------------- | -------------- |
-| unsigned long long | **[ref](structRDDLib.pdf.PDFRef#variable-ref)**  |
+| unsigned long long | **[ref](RDDLib.pdf.PDFRef#variable-ref)**  |
 
 ## Public Attributes Documentation
 
@@ -30,4 +30,4 @@ unsigned long long ref;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

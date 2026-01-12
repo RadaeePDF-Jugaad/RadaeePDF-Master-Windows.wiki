@@ -20,9 +20,9 @@ title: RDPDFSetting.ui
 
 |                | Name           |
 | -------------- | -------------- |
-| delegate void | **[OnColorPickerClosedHandler](namespaceRDPDFSetting.ui#function-oncolorpickerclosedhandler)**() |
-| delegate void | **[OnLineWidthDialogClosedHandler](namespaceRDPDFSetting.ui#function-onlinewidthdialogclosedhandler)**() |
-| delegate void | **[OnViewModeSelectedHandler](namespaceRDPDFSetting.ui#function-onviewmodeselectedhandler)**(int mode) |
+| delegate void | **[OnColorPickerClosedHandler](RDPDFSetting.ui#function-oncolorpickerclosedhandler)**() |
+| delegate void | **[OnLineWidthDialogClosedHandler](RDPDFSetting.ui#function-onlinewidthdialogclosedhandler)**() |
+| delegate void | **[OnViewModeSelectedHandler](RDPDFSetting.ui#function-onviewmodeselectedhandler)**(int mode) |
 
 
 ## Functions Documentation
@@ -56,4 +56,4 @@ delegate void OnViewModeSelectedHandler(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

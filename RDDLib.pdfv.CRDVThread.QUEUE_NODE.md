@@ -16,8 +16,8 @@ title: RDDLib.pdfv.CRDVThread.QUEUE_NODE
 
 |                | Name           |
 | -------------- | -------------- |
-| unsigned int | **[mid](structRDDLib.pdfv.CRDVThread.QUEUE_NODE#variable-mid)**  |
-| void * | **[para1](structRDDLib.pdfv.CRDVThread.QUEUE_NODE#variable-para1)**  |
+| unsigned int | **[mid](RDDLib.pdfv.CRDVThread.QUEUE_NODE#variable-mid)**  |
+| void * | **[para1](RDDLib.pdfv.CRDVThread.QUEUE_NODE#variable-para1)**  |
 
 ## Public Attributes Documentation
 
@@ -37,4 +37,4 @@ void * para1;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

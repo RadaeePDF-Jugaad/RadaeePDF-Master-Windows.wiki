@@ -15,16 +15,16 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnCloseSaveDialogHandler](namespaceRDPDFReader.annotui#function-onclosesavedialoghandler) | **[onSaveDialogClose](classRDPDFReader.annotui.SaveDocControl#event-onsavedialogclose)**() |
+| [OnCloseSaveDialogHandler](RDPDFReader.annotui#function-onclosesavedialoghandler) | **[onSaveDialogClose](RDPDFReader.annotui.SaveDocControl#event-onsavedialogclose)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SaveDocControl](classRDPDFReader.annotui.SaveDocControl#function-savedoccontrol)**() |
-| void | **[dismiss](classRDPDFReader.annotui.SaveDocControl#function-dismiss)**() |
-| void | **[show](classRDPDFReader.annotui.SaveDocControl#function-show)**() |
-| bool | **[isShown](classRDPDFReader.annotui.SaveDocControl#function-isshown)**() |
+| | **[SaveDocControl](RDPDFReader.annotui.SaveDocControl#function-savedoccontrol)**() |
+| void | **[dismiss](RDPDFReader.annotui.SaveDocControl#function-dismiss)**() |
+| void | **[show](RDPDFReader.annotui.SaveDocControl#function-show)**() |
+| bool | **[isShown](RDPDFReader.annotui.SaveDocControl#function-isshown)**() |
 
 ## Public Events Documentation
 
@@ -67,4 +67,4 @@ bool isShown()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

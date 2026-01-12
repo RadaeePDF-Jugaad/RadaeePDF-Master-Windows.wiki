@@ -18,7 +18,7 @@ title: RDDOCXReader
 
 |                | Name           |
 | -------------- | -------------- |
-| delegate void | **[OnDOCXPageCloseHandler](RDDLib.docxv.DOCXPos) pos) |
+| delegate void | **[OnDOCXPageCloseHandler](RDDOCXReader#function-ondocxpageclosehandler)**(int vmode, [DOCXPos](RDDLib.docxv.DOCXPos) pos) |
 
 
 ## Functions Documentation
@@ -39,4 +39,4 @@ delegate void OnDOCXPageCloseHandler(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

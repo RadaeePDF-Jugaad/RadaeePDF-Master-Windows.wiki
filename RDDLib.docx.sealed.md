@@ -16,38 +16,38 @@ title: RDDLib.docx.sealed
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[GetCount](classRDDLib.docx.sealed#function-getcount)**()<br>Get find count in current page.  |
-| int | **[GetFirstChar](classRDDLib.docx.sealed#function-getfirstchar)**(int index)<br>Get first char index.  |
-| int | **[GetLastChar](classRDDLib.docx.sealed#function-getlastchar)**(int index)<br>Get last char index.  |
-| void | **[RenderPrepare](classRDDLib.docx.sealed#function-renderprepare)**(RDDIB^ dib)<br>prepare to render.  |
-| void | **[RenderPrepare](classRDDLib.docx.sealed#function-renderprepare)**()<br>Prepare to render.  |
-| Boolean | **[Render](classRDDLib.docx.sealed#function-render)**(RDDIB^ dib, float scale, int orgx, int orgy, int quality)<br>Render page to RDDIB object.  |
-| void | **[RenderCancel](classRDDLib.docx.sealed#function-rendercancel)**()<br>set page status to cancelled and cancel render function.  |
-| Boolean | **[RenderIsFinished](classRDDLib.docx.sealed#function-renderisfinished)**()<br>check if page rendering is finished.  |
-| void | **[ObjsStart](classRDDLib.docx.sealed#function-objsstart)**()<br>get text objects to memory.  |
-| int | **[ObjsGetCharCount](classRDDLib.docx.sealed#function-objsgetcharcount)**()<br>get chars count in this page.  |
-| [RDRect](RDDLib.comm.RDRect) | **[ObjsGetCharRect](classRDDLib.docx.sealed#function-objsgetcharrect)**(int index)<br>get char's box in PDF coordinate system, this can be invoked after ObjsStart  |
-| int | **[ObjsGetCharIndex](classRDDLib.docx.sealed#function-objsgetcharindex)**(float x, float y)<br>get char index nearest to point  |
-| int | **[ObjsAlignWord](classRDDLib.docx.sealed#function-objsalignword)**(int index, int dir)<br>get index aligned by word.  |
-| String | **[ObjsGetString](classRDDLib.docx.sealed#function-objsgetstring)**(int from, int to)<br>get string from range.  |
-| String | **[GetHLink](classRDDLib.docx.sealed#function-gethlink)**(float x, float y) |
-| [DOCXFinder](classRDDLib.docx.sealed#function-docxfinder) | **[GetFinder](classRDDLib.docx.sealed#function-getfinder)**(String^ key, Boolean match_case, Boolean whole_word)<br>create a find session.  |
-| [DOCXFinder](classRDDLib.docx.sealed#function-docxfinder) | **[GetFinder](classRDDLib.docx.sealed#function-getfinder)**(String^ key, Boolean match_case, Boolean whole_word, Boolean skip_blanks)<br>create a find session.  |
-| void | **[Close](classRDDLib.docx.sealed#function-close)**()<br>Close page object and free memory.  |
-| | **[DOCXDoc](classRDDLib.docx.sealed#function-docxdoc)**() |
-| [RD_ERROR](namespaceRDDLib.comm#enum-rd-error) | **[Open](classRDDLib.docx.sealed#function-open)**(IRandomAccessStream^ stream, String^ password)<br>open document.  |
-| [RD_ERROR](RDDLib.comm.IRDStream)^ stream, String^ password)<br>Open a document in stream mode.  |
-| [RD_ERROR](namespaceRDDLib.comm#enum-rd-error) | **[OpenPath](classRDDLib.docx.sealed#function-openpath)**(String^ path, String ^ password)<br>open document.  |
-| void | **[Close](classRDDLib.docx.sealed#function-close)**()<br>Close opened document.  |
-| | **[~DOCXDoc](classRDDLib.docx.sealed#function-~docxdoc)**() |
+| int | **[GetCount](RDDLib.docx.sealed#function-getcount)**()<br>Get find count in current page.  |
+| int | **[GetFirstChar](RDDLib.docx.sealed#function-getfirstchar)**(int index)<br>Get first char index.  |
+| int | **[GetLastChar](RDDLib.docx.sealed#function-getlastchar)**(int index)<br>Get last char index.  |
+| void | **[RenderPrepare](RDDLib.docx.sealed#function-renderprepare)**(RDDIB^ dib)<br>prepare to render.  |
+| void | **[RenderPrepare](RDDLib.docx.sealed#function-renderprepare)**()<br>Prepare to render.  |
+| Boolean | **[Render](RDDLib.docx.sealed#function-render)**(RDDIB^ dib, float scale, int orgx, int orgy, int quality)<br>Render page to RDDIB object.  |
+| void | **[RenderCancel](RDDLib.docx.sealed#function-rendercancel)**()<br>set page status to cancelled and cancel render function.  |
+| Boolean | **[RenderIsFinished](RDDLib.docx.sealed#function-renderisfinished)**()<br>check if page rendering is finished.  |
+| void | **[ObjsStart](RDDLib.docx.sealed#function-objsstart)**()<br>get text objects to memory.  |
+| int | **[ObjsGetCharCount](RDDLib.docx.sealed#function-objsgetcharcount)**()<br>get chars count in this page.  |
+| [RDRect](RDDLib.comm.RDRect) | **[ObjsGetCharRect](RDDLib.docx.sealed#function-objsgetcharrect)**(int index)<br>get char's box in PDF coordinate system, this can be invoked after ObjsStart  |
+| int | **[ObjsGetCharIndex](RDDLib.docx.sealed#function-objsgetcharindex)**(float x, float y)<br>get char index nearest to point  |
+| int | **[ObjsAlignWord](RDDLib.docx.sealed#function-objsalignword)**(int index, int dir)<br>get index aligned by word.  |
+| String | **[ObjsGetString](RDDLib.docx.sealed#function-objsgetstring)**(int from, int to)<br>get string from range.  |
+| String | **[GetHLink](RDDLib.docx.sealed#function-gethlink)**(float x, float y) |
+| [DOCXFinder](RDDLib.docx.sealed#function-docxfinder) | **[GetFinder](RDDLib.docx.sealed#function-getfinder)**(String^ key, Boolean match_case, Boolean whole_word)<br>create a find session.  |
+| [DOCXFinder](RDDLib.docx.sealed#function-docxfinder) | **[GetFinder](RDDLib.docx.sealed#function-getfinder)**(String^ key, Boolean match_case, Boolean whole_word, Boolean skip_blanks)<br>create a find session.  |
+| void | **[Close](RDDLib.docx.sealed#function-close)**()<br>Close page object and free memory.  |
+| | **[DOCXDoc](RDDLib.docx.sealed#function-docxdoc)**() |
+| [RD_ERROR](RDDLib.comm#enum-rd-error) | **[Open](RDDLib.docx.sealed#function-open)**(IRandomAccessStream^ stream, String^ password)<br>open document.  |
+| [RD_ERROR](RDDLib.comm#enum-rd-error) | **[OpenStream](RDDLib.docx.sealed#function-openstream)**([IRDStream](RDDLib.comm.IRDStream)^ stream, String^ password)<br>Open a document in stream mode.  |
+| [RD_ERROR](RDDLib.comm#enum-rd-error) | **[OpenPath](RDDLib.docx.sealed#function-openpath)**(String^ path, String ^ password)<br>open document.  |
+| void | **[Close](RDDLib.docx.sealed#function-close)**()<br>Close opened document.  |
+| | **[~DOCXDoc](RDDLib.docx.sealed#function-~docxdoc)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| property [RDPoint](RDDLib.comm.RDPoint) | **[MaxPageSize](classRDDLib.docx.sealed#variable-maxpagesize)** <br>max width and max height of all pages.  |
-| [DOCX_DOC](UWPDOCX.h#typedef-docx-doc) | **[m_doc](classRDDLib.docx.sealed#variable-m-doc)**  |
-| DOCXStreamInner * | **[m_inner](classRDDLib.docx.sealed#variable-m-inner)**  |
+| property [RDPoint](RDDLib.comm.RDPoint) | **[MaxPageSize](RDDLib.docx.sealed#variable-maxpagesize)** <br>max width and max height of all pages.  |
+| [DOCX_DOC](UWPDOCX.h#typedef-docx-doc) | **[m_doc](RDDLib.docx.sealed#variable-m-doc)**  |
+| DOCXStreamInner * | **[m_inner](RDDLib.docx.sealed#variable-m-inner)**  |
 
 ## Public Functions Documentation
 
@@ -76,7 +76,7 @@ Get first char index.
   * **index** 0 based index value. range:[0, FindGetCount()-1]
 
 
-**Return**: The first char index of texts, see: ObjsGetString. range:[0, [ObjsGetCharCount()](classRDDLib.docx.sealed#function-objsgetcharcount)-1]
+**Return**: The first char index of texts, see: ObjsGetString. range:[0, [ObjsGetCharCount()](RDDLib.docx.sealed#function-objsgetcharcount)-1]
 
 ### function GetLastChar
 
@@ -93,7 +93,7 @@ Get last char index.
   * **index** 0 based index value. range:[0, FindGetCount()-1]
 
 
-**Return**: The last char index of texts, see: ObjsGetString. range:[0, [ObjsGetCharCount()](classRDDLib.docx.sealed#function-objsgetcharcount)-1]
+**Return**: The last char index of texts, see: ObjsGetString. range:[0, [ObjsGetCharCount()](RDDLib.docx.sealed#function-objsgetcharcount)-1]
 
 ### function RenderPrepare
 
@@ -148,7 +148,7 @@ Render page to RDDIB object.
 
 **Return**: True if successed, otherwise false
 
-this function returned for cancelled or finished. Before render, [RenderPrepare()](classRDDLib.docx.sealed#function-renderprepare) method must be invoked.
+this function returned for cancelled or finished. Before render, [RenderPrepare()](RDDLib.docx.sealed#function-renderprepare) method must be invoked.
 
 
 ### function RenderCancel
@@ -405,7 +405,7 @@ Open a document in stream mode.
   * **password** Password if the document is a password protected document
 
 
-**Return**: A [RD_ERROR](namespaceRDDLib.comm#enum-rd-error) which indicate the result of opening the document. Please refer to definition of [RD_ERROR](namespaceRDDLib.comm#enum-rd-error) class for more details
+**Return**: A [RD_ERROR](RDDLib.comm#enum-rd-error) which indicate the result of opening the document. Please refer to definition of [RD_ERROR](RDDLib.comm#enum-rd-error) class for more details
 
 ### function OpenPath
 
@@ -484,4 +484,4 @@ DOCXStreamInner * m_inner;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

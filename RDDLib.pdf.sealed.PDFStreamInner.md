@@ -15,21 +15,21 @@ Inherits from IPDFStream
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[Open](RDDLib.comm.IRDStream)^ stream) |
-| virtual bool | **[Writeable](classRDDLib.pdf.sealed.PDFStreamInner#function-writeable)**() const |
-| virtual unsigned long long | **[GetLen](classRDDLib.pdf.sealed.PDFStreamInner#function-getlen)**() const |
-| virtual unsigned long long | **[GetPos](classRDDLib.pdf.sealed.PDFStreamInner#function-getpos)**() const |
-| virtual bool | **[SetPos](classRDDLib.pdf.sealed.PDFStreamInner#function-setpos)**(unsigned long long off) |
-| virtual unsigned int | **[Read](classRDDLib.pdf.sealed.PDFStreamInner#function-read)**(void * pBuf, unsigned int dwBuf) |
-| virtual unsigned int | **[Write](classRDDLib.pdf.sealed.PDFStreamInner#function-write)**(const void * pBuf, unsigned int dwBuf) |
-| virtual void | **[Close](classRDDLib.pdf.sealed.PDFStreamInner#function-close)**() |
-| virtual void | **[Flush](classRDDLib.pdf.sealed.PDFStreamInner#function-flush)**() |
+| void | **[Open](RDDLib.pdf.sealed.PDFStreamInner#function-open)**([IRDStream](RDDLib.comm.IRDStream)^ stream) |
+| virtual bool | **[Writeable](RDDLib.pdf.sealed.PDFStreamInner#function-writeable)**() const |
+| virtual unsigned long long | **[GetLen](RDDLib.pdf.sealed.PDFStreamInner#function-getlen)**() const |
+| virtual unsigned long long | **[GetPos](RDDLib.pdf.sealed.PDFStreamInner#function-getpos)**() const |
+| virtual bool | **[SetPos](RDDLib.pdf.sealed.PDFStreamInner#function-setpos)**(unsigned long long off) |
+| virtual unsigned int | **[Read](RDDLib.pdf.sealed.PDFStreamInner#function-read)**(void * pBuf, unsigned int dwBuf) |
+| virtual unsigned int | **[Write](RDDLib.pdf.sealed.PDFStreamInner#function-write)**(const void * pBuf, unsigned int dwBuf) |
+| virtual void | **[Close](RDDLib.pdf.sealed.PDFStreamInner#function-close)**() |
+| virtual void | **[Flush](RDDLib.pdf.sealed.PDFStreamInner#function-flush)**() |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [IRDStream](RDDLib.comm.IRDStream) | **[m_stream](classRDDLib.pdf.sealed.PDFStreamInner#variable-m-stream)**  |
+| [IRDStream](RDDLib.comm.IRDStream) | **[m_stream](RDDLib.pdf.sealed.PDFStreamInner#variable-m-stream)**  |
 
 ## Public Functions Documentation
 
@@ -117,4 +117,4 @@ IRDStream m_stream;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -16,47 +16,47 @@ title: RDDLib.docxv.CRDVBlk
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVBlk](classRDDLib.docxv.CRDVBlk#function-crdvblk)**(DOCXDoc^ doc, int pageno, double scale, int x, int y, int w, int h, double ph) |
-| | **[CRDVBlk](classRDDLib.docxv.CRDVBlk#function-crdvblk)**(const CRDVBlk * src) |
-| | **[~CRDVBlk](classRDDLib.docxv.CRDVBlk#function-~crdvblk)**() |
-| void | **[bk_render](classRDDLib.docxv.CRDVBlk#function-bk-render)**() |
-| bool | **[ui_start](classRDDLib.docxv.CRDVBlk#function-ui-start)**() |
-| bool | **[ui_end](RDDLib.docxv.IVCallback)^ canvas) |
-| void | **[ui_cancel](RDDLib.docxv.IVCallback)^ canvas) |
-| bool | **[ui_is_cancel](classRDDLib.docxv.CRDVBlk#function-ui-is-cancel)**() |
-| void | **[ui_draw](RDDLib.docxv.IVCallback)^ canvas, double orgx, double orgy) |
-| void | **[ui_draw](RDDLib.docxv.IVCallback)^ canvas, int orgx, int orgy) |
-| bool | **[isCross](classRDDLib.docxv.CRDVBlk#function-iscross)**(double left, double top, double right, double bottom) |
-| bool | **[isRender](classRDDLib.docxv.CRDVBlk#function-isrender)**() |
-| bool | **[isFinished](classRDDLib.docxv.CRDVBlk#function-isfinished)**() |
-| double | **[GetX](classRDDLib.docxv.CRDVBlk#function-getx)**() |
-| double | **[GetY](classRDDLib.docxv.CRDVBlk#function-gety)**() |
-| double | **[GetRight](classRDDLib.docxv.CRDVBlk#function-getright)**() |
-| double | **[GetBottom](classRDDLib.docxv.CRDVBlk#function-getbottom)**() |
-| double | **[GetW](classRDDLib.docxv.CRDVBlk#function-getw)**() |
-| double | **[GetH](classRDDLib.docxv.CRDVBlk#function-geth)**() |
-| int | **[GetPageNo](classRDDLib.docxv.CRDVBlk#function-getpageno)**() |
+| | **[CRDVBlk](RDDLib.docxv.CRDVBlk#function-crdvblk)**(DOCXDoc^ doc, int pageno, double scale, int x, int y, int w, int h, double ph) |
+| | **[CRDVBlk](RDDLib.docxv.CRDVBlk#function-crdvblk)**(const CRDVBlk * src) |
+| | **[~CRDVBlk](RDDLib.docxv.CRDVBlk#function-~crdvblk)**() |
+| void | **[bk_render](RDDLib.docxv.CRDVBlk#function-bk-render)**() |
+| bool | **[ui_start](RDDLib.docxv.CRDVBlk#function-ui-start)**() |
+| bool | **[ui_end](RDDLib.docxv.CRDVBlk#function-ui-end)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas) |
+| void | **[ui_cancel](RDDLib.docxv.CRDVBlk#function-ui-cancel)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas) |
+| bool | **[ui_is_cancel](RDDLib.docxv.CRDVBlk#function-ui-is-cancel)**() |
+| void | **[ui_draw](RDDLib.docxv.CRDVBlk#function-ui-draw)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, double orgx, double orgy) |
+| void | **[ui_draw](RDDLib.docxv.CRDVBlk#function-ui-draw)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, int orgx, int orgy) |
+| bool | **[isCross](RDDLib.docxv.CRDVBlk#function-iscross)**(double left, double top, double right, double bottom) |
+| bool | **[isRender](RDDLib.docxv.CRDVBlk#function-isrender)**() |
+| bool | **[isFinished](RDDLib.docxv.CRDVBlk#function-isfinished)**() |
+| double | **[GetX](RDDLib.docxv.CRDVBlk#function-getx)**() |
+| double | **[GetY](RDDLib.docxv.CRDVBlk#function-gety)**() |
+| double | **[GetRight](RDDLib.docxv.CRDVBlk#function-getright)**() |
+| double | **[GetBottom](RDDLib.docxv.CRDVBlk#function-getbottom)**() |
+| double | **[GetW](RDDLib.docxv.CRDVBlk#function-getw)**() |
+| double | **[GetH](RDDLib.docxv.CRDVBlk#function-geth)**() |
+| int | **[GetPageNo](RDDLib.docxv.CRDVBlk#function-getpageno)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[m_x](classRDDLib.docxv.CRDVBlk#variable-m-x)**  |
-| int | **[m_y](classRDDLib.docxv.CRDVBlk#variable-m-y)**  |
-| int | **[m_w](classRDDLib.docxv.CRDVBlk#variable-m-w)**  |
-| int | **[m_h](classRDDLib.docxv.CRDVBlk#variable-m-h)**  |
-| double | **[m_ph](classRDDLib.docxv.CRDVBlk#variable-m-ph)**  |
-| int | **[m_status](classRDDLib.docxv.CRDVBlk#variable-m-status)**  |
-| int | **[m_pageno](classRDDLib.docxv.CRDVBlk#variable-m-pageno)**  |
-| double | **[m_scale](classRDDLib.docxv.CRDVBlk#variable-m-scale)**  |
-| [DOCX_DOC](UWPDOCX.h#typedef-docx-doc) | **[m_doc](classRDDLib.docxv.CRDVBlk#variable-m-doc)**  |
-| [DOCX_PAGE](UWPDOCX.h#typedef-docx-page) | **[m_page](classRDDLib.docxv.CRDVBlk#variable-m-page)**  |
-| [PDF_DIB](UWPCom.h#typedef-pdf-dib) | **[m_dib](classRDDLib.docxv.CRDVBlk#variable-m-dib)**  |
-| Image | **[m_img](classRDDLib.docxv.CRDVBlk#variable-m-img)**  |
-| WriteableBitmap | **[m_bmp](classRDDLib.docxv.CRDVBlk#variable-m-bmp)**  |
-| bool | **[m_attached](classRDDLib.docxv.CRDVBlk#variable-m-attached)**  |
-| RDBmp | **[m_def_bmp](classRDDLib.docxv.CRDVBlk#variable-m-def-bmp)**  |
-| int | **[m_cell_size](classRDDLib.docxv.CRDVBlk#variable-m-cell-size)**  |
+| int | **[m_x](RDDLib.docxv.CRDVBlk#variable-m-x)**  |
+| int | **[m_y](RDDLib.docxv.CRDVBlk#variable-m-y)**  |
+| int | **[m_w](RDDLib.docxv.CRDVBlk#variable-m-w)**  |
+| int | **[m_h](RDDLib.docxv.CRDVBlk#variable-m-h)**  |
+| double | **[m_ph](RDDLib.docxv.CRDVBlk#variable-m-ph)**  |
+| int | **[m_status](RDDLib.docxv.CRDVBlk#variable-m-status)**  |
+| int | **[m_pageno](RDDLib.docxv.CRDVBlk#variable-m-pageno)**  |
+| double | **[m_scale](RDDLib.docxv.CRDVBlk#variable-m-scale)**  |
+| [DOCX_DOC](UWPDOCX.h#typedef-docx-doc) | **[m_doc](RDDLib.docxv.CRDVBlk#variable-m-doc)**  |
+| [DOCX_PAGE](UWPDOCX.h#typedef-docx-page) | **[m_page](RDDLib.docxv.CRDVBlk#variable-m-page)**  |
+| [PDF_DIB](UWPCom.h#typedef-pdf-dib) | **[m_dib](RDDLib.docxv.CRDVBlk#variable-m-dib)**  |
+| Image | **[m_img](RDDLib.docxv.CRDVBlk#variable-m-img)**  |
+| WriteableBitmap | **[m_bmp](RDDLib.docxv.CRDVBlk#variable-m-bmp)**  |
+| bool | **[m_attached](RDDLib.docxv.CRDVBlk#variable-m-attached)**  |
+| RDBmp | **[m_def_bmp](RDDLib.docxv.CRDVBlk#variable-m-def-bmp)**  |
+| int | **[m_cell_size](RDDLib.docxv.CRDVBlk#variable-m-cell-size)**  |
 
 ## Public Functions Documentation
 
@@ -344,4 +344,4 @@ static int m_cell_size = 0;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

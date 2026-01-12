@@ -15,34 +15,34 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[cFillRect](RDDLib.comm.RDRect) rect, Color clr) |
-| void | **[cSetPos](classcom.radaee.master.DOCXReader#function-csetpos)**(double vx, double vy) |
-| void | **[cDetachBmp](classcom.radaee.master.DOCXReader#function-cdetachbmp)**(WriteableBitmap bmp) |
-| void | **[cAttachBmp](classcom.radaee.master.DOCXReader#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
-| void | **[cFound](classcom.radaee.master.DOCXReader#function-cfound)**(bool found) |
-| | **[DOCXReader](classcom.radaee.master.DOCXReader#function-docxreader)**() |
-| bool | **[DOCXOpen](RDDLib.reader.IDOCXViewListener) listener) |
-| void | **[DOCXClose](classcom.radaee.master.DOCXReader#function-docxclose)**() |
-| int | **[DOCXGetCurPageNo](classcom.radaee.master.DOCXReader#function-docxgetcurpageno)**() |
-| [DOCXPos](RDDLib.docxv.DOCXPos) | **[DOCXGetCurPos](classcom.radaee.master.DOCXReader#function-docxgetcurpos)**() |
-| float | **[DOCXGetScale](classcom.radaee.master.DOCXReader#function-docxgetscale)**() |
-| void | **[DOCXGotoPage](classcom.radaee.master.DOCXReader#function-docxgotopage)**(int pageno) |
-| void | **[DOCXRenderPage](classcom.radaee.master.DOCXReader#function-docxrenderpage)**(int pageno) |
-| void | **[DOCXSelStart](classcom.radaee.master.DOCXReader#function-docxselstart)**() |
-| void | **[DOCXSelEnd](classcom.radaee.master.DOCXReader#function-docxselend)**() |
-| void | **[DOCXSelCancel](classcom.radaee.master.DOCXReader#function-docxselcancel)**() |
-| String | **[DOCXSelGetText](classcom.radaee.master.DOCXReader#function-docxselgettext)**() |
-| void | **[DOCXFindStart](classcom.radaee.master.DOCXReader#function-docxfindstart)**(String pat, bool match_case, bool whole_word) |
-| void | **[DOCXFind](classcom.radaee.master.DOCXReader#function-docxfind)**(int dir) |
-| void | **[DOCXFindEnd](classcom.radaee.master.DOCXReader#function-docxfindend)**() |
+| void | **[cFillRect](com.radaee.master.DOCXReader#function-cfillrect)**(ref [RDRect](RDDLib.comm.RDRect) rect, Color clr) |
+| void | **[cSetPos](com.radaee.master.DOCXReader#function-csetpos)**(double vx, double vy) |
+| void | **[cDetachBmp](com.radaee.master.DOCXReader#function-cdetachbmp)**(WriteableBitmap bmp) |
+| void | **[cAttachBmp](com.radaee.master.DOCXReader#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
+| void | **[cFound](com.radaee.master.DOCXReader#function-cfound)**(bool found) |
+| | **[DOCXReader](com.radaee.master.DOCXReader#function-docxreader)**() |
+| bool | **[DOCXOpen](com.radaee.master.DOCXReader#function-docxopen)**(RelativePanel parent, DOCXDoc doc, [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) lmode, [IDOCXViewListener](RDDLib.reader.IDOCXViewListener) listener) |
+| void | **[DOCXClose](com.radaee.master.DOCXReader#function-docxclose)**() |
+| int | **[DOCXGetCurPageNo](com.radaee.master.DOCXReader#function-docxgetcurpageno)**() |
+| [DOCXPos](RDDLib.docxv.DOCXPos) | **[DOCXGetCurPos](com.radaee.master.DOCXReader#function-docxgetcurpos)**() |
+| float | **[DOCXGetScale](com.radaee.master.DOCXReader#function-docxgetscale)**() |
+| void | **[DOCXGotoPage](com.radaee.master.DOCXReader#function-docxgotopage)**(int pageno) |
+| void | **[DOCXRenderPage](com.radaee.master.DOCXReader#function-docxrenderpage)**(int pageno) |
+| void | **[DOCXSelStart](com.radaee.master.DOCXReader#function-docxselstart)**() |
+| void | **[DOCXSelEnd](com.radaee.master.DOCXReader#function-docxselend)**() |
+| void | **[DOCXSelCancel](com.radaee.master.DOCXReader#function-docxselcancel)**() |
+| String | **[DOCXSelGetText](com.radaee.master.DOCXReader#function-docxselgettext)**() |
+| void | **[DOCXFindStart](com.radaee.master.DOCXReader#function-docxfindstart)**(String pat, bool match_case, bool whole_word) |
+| void | **[DOCXFind](com.radaee.master.DOCXReader#function-docxfind)**(int dir) |
+| void | **[DOCXFindEnd](com.radaee.master.DOCXReader#function-docxfindend)**() |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| [RDLAYOUT_MODE](namespaceRDDLib.reader#enum-rdlayout-mode) | **[viewMode](classcom.radaee.master.DOCXReader#property-viewmode)**  |
-| Boolean | **[DOCXAutoFit](classcom.radaee.master.DOCXReader#property-docxautofit)**  |
-| [RDLAYOUT_MODE](namespaceRDDLib.reader#enum-rdlayout-mode) | **[DOCXViewMode](classcom.radaee.master.DOCXReader#property-docxviewmode)**  |
+| [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) | **[viewMode](com.radaee.master.DOCXReader#property-viewmode)**  |
+| Boolean | **[DOCXAutoFit](com.radaee.master.DOCXReader#property-docxautofit)**  |
+| [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) | **[DOCXViewMode](com.radaee.master.DOCXReader#property-docxviewmode)**  |
 
 ## Public Functions Documentation
 
@@ -66,7 +66,7 @@ void cSetPos(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](interfaceRDDLib.reader.IContentListener#function-csetpos)
+**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](RDDLib.reader.IContentListener#function-csetpos)
 
 
 ### function cDetachBmp
@@ -97,7 +97,7 @@ void cFound(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cFound](interfaceRDDLib.reader.IContentListener#function-cfound)
+**Reimplements**: [RDDLib::reader::IContentListener::cFound](RDDLib.reader.IContentListener#function-cfound)
 
 
 ### function DOCXReader
@@ -245,4 +245,4 @@ RDLAYOUT_MODE DOCXViewMode;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

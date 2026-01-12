@@ -15,18 +15,18 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFThumb](classcom.radaee.master.PDFThumb#function-pdfthumb)**() |
-| void | **[PDFSaveView](classcom.radaee.master.PDFThumb#function-pdfsaveview)**() |
-| void | **[PDFRestoreView](classcom.radaee.master.PDFThumb#function-pdfrestoreview)**() |
-| bool | **[PDFOpen](RDDLib.reader.IThumbListener) listener) |
-| void | **[PDFSetSelPage](classcom.radaee.master.PDFThumb#function-pdfsetselpage)**(int pageno) |
-| void | **[PDFUpdatePage](classcom.radaee.master.PDFThumb#function-pdfupdatepage)**(int pageno) |
-| void | **[PDFClose](classcom.radaee.master.PDFThumb#function-pdfclose)**() |
-| void | **[cFillRect](RDDLib.comm.RDRect) rect, Windows.UI.Color clr) |
-| void | **[cSetPos](classcom.radaee.master.PDFThumb#function-csetpos)**(double vx, double vy) |
-| void | **[cDetachBmp](classcom.radaee.master.PDFThumb#function-cdetachbmp)**(WriteableBitmap bmp) |
-| void | **[cAttachBmp](classcom.radaee.master.PDFThumb#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
-| void | **[cFound](classcom.radaee.master.PDFThumb#function-cfound)**(bool found) |
+| | **[PDFThumb](com.radaee.master.PDFThumb#function-pdfthumb)**() |
+| void | **[PDFSaveView](com.radaee.master.PDFThumb#function-pdfsaveview)**() |
+| void | **[PDFRestoreView](com.radaee.master.PDFThumb#function-pdfrestoreview)**() |
+| bool | **[PDFOpen](com.radaee.master.PDFThumb#function-pdfopen)**(RelativePanel parent, PDFDoc doc, [IThumbListener](RDDLib.reader.IThumbListener) listener) |
+| void | **[PDFSetSelPage](com.radaee.master.PDFThumb#function-pdfsetselpage)**(int pageno) |
+| void | **[PDFUpdatePage](com.radaee.master.PDFThumb#function-pdfupdatepage)**(int pageno) |
+| void | **[PDFClose](com.radaee.master.PDFThumb#function-pdfclose)**() |
+| void | **[cFillRect](com.radaee.master.PDFThumb#function-cfillrect)**(ref [RDRect](RDDLib.comm.RDRect) rect, Windows.UI.Color clr) |
+| void | **[cSetPos](com.radaee.master.PDFThumb#function-csetpos)**(double vx, double vy) |
+| void | **[cDetachBmp](com.radaee.master.PDFThumb#function-cdetachbmp)**(WriteableBitmap bmp) |
+| void | **[cAttachBmp](com.radaee.master.PDFThumb#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
+| void | **[cFound](com.radaee.master.PDFThumb#function-cfound)**(bool found) |
 
 ## Public Functions Documentation
 
@@ -107,7 +107,7 @@ void cSetPos(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](interfaceRDDLib.reader.IContentListener#function-csetpos)
+**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](RDDLib.reader.IContentListener#function-csetpos)
 
 
 ### function cDetachBmp
@@ -138,9 +138,9 @@ void cFound(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cFound](interfaceRDDLib.reader.IContentListener#function-cfound)
+**Reimplements**: [RDDLib::reader::IContentListener::cFound](RDDLib.reader.IContentListener#function-cfound)
 
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

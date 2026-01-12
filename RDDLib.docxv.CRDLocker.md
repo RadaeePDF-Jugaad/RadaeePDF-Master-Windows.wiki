@@ -16,16 +16,16 @@ title: RDDLib.docxv.CRDLocker
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDLocker](classRDDLib.docxv.CRDLocker#function-crdlocker)**() |
-| | **[~CRDLocker](classRDDLib.docxv.CRDLocker#function-~crdlocker)**() |
-| void | **[lock](classRDDLib.docxv.CRDLocker#function-lock)**() |
-| void | **[unlock](classRDDLib.docxv.CRDLocker#function-unlock)**() |
+| | **[CRDLocker](RDDLib.docxv.CRDLocker#function-crdlocker)**() |
+| | **[~CRDLocker](RDDLib.docxv.CRDLocker#function-~crdlocker)**() |
+| void | **[lock](RDDLib.docxv.CRDLocker#function-lock)**() |
+| void | **[unlock](RDDLib.docxv.CRDLocker#function-unlock)**() |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| CRITICAL_SECTION | **[csLocker](classRDDLib.docxv.CRDLocker#variable-cslocker)**  |
+| CRITICAL_SECTION | **[csLocker](RDDLib.docxv.CRDLocker#variable-cslocker)**  |
 
 ## Public Functions Documentation
 
@@ -68,4 +68,4 @@ CRITICAL_SECTION csLocker;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

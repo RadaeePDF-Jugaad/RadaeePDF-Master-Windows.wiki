@@ -16,61 +16,61 @@ title: RDDLib.comm.sealed
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[SetCMapsPath](classRDDLib.comm.sealed#function-setcmapspath)**(String^ cpath, String^ upath)<br>Set paths of cmap and umap resources.  |
-| Boolean | **[SetCMYKICC](classRDDLib.comm.sealed#function-setcmykicc)**(String^ path)<br>Set CMYK resource path and load it.  |
-| void | **[FontFileListStart](classRDDLib.comm.sealed#function-fontfileliststart)**()<br>Start to load font files.  |
-| void | **[FontFileListAdd](classRDDLib.comm.sealed#function-fontfilelistadd)**(String^ path)<br>Add specified font file into font list.  |
-| void | **[FontFileListEnd](classRDDLib.comm.sealed#function-fontfilelistend)**()<br>End adding font files to font list.  |
-| bool | **[FontFileMapping](classRDDLib.comm.sealed#function-fontfilemapping)**(String^ map_name, String^ name)<br>Map a font with a different font name.  |
-| int | **[GetFaceCount](classRDDLib.comm.sealed#function-getfacecount)**()<br>Get available font count.  |
-| String | **[GetFaceName](classRDDLib.comm.sealed#function-getfacename)**(int index)<br>Get font face name at specified index position.  |
-| Boolean | **[SetDefaultFont](classRDDLib.comm.sealed#function-setdefaultfont)**(String^ collection, String^ name, Boolean fixed)<br>Set a font as default font for specified character set.  |
-| void | **[LoadStdFont](classRDDLib.comm.sealed#function-loadstdfont)**(int index, String^ path)<br>Load standard font.  |
-| Boolean | **[SetAnnotFont](classRDDLib.comm.sealed#function-setannotfont)**(String^ name)<br>Set font for annotations.  |
-| void | **[SetAnnotTransparence](classRDDLib.comm.sealed#function-setannottransparence)**(unsigned int color)<br>Set the transparence property of annotations.  |
-| String | **[GetVersion](classRDDLib.comm.sealed#function-getversion)**()<br>Get Radaee core lib version.  |
-| int | **[ActiveLicense](classRDDLib.comm.sealed#function-activelicense)**(String^ serial)<br>Activate Radaee lib with specified serial.  |
-| | **[RDDIB](classRDDLib.comm.sealed#function-rddib)**(int w, int h) |
-| void | **[Resize](classRDDLib.comm.sealed#function-resize)**(int w, int h)<br>Resize current RDDIB object.  |
-| Boolean | **[SaveJPG](classRDDLib.comm.sealed#function-savejpg)**(String^ path, int quality)<br>Save RDDIB object to a local JPEG file.  |
-| void | **[Reset](classRDDLib.comm.sealed#function-reset)**(unsigned int color)<br>Reset the RDDIB content with specified color.  |
-| void | **[DrawDIB](classRDDLib.comm.sealed#function-drawdib)**([RDDIB](classRDDLib.comm.sealed#function-rddib)^ src, int x, int y)<br>Draw content from another RDDIB object.  |
-| | **[RDBmp](classRDDLib.comm.sealed#function-rdbmp)**(int w, int h) |
-| | **[RDSoftBmp](classRDDLib.comm.sealed#function-rdsoftbmp)**(int w, int h) |
-| | **[RDPath](classRDDLib.comm.sealed#function-rdpath)**() |
-| void | **[MoveTo](classRDDLib.comm.sealed#function-moveto)**(float x, float y)<br>Perform a move to operation, update current postion.  |
-| void | **[LineTo](classRDDLib.comm.sealed#function-lineto)**(float x, float y)<br>Perform a line to operation from current postiion to specified postion.  |
-| void | **[CurveTo](classRDDLib.comm.sealed#function-curveto)**(float x1, float y1, float x2, float y2, float x3, float y3)<br>Draw a curve from start postiion to specified postion.  |
-| void | **[Close](classRDDLib.comm.sealed#function-close)**()<br>Perform a line to operation from current position to the start position of the path to close it.  |
-| | **[~RDPath](classRDDLib.comm.sealed#function-~rdpath)**() |
-| | **[RDInk](classRDDLib.comm.sealed#function-rdink)**(float width, unsigned int color) |
-| void | **[Down](classRDDLib.comm.sealed#function-down)**(float x, float y)<br>Trigger a down event for ink.  |
-| void | **[Move](classRDDLib.comm.sealed#function-move)**(float x, float y)<br>Trigger a move event for ink.  |
-| void | **[Up](classRDDLib.comm.sealed#function-up)**(float x, float y)<br>Trigger a up event for ink.  |
-| | **[~RDInk](classRDDLib.comm.sealed#function-~rdink)**() |
-| | **[RDMatrix](classRDDLib.comm.sealed#function-rdmatrix)**(float scalex, float scaley, float x0, float y0) |
-| | **[RDMatrix](classRDDLib.comm.sealed#function-rdmatrix)**(float xx, float yx, float xy, float yy, float x0, float y0) |
-| void | **[Invert](classRDDLib.comm.sealed#function-invert)**() |
-| void | **[TransformPath](classRDDLib.comm.sealed#function-transformpath)**([RDPath](classRDDLib.comm.sealed#function-rdpath)^ path)<br>Transform a PDFPath object.  |
-| void | **[TransformInk](classRDDLib.comm.sealed#function-transformink)**([RDInk](classRDDLib.comm.sealed#function-rdink)^ ink)<br>Transform a PDFInk object.  |
-| [RDRect](RDDLib.comm.RDRect) rect)<br>Transform a rectangle.  |
-| [RDPoint](RDDLib.comm.RDPoint) point)<br>Transform a point.  |
+| void | **[SetCMapsPath](RDDLib.comm.sealed#function-setcmapspath)**(String^ cpath, String^ upath)<br>Set paths of cmap and umap resources.  |
+| Boolean | **[SetCMYKICC](RDDLib.comm.sealed#function-setcmykicc)**(String^ path)<br>Set CMYK resource path and load it.  |
+| void | **[FontFileListStart](RDDLib.comm.sealed#function-fontfileliststart)**()<br>Start to load font files.  |
+| void | **[FontFileListAdd](RDDLib.comm.sealed#function-fontfilelistadd)**(String^ path)<br>Add specified font file into font list.  |
+| void | **[FontFileListEnd](RDDLib.comm.sealed#function-fontfilelistend)**()<br>End adding font files to font list.  |
+| bool | **[FontFileMapping](RDDLib.comm.sealed#function-fontfilemapping)**(String^ map_name, String^ name)<br>Map a font with a different font name.  |
+| int | **[GetFaceCount](RDDLib.comm.sealed#function-getfacecount)**()<br>Get available font count.  |
+| String | **[GetFaceName](RDDLib.comm.sealed#function-getfacename)**(int index)<br>Get font face name at specified index position.  |
+| Boolean | **[SetDefaultFont](RDDLib.comm.sealed#function-setdefaultfont)**(String^ collection, String^ name, Boolean fixed)<br>Set a font as default font for specified character set.  |
+| void | **[LoadStdFont](RDDLib.comm.sealed#function-loadstdfont)**(int index, String^ path)<br>Load standard font.  |
+| Boolean | **[SetAnnotFont](RDDLib.comm.sealed#function-setannotfont)**(String^ name)<br>Set font for annotations.  |
+| void | **[SetAnnotTransparence](RDDLib.comm.sealed#function-setannottransparence)**(unsigned int color)<br>Set the transparence property of annotations.  |
+| String | **[GetVersion](RDDLib.comm.sealed#function-getversion)**()<br>Get Radaee core lib version.  |
+| int | **[ActiveLicense](RDDLib.comm.sealed#function-activelicense)**(String^ serial)<br>Activate Radaee lib with specified serial.  |
+| | **[RDDIB](RDDLib.comm.sealed#function-rddib)**(int w, int h) |
+| void | **[Resize](RDDLib.comm.sealed#function-resize)**(int w, int h)<br>Resize current RDDIB object.  |
+| Boolean | **[SaveJPG](RDDLib.comm.sealed#function-savejpg)**(String^ path, int quality)<br>Save RDDIB object to a local JPEG file.  |
+| void | **[Reset](RDDLib.comm.sealed#function-reset)**(unsigned int color)<br>Reset the RDDIB content with specified color.  |
+| void | **[DrawDIB](RDDLib.comm.sealed#function-drawdib)**([RDDIB](RDDLib.comm.sealed#function-rddib)^ src, int x, int y)<br>Draw content from another RDDIB object.  |
+| | **[RDBmp](RDDLib.comm.sealed#function-rdbmp)**(int w, int h) |
+| | **[RDSoftBmp](RDDLib.comm.sealed#function-rdsoftbmp)**(int w, int h) |
+| | **[RDPath](RDDLib.comm.sealed#function-rdpath)**() |
+| void | **[MoveTo](RDDLib.comm.sealed#function-moveto)**(float x, float y)<br>Perform a move to operation, update current postion.  |
+| void | **[LineTo](RDDLib.comm.sealed#function-lineto)**(float x, float y)<br>Perform a line to operation from current postiion to specified postion.  |
+| void | **[CurveTo](RDDLib.comm.sealed#function-curveto)**(float x1, float y1, float x2, float y2, float x3, float y3)<br>Draw a curve from start postiion to specified postion.  |
+| void | **[Close](RDDLib.comm.sealed#function-close)**()<br>Perform a line to operation from current position to the start position of the path to close it.  |
+| | **[~RDPath](RDDLib.comm.sealed#function-~rdpath)**() |
+| | **[RDInk](RDDLib.comm.sealed#function-rdink)**(float width, unsigned int color) |
+| void | **[Down](RDDLib.comm.sealed#function-down)**(float x, float y)<br>Trigger a down event for ink.  |
+| void | **[Move](RDDLib.comm.sealed#function-move)**(float x, float y)<br>Trigger a move event for ink.  |
+| void | **[Up](RDDLib.comm.sealed#function-up)**(float x, float y)<br>Trigger a up event for ink.  |
+| | **[~RDInk](RDDLib.comm.sealed#function-~rdink)**() |
+| | **[RDMatrix](RDDLib.comm.sealed#function-rdmatrix)**(float scalex, float scaley, float x0, float y0) |
+| | **[RDMatrix](RDDLib.comm.sealed#function-rdmatrix)**(float xx, float yx, float xy, float yy, float x0, float y0) |
+| void | **[Invert](RDDLib.comm.sealed#function-invert)**() |
+| void | **[TransformPath](RDDLib.comm.sealed#function-transformpath)**([RDPath](RDDLib.comm.sealed#function-rdpath)^ path)<br>Transform a PDFPath object.  |
+| void | **[TransformInk](RDDLib.comm.sealed#function-transformink)**([RDInk](RDDLib.comm.sealed#function-rdink)^ ink)<br>Transform a PDFInk object.  |
+| [RDRect](RDDLib.comm.RDRect) | **[TransformRect](RDDLib.comm.sealed#function-transformrect)**([RDRect](RDDLib.comm.RDRect) rect)<br>Transform a rectangle.  |
+| [RDPoint](RDDLib.comm.RDPoint) | **[TransformPoint](RDDLib.comm.sealed#function-transformpoint)**([RDPoint](RDDLib.comm.RDPoint) point)<br>Transform a point.  |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| property float | **[ZoomLevel](classRDDLib.comm.sealed#variable-zoomlevel)** <br>Get current zoom level.  |
-| property int | **[Width](classRDDLib.comm.sealed#variable-width)** <br>Get width of the RDDIB.  |
-| [PDF_DIB](UWPCom.h#typedef-pdf-dib) | **[m_dib](classRDDLib.comm.sealed#variable-m-dib)**  |
-| WriteableBitmap | **[m_dib](classRDDLib.comm.sealed#variable-m-dib)**  |
-| [PDF_BMP](UWPCom.h#typedef-pdf-bmp) | **[m_bmp](classRDDLib.comm.sealed#variable-m-bmp)**  |
-| int | **[m_w](classRDDLib.comm.sealed#variable-m-w)**  |
-| int | **[m_h](classRDDLib.comm.sealed#variable-m-h)**  |
-| SoftwareBitmap | **[m_dib](classRDDLib.comm.sealed#variable-m-dib)**  |
-| property int | **[NodesCnt](classRDDLib.comm.sealed#variable-nodescnt)** <br>Get node count of the path.  |
-| [PDF_PATH](UWPCom.h#typedef-pdf-path) | **[m_path](classRDDLib.comm.sealed#variable-m-path)**  |
-| [PDF_INK](UWPCom.h#typedef-pdf-ink) | **[m_ink](classRDDLib.comm.sealed#variable-m-ink)**  |
+| property float | **[ZoomLevel](RDDLib.comm.sealed#variable-zoomlevel)** <br>Get current zoom level.  |
+| property int | **[Width](RDDLib.comm.sealed#variable-width)** <br>Get width of the RDDIB.  |
+| [PDF_DIB](UWPCom.h#typedef-pdf-dib) | **[m_dib](RDDLib.comm.sealed#variable-m-dib)**  |
+| WriteableBitmap | **[m_dib](RDDLib.comm.sealed#variable-m-dib)**  |
+| [PDF_BMP](UWPCom.h#typedef-pdf-bmp) | **[m_bmp](RDDLib.comm.sealed#variable-m-bmp)**  |
+| int | **[m_w](RDDLib.comm.sealed#variable-m-w)**  |
+| int | **[m_h](RDDLib.comm.sealed#variable-m-h)**  |
+| SoftwareBitmap | **[m_dib](RDDLib.comm.sealed#variable-m-dib)**  |
+| property int | **[NodesCnt](RDDLib.comm.sealed#variable-nodescnt)** <br>Get node count of the path.  |
+| [PDF_PATH](UWPCom.h#typedef-pdf-path) | **[m_path](RDDLib.comm.sealed#variable-m-path)**  |
+| [PDF_INK](UWPCom.h#typedef-pdf-ink) | **[m_ink](RDDLib.comm.sealed#variable-m-ink)**  |
 
 ## Public Functions Documentation
 
@@ -768,4 +768,4 @@ PDF_INK m_ink;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

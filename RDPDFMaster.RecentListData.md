@@ -13,13 +13,13 @@ title: RDPDFMaster.RecentListData
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RecentListData](classRDPDFMaster.RecentListData#function-recentlistdata)**() |
+| | **[RecentListData](RDPDFMaster.RecentListData#function-recentlistdata)**() |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| List< [RecentItem](RDPDFMaster.RecentItem) > | **[Items](classRDPDFMaster.RecentListData#property-items)**  |
+| List< [RecentItem](RDPDFMaster.RecentItem) > | **[Items](RDPDFMaster.RecentListData#property-items)**  |
 
 ## Public Functions Documentation
 
@@ -41,4 +41,4 @@ List< RecentItem > Items;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

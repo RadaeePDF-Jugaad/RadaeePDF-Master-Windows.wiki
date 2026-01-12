@@ -13,24 +13,24 @@ title: RDPDFMaster.Modules.FTS.RadaeeFTSManager
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[Init](RDPDFMaster.Modules.FTS.FTS) DB and table if needed.  |
-| async Task< string > | **[AddIndexAsync](RDPDFMaster.Modules.FTS.FTS) DB table.  |
-| string | **[RemoveFromIndex](RDPDFMaster.Modules.FTS.FTS) DB table.  |
-| List< [FTS](RDPDFMaster.Modules.FTS.FTS) > | **[Search](classRDPDFMaster.Modules.FTS.RadaeeFTSManager#function-search)**(PDFDoc document, string query) |
+| void | **[Init](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-init)**()<br>Initializes the [FTS](RDPDFMaster.Modules.FTS.FTS) search mode, creates the [FTS](RDPDFMaster.Modules.FTS.FTS) DB and table if needed.  |
+| async Task< string > | **[AddIndexAsync](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-addindexasync)**(PDFDoc doc, bool selRtoL)<br>Extracts the text from the given document and add it to the [FTS](RDPDFMaster.Modules.FTS.FTS) DB table.  |
+| string | **[RemoveFromIndex](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-removefromindex)**(PDFDoc doc)<br>Removes the given document from the [FTS](RDPDFMaster.Modules.FTS.FTS) DB table.  |
+| List< [FTS](RDPDFMaster.Modules.FTS.FTS) > | **[Search](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-search)**(PDFDoc document, string query) |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[SearchType](classRDPDFMaster.Modules.FTS.RadaeeFTSManager#property-searchtype)**  |
-| bool | **[FTSDocEnabled](classRDPDFMaster.Modules.FTS.RadaeeFTSManager#property-ftsdocenabled)**  |
-| string | **[SearchError](classRDPDFMaster.Modules.FTS.RadaeeFTSManager#property-searcherror)**  |
+| int | **[SearchType](RDPDFMaster.Modules.FTS.RadaeeFTSManager#property-searchtype)**  |
+| bool | **[FTSDocEnabled](RDPDFMaster.Modules.FTS.RadaeeFTSManager#property-ftsdocenabled)**  |
+| string | **[SearchError](RDPDFMaster.Modules.FTS.RadaeeFTSManager#property-searcherror)**  |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const int | **[FtsQueryMinLength](classRDPDFMaster.Modules.FTS.RadaeeFTSManager#variable-ftsqueryminlength)**  |
+| const int | **[FtsQueryMinLength](RDPDFMaster.Modules.FTS.RadaeeFTSManager#variable-ftsqueryminlength)**  |
 
 ## Public Functions Documentation
 
@@ -40,7 +40,7 @@ title: RDPDFMaster.Modules.FTS.RadaeeFTSManager
 static void Init()
 ```
 
-Initializes the [FTS](RDPDFMaster.Modules.FTS.FTS) DB and table if needed. 
+Initializes the [FTS](RDPDFMaster.Modules.FTS.FTS) search mode, creates the [FTS](RDPDFMaster.Modules.FTS.FTS) DB and table if needed. 
 
 ### function AddIndexAsync
 
@@ -122,4 +122,4 @@ static const int FtsQueryMinLength = 3;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

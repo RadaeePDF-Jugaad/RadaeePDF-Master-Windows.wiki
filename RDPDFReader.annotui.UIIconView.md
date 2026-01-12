@@ -15,10 +15,10 @@ Inherits from Button
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UIIconView](classRDPDFReader.annotui.UIIconView#function-uiiconview)**() |
-| void | **[init](classRDPDFReader.annotui.UIIconView#function-init)**(int atype, int icon) |
-| int | **[getIcon](classRDPDFReader.annotui.UIIconView#function-geticon)**() |
-| void | **[setIcon](classRDPDFReader.annotui.UIIconView#function-seticon)**(int icon) |
+| | **[UIIconView](RDPDFReader.annotui.UIIconView#function-uiiconview)**() |
+| void | **[init](RDPDFReader.annotui.UIIconView#function-init)**(int atype, int icon) |
+| int | **[getIcon](RDPDFReader.annotui.UIIconView#function-geticon)**() |
+| void | **[setIcon](RDPDFReader.annotui.UIIconView#function-seticon)**(int icon) |
 
 ## Public Functions Documentation
 
@@ -57,4 +57,4 @@ void setIcon(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

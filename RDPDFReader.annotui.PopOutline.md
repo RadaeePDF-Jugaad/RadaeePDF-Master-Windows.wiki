@@ -15,8 +15,8 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PopOutline](classRDPDFReader.annotui.PopOutline#function-popoutline)**() |
-| void | **[loadOutline](classRDPDFReader.annotui.PopOutline#function-loadoutline)**(PDFDoc doc, RoutedEventHandler callback) |
+| | **[PopOutline](RDPDFReader.annotui.PopOutline#function-popoutline)**() |
+| void | **[loadOutline](RDPDFReader.annotui.PopOutline#function-loadoutline)**(PDFDoc doc, RoutedEventHandler callback) |
 
 ## Public Functions Documentation
 
@@ -39,4 +39,4 @@ void loadOutline(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -28,11 +28,11 @@ title: PDFViewerSDK_Win10
 
 |                | Name           |
 | -------------- | -------------- |
-| delegate void | **[OnDialogCloseHandler](namespacePDFViewerSDK_Win10#function-ondialogclosehandler)**(string password) |
-| delegate void | **[OnPageCloseHandler](namespacePDFViewerSDK_Win10#function-onpageclosehandler)**(PDFView.PDFPos pos) |
-| delegate void | **[OnCloseSaveDialogHandler](namespacePDFViewerSDK_Win10#function-onclosesavedialoghandler)**(int button) |
-| delegate void | **[OnCloseDialogHandler](namespacePDFViewerSDK_Win10#function-onclosedialoghandler)**(String subject, String content, bool cancel, bool edit) |
-| delegate void | **[OnCloseSelectDialogHandler](namespacePDFViewerSDK_Win10#function-oncloseselectdialoghandler)**(string selection, int selectType, bool cancel) |
+| delegate void | **[OnDialogCloseHandler](PDFViewerSDK_Win10#function-ondialogclosehandler)**(string password) |
+| delegate void | **[OnPageCloseHandler](PDFViewerSDK_Win10#function-onpageclosehandler)**(PDFView.PDFPos pos) |
+| delegate void | **[OnCloseSaveDialogHandler](PDFViewerSDK_Win10#function-onclosesavedialoghandler)**(int button) |
+| delegate void | **[OnCloseDialogHandler](PDFViewerSDK_Win10#function-onclosedialoghandler)**(String subject, String content, bool cancel, bool edit) |
+| delegate void | **[OnCloseSelectDialogHandler](PDFViewerSDK_Win10#function-oncloseselectdialoghandler)**(string selection, int selectType, bool cancel) |
 
 
 ## Functions Documentation
@@ -93,4 +93,4 @@ delegate void OnCloseSelectDialogHandler(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

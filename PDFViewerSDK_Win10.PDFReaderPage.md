@@ -16,36 +16,36 @@ Inherits from Page, PDFView.PDFViewListener
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnPageCloseHandler](namespacePDFViewerSDK_Win10#function-onpageclosehandler) | **[OnPageClose](classPDFViewerSDK_Win10.PDFReaderPage#event-onpageclose)**() |
+| [OnPageCloseHandler](PDFViewerSDK_Win10#function-onpageclosehandler) | **[OnPageClose](PDFViewerSDK_Win10.PDFReaderPage#event-onpageclose)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFReaderPage](classPDFViewerSDK_Win10.PDFReaderPage#function-pdfreaderpage)**() |
-| void | **[OnPDFPageChanged](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfpagechanged)**(int pageno) |
-| bool | **[OnPDFSingleTapped](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfsingletapped)**(float x, float y) |
-| void | **[OnPDFLongPressed](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdflongpressed)**(float x, float y) |
-| void | **[OnPDFFound](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdffound)**(bool found) |
-| void | **[OnPDFPageDisplayed](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfpagedisplayed)**(Canvas canvas, PDFVPage vpage) |
-| void | **[OnPDFSelecting](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfselecting)**(Canvas canvas, PDFRect rect1, PDFRect rect2) |
-| string | **[Between](classPDFViewerSDK_Win10.PDFReaderPage#function-between)**(string STR, string FirstString, string LastString) |
-| void | **[OnPDFSelected](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfselected)**() |
-| void | **[OnPDFAnnotClicked](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotclicked)**(PDFPage page, PDFAnnot annot) |
-| void | **[OnPDFAnnotEnd](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotend)**() |
-| void | **[OnPDFAnnotGoto](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotgoto)**(int pageno) |
-| async void | **[OnPDFAnnotURI](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfannoturi)**(string uri) |
-| async Task | **[OnPDFAnnotRichMediaAsync](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotrichmediaasync)**(PDFAnnot annot) |
-| void | **[OnPDFAnnotPopup](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotpopup)**(PDFAnnot annot, string subj, string text) |
-| async void | **[OnPDFAnnotRemoteDest](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotremotedest)**(string dest) |
-| async void | **[OnPDFAnnotFileLink](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotfilelink)**(string filelink) |
-| void | **[OnPDFPageTapped](classPDFViewerSDK_Win10.PDFReaderPage#function-onpdfpagetapped)**(PDFVPage vpage) |
+| | **[PDFReaderPage](PDFViewerSDK_Win10.PDFReaderPage#function-pdfreaderpage)**() |
+| void | **[OnPDFPageChanged](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfpagechanged)**(int pageno) |
+| bool | **[OnPDFSingleTapped](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfsingletapped)**(float x, float y) |
+| void | **[OnPDFLongPressed](PDFViewerSDK_Win10.PDFReaderPage#function-onpdflongpressed)**(float x, float y) |
+| void | **[OnPDFFound](PDFViewerSDK_Win10.PDFReaderPage#function-onpdffound)**(bool found) |
+| void | **[OnPDFPageDisplayed](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfpagedisplayed)**(Canvas canvas, PDFVPage vpage) |
+| void | **[OnPDFSelecting](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfselecting)**(Canvas canvas, PDFRect rect1, PDFRect rect2) |
+| string | **[Between](PDFViewerSDK_Win10.PDFReaderPage#function-between)**(string STR, string FirstString, string LastString) |
+| void | **[OnPDFSelected](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfselected)**() |
+| void | **[OnPDFAnnotClicked](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotclicked)**(PDFPage page, PDFAnnot annot) |
+| void | **[OnPDFAnnotEnd](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotend)**() |
+| void | **[OnPDFAnnotGoto](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotgoto)**(int pageno) |
+| async void | **[OnPDFAnnotURI](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfannoturi)**(string uri) |
+| async Task | **[OnPDFAnnotRichMediaAsync](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotrichmediaasync)**(PDFAnnot annot) |
+| void | **[OnPDFAnnotPopup](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotpopup)**(PDFAnnot annot, string subj, string text) |
+| async void | **[OnPDFAnnotRemoteDest](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotremotedest)**(string dest) |
+| async void | **[OnPDFAnnotFileLink](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfannotfilelink)**(string filelink) |
+| void | **[OnPDFPageTapped](PDFViewerSDK_Win10.PDFReaderPage#function-onpdfpagetapped)**(PDFVPage vpage) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override void | **[OnNavigatedTo](classPDFViewerSDK_Win10.PDFReaderPage#function-onnavigatedto)**(NavigationEventArgs e)<br>在此页将要在 Frame 中显示时进行调用。  |
+| override void | **[OnNavigatedTo](PDFViewerSDK_Win10.PDFReaderPage#function-onnavigatedto)**(NavigationEventArgs e)<br>在此页将要在 Frame 中显示时进行调用。  |
 
 ## Public Events Documentation
 
@@ -243,4 +243,4 @@ override void OnNavigatedTo(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

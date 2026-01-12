@@ -15,8 +15,8 @@ Inherits from IValueConverter
 
 |                | Name           |
 | -------------- | -------------- |
-| object | **[Convert](classRDPDFMaster.TitleToImageConverter#function-convert)**(object value, Type targetType, object parameter, string language) |
-| object | **[ConvertBack](classRDPDFMaster.TitleToImageConverter#function-convertback)**(object value, Type targetType, object parameter, string language) |
+| object | **[Convert](RDPDFMaster.TitleToImageConverter#function-convert)**(object value, Type targetType, object parameter, string language) |
+| object | **[ConvertBack](RDPDFMaster.TitleToImageConverter#function-convertback)**(object value, Type targetType, object parameter, string language) |
 
 ## Public Functions Documentation
 
@@ -46,4 +46,4 @@ object ConvertBack(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

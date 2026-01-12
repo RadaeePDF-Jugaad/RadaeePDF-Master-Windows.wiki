@@ -13,14 +13,14 @@ title: PDFReader.util.ComboListDataSet
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[Init](classPDFReader.util.ComboListDataSet#function-init)**(PDFAnnot annot) |
+| void | **[Init](PDFReader.util.ComboListDataSet#function-init)**(PDFAnnot annot) |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[Length](classPDFReader.util.ComboListDataSet#property-length)**  |
-| List< [ComboItem](PDFReader.util.ComboItem) > | **[Items](classPDFReader.util.ComboListDataSet#property-items)**  |
+| int | **[Length](PDFReader.util.ComboListDataSet#property-length)**  |
+| List< [ComboItem](PDFReader.util.ComboItem) > | **[Items](PDFReader.util.ComboListDataSet#property-items)**  |
 
 ## Public Functions Documentation
 
@@ -51,4 +51,4 @@ List< ComboItem > Items;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

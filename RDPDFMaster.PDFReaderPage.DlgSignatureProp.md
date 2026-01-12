@@ -15,7 +15,7 @@ Inherits from ContentDialog
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DlgSignatureProp](classRDPDFMaster.PDFReaderPage.DlgSignatureProp#function-dlgsignatureprop)**(PDFSign sign, PDFDoc doc) |
+| | **[DlgSignatureProp](RDPDFMaster.PDFReaderPage.DlgSignatureProp#function-dlgsignatureprop)**(PDFSign sign, PDFDoc doc) |
 
 ## Public Functions Documentation
 
@@ -31,4 +31,4 @@ DlgSignatureProp(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

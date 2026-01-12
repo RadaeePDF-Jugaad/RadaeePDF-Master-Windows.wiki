@@ -15,10 +15,10 @@ Inherits from Button
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UILStyleButton](classRDPDFReader.annotui.UILStyleButton#function-uilstylebutton)**() |
-| float[] | **[getDash](classRDPDFReader.annotui.UILStyleButton#function-getdash)**() |
-| void | **[setDash](classRDPDFReader.annotui.UILStyleButton#function-setdash)**(float[] dash) |
-| void | **[init](classRDPDFReader.annotui.UILStyleButton#function-init)**(RelativePanel root) |
+| | **[UILStyleButton](RDPDFReader.annotui.UILStyleButton#function-uilstylebutton)**() |
+| float[] | **[getDash](RDPDFReader.annotui.UILStyleButton#function-getdash)**() |
+| void | **[setDash](RDPDFReader.annotui.UILStyleButton#function-setdash)**(float[] dash) |
+| void | **[init](RDPDFReader.annotui.UILStyleButton#function-init)**(RelativePanel root) |
 
 ## Public Functions Documentation
 
@@ -56,4 +56,4 @@ void init(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

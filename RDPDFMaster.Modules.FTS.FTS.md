@@ -13,16 +13,16 @@ title: RDPDFMaster.Modules.FTS.FTS
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[PageIndex](classRDPDFMaster.Modules.FTS.FTS#property-pageindex)**  |
-| int | **[PageNumber](classRDPDFMaster.Modules.FTS.FTS#property-pagenumber)**  |
-| int | **[Occurrences](classRDPDFMaster.Modules.FTS.FTS#property-occurrences)**  |
-| double | **[RectTop](classRDPDFMaster.Modules.FTS.FTS#property-recttop)**  |
-| double | **[RectLeft](classRDPDFMaster.Modules.FTS.FTS#property-rectleft)**  |
-| double | **[RectRight](classRDPDFMaster.Modules.FTS.FTS#property-rectright)**  |
-| double | **[RectBottom](classRDPDFMaster.Modules.FTS.FTS#property-rectbottom)**  |
-| string | **[Text](classRDPDFMaster.Modules.FTS.FTS#property-text)**  |
-| string | **[Snippet](classRDPDFMaster.Modules.FTS.FTS#property-snippet)**  |
-| string | **[Document](classRDPDFMaster.Modules.FTS.FTS#property-document)**  |
+| int | **[PageIndex](RDPDFMaster.Modules.FTS.FTS#property-pageindex)**  |
+| int | **[PageNumber](RDPDFMaster.Modules.FTS.FTS#property-pagenumber)**  |
+| int | **[Occurrences](RDPDFMaster.Modules.FTS.FTS#property-occurrences)**  |
+| double | **[RectTop](RDPDFMaster.Modules.FTS.FTS#property-recttop)**  |
+| double | **[RectLeft](RDPDFMaster.Modules.FTS.FTS#property-rectleft)**  |
+| double | **[RectRight](RDPDFMaster.Modules.FTS.FTS#property-rectright)**  |
+| double | **[RectBottom](RDPDFMaster.Modules.FTS.FTS#property-rectbottom)**  |
+| string | **[Text](RDPDFMaster.Modules.FTS.FTS#property-text)**  |
+| string | **[Snippet](RDPDFMaster.Modules.FTS.FTS#property-snippet)**  |
+| string | **[Document](RDPDFMaster.Modules.FTS.FTS#property-document)**  |
 
 ## Public Property Documentation
 
@@ -98,4 +98,4 @@ string Document;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

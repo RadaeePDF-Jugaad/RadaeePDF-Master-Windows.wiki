@@ -15,9 +15,9 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UIColorView](classRDPDFReader.annotui.UIColorView#function-uicolorview)**() |
-| void | **[init](classRDPDFReader.annotui.UIColorView#function-init)**(uint color, bool has_enbale, RoutedEventHandler onOK, RoutedEventHandler onCancel) |
-| uint | **[getColor](classRDPDFReader.annotui.UIColorView#function-getcolor)**() |
+| | **[UIColorView](RDPDFReader.annotui.UIColorView#function-uicolorview)**() |
+| void | **[init](RDPDFReader.annotui.UIColorView#function-init)**(uint color, bool has_enbale, RoutedEventHandler onOK, RoutedEventHandler onCancel) |
+| uint | **[getColor](RDPDFReader.annotui.UIColorView#function-getcolor)**() |
 
 ## Public Functions Documentation
 
@@ -49,4 +49,4 @@ uint getColor()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

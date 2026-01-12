@@ -15,29 +15,29 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnPageClicked](namespaceRDPDFReader#function-onpageclicked) | **[PageClickedEvent](classRDPDFReader.UIPageItem#event-pageclickedevent)**() |
+| [OnPageClicked](RDPDFReader#function-onpageclicked) | **[PageClickedEvent](RDPDFReader.UIPageItem#event-pageclickedevent)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UIPageItem](classRDPDFReader.UIPageItem#function-uipageitem)**() |
-| void | **[ui_init](classRDPDFReader.UIPageItem#function-ui-init)**(PDFDoc doc, int pageno, TappedEventHandler onDelete) |
-| void | **[ui_destroy](classRDPDFReader.UIPageItem#function-ui-destroy)**() |
-| void | **[ui_clear](classRDPDFReader.UIPageItem#function-ui-clear)**() |
-| void | **[ui_setpos](classRDPDFReader.UIPageItem#function-ui-setpos)**(double x, double y) |
-| void | **[ui_update](classRDPDFReader.UIPageItem#function-ui-update)**() |
-| bool | **[bk_render](classRDPDFReader.UIPageItem#function-bk-render)**() |
-| bool | **[bk_clear](classRDPDFReader.UIPageItem#function-bk-clear)**() |
-| bool | **[ui_render_start](classRDPDFReader.UIPageItem#function-ui-render-start)**() |
-| bool | **[ui_render_end](classRDPDFReader.UIPageItem#function-ui-render-end)**() |
+| | **[UIPageItem](RDPDFReader.UIPageItem#function-uipageitem)**() |
+| void | **[ui_init](RDPDFReader.UIPageItem#function-ui-init)**(PDFDoc doc, int pageno, TappedEventHandler onDelete) |
+| void | **[ui_destroy](RDPDFReader.UIPageItem#function-ui-destroy)**() |
+| void | **[ui_clear](RDPDFReader.UIPageItem#function-ui-clear)**() |
+| void | **[ui_setpos](RDPDFReader.UIPageItem#function-ui-setpos)**(double x, double y) |
+| void | **[ui_update](RDPDFReader.UIPageItem#function-ui-update)**() |
+| bool | **[bk_render](RDPDFReader.UIPageItem#function-bk-render)**() |
+| bool | **[bk_clear](RDPDFReader.UIPageItem#function-bk-clear)**() |
+| bool | **[ui_render_start](RDPDFReader.UIPageItem#function-ui-render-start)**() |
+| bool | **[ui_render_end](RDPDFReader.UIPageItem#function-ui-render-end)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[m_rotate](classRDPDFReader.UIPageItem#variable-m-rotate)**  |
-| bool | **[m_deleted](classRDPDFReader.UIPageItem#variable-m-deleted)**  |
+| int | **[m_rotate](RDPDFReader.UIPageItem#variable-m-rotate)**  |
+| bool | **[m_deleted](RDPDFReader.UIPageItem#variable-m-deleted)**  |
 
 ## Public Events Documentation
 
@@ -145,4 +145,4 @@ bool m_deleted;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

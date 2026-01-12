@@ -15,11 +15,11 @@ Inherits from StackPanel
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MenuAnnot](classRDPDFReader.annotui.MenuAnnot#function-menuannot)**() |
-| void | **[init](classRDPDFReader.annotui.MenuAnnot#function-init)**(RoutedEventHandler onPerform, RoutedEventHandler onEdit, RoutedEventHandler onRemove, RoutedEventHandler onProperty) |
-| void | **[uninit](classRDPDFReader.annotui.MenuAnnot#function-uninit)**(RoutedEventHandler onPerform, RoutedEventHandler onEdit, RoutedEventHandler onRemove, RoutedEventHandler onProperty) |
-| void | **[show](classRDPDFReader.annotui.MenuAnnot#function-show)**(RelativePanel parent, int atype, Point pt) |
-| void | **[dismiss](classRDPDFReader.annotui.MenuAnnot#function-dismiss)**() |
+| | **[MenuAnnot](RDPDFReader.annotui.MenuAnnot#function-menuannot)**() |
+| void | **[init](RDPDFReader.annotui.MenuAnnot#function-init)**(RoutedEventHandler onPerform, RoutedEventHandler onEdit, RoutedEventHandler onRemove, RoutedEventHandler onProperty) |
+| void | **[uninit](RDPDFReader.annotui.MenuAnnot#function-uninit)**(RoutedEventHandler onPerform, RoutedEventHandler onEdit, RoutedEventHandler onRemove, RoutedEventHandler onProperty) |
+| void | **[show](RDPDFReader.annotui.MenuAnnot#function-show)**(RelativePanel parent, int atype, Point pt) |
+| void | **[dismiss](RDPDFReader.annotui.MenuAnnot#function-dismiss)**() |
 
 ## Public Functions Documentation
 
@@ -74,4 +74,4 @@ void dismiss()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

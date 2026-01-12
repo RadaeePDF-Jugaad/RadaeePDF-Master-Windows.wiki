@@ -13,13 +13,13 @@ title: PDFViewerSDK_Win10.RecentListData
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RecentListData](classPDFViewerSDK_Win10.RecentListData#function-recentlistdata)**() |
+| | **[RecentListData](PDFViewerSDK_Win10.RecentListData#function-recentlistdata)**() |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| List< [Item](PDFViewerSDK_Win10.Item) > | **[Items](classPDFViewerSDK_Win10.RecentListData#property-items)**  |
+| List< [Item](PDFViewerSDK_Win10.Item) > | **[Items](PDFViewerSDK_Win10.RecentListData#property-items)**  |
 
 ## Public Functions Documentation
 
@@ -41,4 +41,4 @@ List< Item > Items;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

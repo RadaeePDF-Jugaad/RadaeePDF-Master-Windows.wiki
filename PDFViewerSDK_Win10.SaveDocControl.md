@@ -15,16 +15,16 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnCloseSaveDialogHandler](namespacePDFViewerSDK__Win10#function-onclosesavedialoghandler) | **[onSaveDialogClose](classPDFViewerSDK__Win10.SaveDocControl#event-onsavedialogclose)**() |
+| [OnCloseSaveDialogHandler](PDFViewerSDK_Win10#function-onclosesavedialoghandler) | **[onSaveDialogClose](PDFViewerSDK_Win10.SaveDocControl#event-onsavedialogclose)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SaveDocControl](classPDFViewerSDK__Win10.SaveDocControl#function-savedoccontrol)**() |
-| void | **[dismiss](classPDFViewerSDK__Win10.SaveDocControl#function-dismiss)**() |
-| void | **[show](classPDFViewerSDK__Win10.SaveDocControl#function-show)**() |
-| bool | **[isShown](classPDFViewerSDK__Win10.SaveDocControl#function-isshown)**() |
+| | **[SaveDocControl](PDFViewerSDK_Win10.SaveDocControl#function-savedoccontrol)**() |
+| void | **[dismiss](PDFViewerSDK_Win10.SaveDocControl#function-dismiss)**() |
+| void | **[show](PDFViewerSDK_Win10.SaveDocControl#function-show)**() |
+| bool | **[isShown](PDFViewerSDK_Win10.SaveDocControl#function-isshown)**() |
 
 ## Public Events Documentation
 
@@ -67,4 +67,4 @@ bool isShown()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

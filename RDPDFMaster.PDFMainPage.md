@@ -16,19 +16,19 @@ Inherits from Page
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFMainPage](classRDPDFMaster.PDFMainPage#function-pdfmainpage)**() |
+| | **[PDFMainPage](RDPDFMaster.PDFMainPage#function-pdfmainpage)**() |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override async void | **[OnNavigatedTo](classRDPDFMaster.PDFMainPage#function-onnavigatedto)**(NavigationEventArgs e) |
+| override async void | **[OnNavigatedTo](RDPDFMaster.PDFMainPage#function-onnavigatedto)**(NavigationEventArgs e) |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| string | **[FileToken](classRDPDFMaster.PDFMainPage#property-filetoken)**  |
+| string | **[FileToken](RDPDFMaster.PDFMainPage#property-filetoken)**  |
 
 ## Public Functions Documentation
 
@@ -61,4 +61,4 @@ static string FileToken;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

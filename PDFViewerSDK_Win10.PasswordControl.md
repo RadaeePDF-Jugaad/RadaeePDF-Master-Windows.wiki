@@ -15,17 +15,17 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnDialogCloseHandler](namespacePDFViewerSDK_Win10#function-ondialogclosehandler) | **[OnDialogClose](classPDFViewerSDK_Win10.PasswordControl#event-ondialogclose)**() |
+| [OnDialogCloseHandler](PDFViewerSDK_Win10#function-ondialogclosehandler) | **[OnDialogClose](PDFViewerSDK_Win10.PasswordControl#event-ondialogclose)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PasswordControl](classPDFViewerSDK_Win10.PasswordControl#function-passwordcontrol)**() |
-| void | **[showHint](classPDFViewerSDK_Win10.PasswordControl#function-showhint)**() |
-| bool | **[isShowing](classPDFViewerSDK_Win10.PasswordControl#function-isshowing)**() |
-| void | **[Show](classPDFViewerSDK_Win10.PasswordControl#function-show)**() |
-| void | **[Dismiss](classPDFViewerSDK_Win10.PasswordControl#function-dismiss)**() |
+| | **[PasswordControl](PDFViewerSDK_Win10.PasswordControl#function-passwordcontrol)**() |
+| void | **[showHint](PDFViewerSDK_Win10.PasswordControl#function-showhint)**() |
+| bool | **[isShowing](PDFViewerSDK_Win10.PasswordControl#function-isshowing)**() |
+| void | **[Show](PDFViewerSDK_Win10.PasswordControl#function-show)**() |
+| void | **[Dismiss](PDFViewerSDK_Win10.PasswordControl#function-dismiss)**() |
 
 ## Public Events Documentation
 
@@ -75,4 +75,4 @@ void Dismiss()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -15,15 +15,15 @@ Inherits from [RDDLib::comm::IRDStream](RDDLib.comm.IRDStream)
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[Open](classRDDLib.util.PDFStreamWrap#function-open)**(Stream stream) |
-| virtual void | **[Close](classRDDLib.util.PDFStreamWrap#function-close)**()<br>Close the stream.  |
-| virtual void | **[Flush](classRDDLib.util.PDFStreamWrap#function-flush)**()<br>Flush changes into stream.  |
-| virtual long | **[GetLength](classRDDLib.util.PDFStreamWrap#function-getlength)**()<br>Get available data length.  |
-| virtual long | **[GetPosition](classRDDLib.util.PDFStreamWrap#function-getposition)**()<br>Get current position in the stream.  |
-| virtual int | **[Read](classRDDLib.util.PDFStreamWrap#function-read)**(byte[] buf) |
-| virtual bool | **[SetPosition](classRDDLib.util.PDFStreamWrap#function-setposition)**(long pos) |
-| virtual int | **[Write](classRDDLib.util.PDFStreamWrap#function-write)**(byte[] buf) |
-| virtual bool | **[Writeable](classRDDLib.util.PDFStreamWrap#function-writeable)**()<br>Get if the stream writeable.  |
+| void | **[Open](RDDLib.util.PDFStreamWrap#function-open)**(Stream stream) |
+| virtual void | **[Close](RDDLib.util.PDFStreamWrap#function-close)**()<br>Close the stream.  |
+| virtual void | **[Flush](RDDLib.util.PDFStreamWrap#function-flush)**()<br>Flush changes into stream.  |
+| virtual long | **[GetLength](RDDLib.util.PDFStreamWrap#function-getlength)**()<br>Get available data length.  |
+| virtual long | **[GetPosition](RDDLib.util.PDFStreamWrap#function-getposition)**()<br>Get current position in the stream.  |
+| virtual int | **[Read](RDDLib.util.PDFStreamWrap#function-read)**(byte[] buf) |
+| virtual bool | **[SetPosition](RDDLib.util.PDFStreamWrap#function-setposition)**(long pos) |
+| virtual int | **[Write](RDDLib.util.PDFStreamWrap#function-write)**(byte[] buf) |
+| virtual bool | **[Writeable](RDDLib.util.PDFStreamWrap#function-writeable)**()<br>Get if the stream writeable.  |
 
 ## Public Functions Documentation
 
@@ -44,7 +44,7 @@ virtual void Close()
 
 Close the stream. 
 
-**Reimplements**: [RDDLib::comm::IRDStream::Close](interfaceRDDLib.comm.IRDStream#function-close)
+**Reimplements**: [RDDLib::comm::IRDStream::Close](RDDLib.comm.IRDStream#function-close)
 
 
 ### function Flush
@@ -55,7 +55,7 @@ virtual void Flush()
 
 Flush changes into stream. 
 
-**Reimplements**: [RDDLib::comm::IRDStream::Flush](interfaceRDDLib.comm.IRDStream#function-flush)
+**Reimplements**: [RDDLib::comm::IRDStream::Flush](RDDLib.comm.IRDStream#function-flush)
 
 
 ### function GetLength
@@ -68,7 +68,7 @@ Get available data length.
 
 **Return**: Length of the data
 
-**Reimplements**: [RDDLib::comm::IRDStream::GetLength](interfaceRDDLib.comm.IRDStream#function-getlength)
+**Reimplements**: [RDDLib::comm::IRDStream::GetLength](RDDLib.comm.IRDStream#function-getlength)
 
 
 ### function GetPosition
@@ -81,7 +81,7 @@ Get current position in the stream.
 
 **Return**: Index of the position
 
-**Reimplements**: [RDDLib::comm::IRDStream::GetPosition](interfaceRDDLib.comm.IRDStream#function-getposition)
+**Reimplements**: [RDDLib::comm::IRDStream::GetPosition](RDDLib.comm.IRDStream#function-getposition)
 
 
 ### function Read
@@ -121,9 +121,9 @@ Get if the stream writeable.
 
 **Return**: True or false
 
-**Reimplements**: [RDDLib::comm::IRDStream::Writeable](interfaceRDDLib.comm.IRDStream#function-writeable)
+**Reimplements**: [RDDLib::comm::IRDStream::Writeable](RDDLib.comm.IRDStream#function-writeable)
 
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

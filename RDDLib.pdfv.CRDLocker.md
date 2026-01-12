@@ -17,16 +17,16 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDLocker](classRDDLib.pdfv.CRDLocker#function-crdlocker)**() |
-| | **[~CRDLocker](classRDDLib.pdfv.CRDLocker#function-~crdlocker)**() |
-| void | **[lock](classRDDLib.pdfv.CRDLocker#function-lock)**() |
-| void | **[unlock](classRDDLib.pdfv.CRDLocker#function-unlock)**() |
+| | **[CRDLocker](RDDLib.pdfv.CRDLocker#function-crdlocker)**() |
+| | **[~CRDLocker](RDDLib.pdfv.CRDLocker#function-~crdlocker)**() |
+| void | **[lock](RDDLib.pdfv.CRDLocker#function-lock)**() |
+| void | **[unlock](RDDLib.pdfv.CRDLocker#function-unlock)**() |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| CRITICAL_SECTION | **[csLocker](classRDDLib.pdfv.CRDLocker#variable-cslocker)**  |
+| CRITICAL_SECTION | **[csLocker](RDDLib.pdfv.CRDLocker#variable-cslocker)**  |
 
 ## Public Functions Documentation
 
@@ -69,4 +69,4 @@ CRITICAL_SECTION csLocker;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

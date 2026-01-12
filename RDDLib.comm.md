@@ -20,8 +20,8 @@ title: RDDLib.comm
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class| **[RD_RENDER_MODE](namespaceRDDLib.comm#enum-rd-render-mode)** { mode_poor = 0, mode_normal = 1, mode_best = 2} |
-| enum class| **[RD_ERROR](namespaceRDDLib.comm#enum-rd-error)** { err_ok, err_invalid_para, err_open, err_password, err_encrypt, err_bad_file} |
+| enum class| **[RD_RENDER_MODE](RDDLib.comm#enum-rd-render-mode)** { mode_poor = 0, mode_normal = 1, mode_best = 2} |
+| enum class| **[RD_ERROR](RDDLib.comm#enum-rd-error)** { err_ok, err_invalid_para, err_open, err_password, err_encrypt, err_bad_file} |
 
 ## Types Documentation
 
@@ -57,4 +57,4 @@ title: RDDLib.comm
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

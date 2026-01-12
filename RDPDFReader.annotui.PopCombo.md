@@ -13,9 +13,9 @@ title: RDPDFReader.annotui.PopCombo
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PopCombo](classRDPDFReader.annotui.PopCombo#function-popcombo)**() |
-| void | **[show](classRDPDFReader.annotui.PopCombo#function-show)**(RelativePanel parent, Rect rect, float scale, String[] opts, RoutedEventHandler tapped) |
-| void | **[dismiss](classRDPDFReader.annotui.PopCombo#function-dismiss)**() |
+| | **[PopCombo](RDPDFReader.annotui.PopCombo#function-popcombo)**() |
+| void | **[show](RDPDFReader.annotui.PopCombo#function-show)**(RelativePanel parent, Rect rect, float scale, String[] opts, RoutedEventHandler tapped) |
+| void | **[dismiss](RDPDFReader.annotui.PopCombo#function-dismiss)**() |
 
 ## Public Functions Documentation
 
@@ -48,4 +48,4 @@ void dismiss()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

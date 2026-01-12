@@ -13,11 +13,11 @@ title: RDPDFMaster.Modules.FTS.TextExtractor.Block
 
 |                | Name           |
 | -------------- | -------------- |
-| string | **[Text](classRDPDFMaster.Modules.FTS.TextExtractor.Block#property-text)**  |
-| double | **[RectTop](classRDPDFMaster.Modules.FTS.TextExtractor.Block#property-recttop)**  |
-| double | **[RectLeft](classRDPDFMaster.Modules.FTS.TextExtractor.Block#property-rectleft)**  |
-| double | **[RectRight](classRDPDFMaster.Modules.FTS.TextExtractor.Block#property-rectright)**  |
-| double | **[RectBottom](classRDPDFMaster.Modules.FTS.TextExtractor.Block#property-rectbottom)**  |
+| string | **[Text](RDPDFMaster.Modules.FTS.TextExtractor.Block#property-text)**  |
+| double | **[RectTop](RDPDFMaster.Modules.FTS.TextExtractor.Block#property-recttop)**  |
+| double | **[RectLeft](RDPDFMaster.Modules.FTS.TextExtractor.Block#property-rectleft)**  |
+| double | **[RectRight](RDPDFMaster.Modules.FTS.TextExtractor.Block#property-rectright)**  |
+| double | **[RectBottom](RDPDFMaster.Modules.FTS.TextExtractor.Block#property-rectbottom)**  |
 
 ## Public Property Documentation
 
@@ -58,4 +58,4 @@ double RectBottom;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

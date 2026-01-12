@@ -15,10 +15,10 @@ Inherits from Button
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UILHeadButton](classRDPDFReader.annotui.UILHeadButton#function-uilheadbutton)**() |
-| int | **[getHead](classRDPDFReader.annotui.UILHeadButton#function-gethead)**() |
-| void | **[setHead](classRDPDFReader.annotui.UILHeadButton#function-sethead)**(int head) |
-| void | **[init](classRDPDFReader.annotui.UILHeadButton#function-init)**(RelativePanel root) |
+| | **[UILHeadButton](RDPDFReader.annotui.UILHeadButton#function-uilheadbutton)**() |
+| int | **[getHead](RDPDFReader.annotui.UILHeadButton#function-gethead)**() |
+| void | **[setHead](RDPDFReader.annotui.UILHeadButton#function-sethead)**(int head) |
+| void | **[init](RDPDFReader.annotui.UILHeadButton#function-init)**(RelativePanel root) |
 
 ## Public Functions Documentation
 
@@ -56,4 +56,4 @@ void init(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

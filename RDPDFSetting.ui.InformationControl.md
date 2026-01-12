@@ -15,10 +15,10 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[InformationControl](classRDPDFSetting.ui.InformationControl#function-informationcontrol)**() |
-| void | **[show](classRDPDFSetting.ui.InformationControl#function-show)**() |
-| void | **[dismiss](classRDPDFSetting.ui.InformationControl#function-dismiss)**() |
-| bool | **[isShown](classRDPDFSetting.ui.InformationControl#function-isshown)**() |
+| | **[InformationControl](RDPDFSetting.ui.InformationControl#function-informationcontrol)**() |
+| void | **[show](RDPDFSetting.ui.InformationControl#function-show)**() |
+| void | **[dismiss](RDPDFSetting.ui.InformationControl#function-dismiss)**() |
+| bool | **[isShown](RDPDFSetting.ui.InformationControl#function-isshown)**() |
 
 ## Public Functions Documentation
 
@@ -52,4 +52,4 @@ bool isShown()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

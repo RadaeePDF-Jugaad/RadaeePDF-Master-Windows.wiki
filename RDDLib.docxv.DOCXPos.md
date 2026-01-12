@@ -16,9 +16,9 @@ title: RDDLib.docxv.DOCXPos
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[x](structRDDLib.docxv.DOCXPos#variable-x)**  |
-| double | **[y](structRDDLib.docxv.DOCXPos#variable-y)**  |
-| int | **[pageno](structRDDLib.docxv.DOCXPos#variable-pageno)**  |
+| double | **[x](RDDLib.docxv.DOCXPos#variable-x)**  |
+| double | **[y](RDDLib.docxv.DOCXPos#variable-y)**  |
+| int | **[pageno](RDDLib.docxv.DOCXPos#variable-pageno)**  |
 
 ## Public Attributes Documentation
 
@@ -45,4 +45,4 @@ int pageno;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

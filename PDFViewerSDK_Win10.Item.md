@@ -13,15 +13,15 @@ title: PDFViewerSDK_Win10.Item
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Item](classPDFViewerSDK_Win10.Item#function-item)**(String token) |
-| void | **[OnPropertyChanged](classPDFViewerSDK_Win10.Item#function-onpropertychanged)**(String propertyName) |
-| String | **[get_token](classPDFViewerSDK_Win10.Item#function-get-token)**() |
+| | **[Item](PDFViewerSDK_Win10.Item#function-item)**(String token) |
+| void | **[OnPropertyChanged](PDFViewerSDK_Win10.Item#function-onpropertychanged)**(String propertyName) |
+| String | **[get_token](PDFViewerSDK_Win10.Item#function-get-token)**() |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| String | **[Title](classPDFViewerSDK_Win10.Item#property-title)**  |
+| String | **[Title](PDFViewerSDK_Win10.Item#property-title)**  |
 
 ## Public Functions Documentation
 
@@ -61,4 +61,4 @@ String Title;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

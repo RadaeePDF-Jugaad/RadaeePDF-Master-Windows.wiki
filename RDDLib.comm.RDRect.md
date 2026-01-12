@@ -16,10 +16,10 @@ title: RDDLib.comm.RDRect
 
 |                | Name           |
 | -------------- | -------------- |
-| float | **[left](structRDDLib.comm.RDRect#variable-left)**  |
-| float | **[top](structRDDLib.comm.RDRect#variable-top)**  |
-| float | **[right](structRDDLib.comm.RDRect#variable-right)**  |
-| float | **[bottom](structRDDLib.comm.RDRect#variable-bottom)**  |
+| float | **[left](RDDLib.comm.RDRect#variable-left)**  |
+| float | **[top](RDDLib.comm.RDRect#variable-top)**  |
+| float | **[right](RDDLib.comm.RDRect#variable-right)**  |
+| float | **[bottom](RDDLib.comm.RDRect#variable-bottom)**  |
 
 ## Public Attributes Documentation
 
@@ -53,4 +53,4 @@ float bottom;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

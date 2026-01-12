@@ -13,15 +13,15 @@ title: RDPDFMaster.Modules.FTS.FTSTable.FTSEntry
 
 |                | Name           |
 | -------------- | -------------- |
-| string | **[Id](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-id)**  |
-| string | **[TableName](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-tablename)**  |
-| string | **[DocName](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-docname)**  |
-| string | **[PageIndex](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-pageindex)**  |
-| string | **[RectLeft](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-rectleft)**  |
-| string | **[RectTop](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-recttop)**  |
-| string | **[RectRight](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-rectright)**  |
-| string | **[RectBottom](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-rectbottom)**  |
-| string | **[Text](classRDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-text)**  |
+| string | **[Id](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-id)**  |
+| string | **[TableName](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-tablename)**  |
+| string | **[DocName](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-docname)**  |
+| string | **[PageIndex](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-pageindex)**  |
+| string | **[RectLeft](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-rectleft)**  |
+| string | **[RectTop](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-recttop)**  |
+| string | **[RectRight](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-rectright)**  |
+| string | **[RectBottom](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-rectbottom)**  |
+| string | **[Text](RDPDFMaster.Modules.FTS.FTSTable.FTSEntry#variable-text)**  |
 
 ## Public Attributes Documentation
 
@@ -90,4 +90,4 @@ static string Text = "text";
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

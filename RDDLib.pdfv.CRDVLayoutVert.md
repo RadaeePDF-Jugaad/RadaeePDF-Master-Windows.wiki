@@ -19,22 +19,22 @@ Inherits from [RDDLib::pdfv::CRDVLayout](RDDLib.pdfv.CRDVLayout)
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[ALIGN](classRDDLib.pdfv.CRDVLayoutVert#enum-align)** { ALIGN_CENTER = 0, ALIGN_LEFT = 1, ALIGN_RIGHT = 2} |
+| enum| **[ALIGN](RDDLib.pdfv.CRDVLayoutVert#enum-align)** { ALIGN_CENTER = 0, ALIGN_LEFT = 1, ALIGN_RIGHT = 2} |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVLayoutVert](classRDDLib.pdfv.CRDVLayoutVert#function-crdvlayoutvert)**([ALIGN](classRDDLib.pdfv.CRDVLayoutVert#enum-align) align, bool same_width) |
-| virtual int | **[vGetPage](classRDDLib.pdfv.CRDVLayoutVert#function-vgetpage)**(double vx, double vy) |
-| virtual void | **[vLayout](classRDDLib.pdfv.CRDVLayoutVert#function-vlayout)**(double scale) |
+| | **[CRDVLayoutVert](RDDLib.pdfv.CRDVLayoutVert#function-crdvlayoutvert)**([ALIGN](RDDLib.pdfv.CRDVLayoutVert#enum-align) align, bool same_width) |
+| virtual int | **[vGetPage](RDDLib.pdfv.CRDVLayoutVert#function-vgetpage)**(double vx, double vy) |
+| virtual void | **[vLayout](RDDLib.pdfv.CRDVLayoutVert#function-vlayout)**(double scale) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [ALIGN](classRDDLib.pdfv.CRDVLayoutVert#enum-align) | **[m_align](classRDDLib.pdfv.CRDVLayoutVert#variable-m-align)**  |
-| bool | **[m_same_width](classRDDLib.pdfv.CRDVLayoutVert#variable-m-same-width)**  |
+| [ALIGN](RDDLib.pdfv.CRDVLayoutVert#enum-align) | **[m_align](RDDLib.pdfv.CRDVLayoutVert#variable-m-align)**  |
+| bool | **[m_same_width](RDDLib.pdfv.CRDVLayoutVert#variable-m-same-width)**  |
 
 ## Additional inherited members
 
@@ -42,65 +42,65 @@ Inherits from [RDDLib::pdfv::CRDVLayout](RDDLib.pdfv.CRDVLayout)
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVLayout](classRDDLib.pdfv.CRDVLayout#function-crdvlayout)**() |
-| virtual | **[~CRDVLayout](classRDDLib.pdfv.CRDVLayout#function-~crdvlayout)**() |
-| void | **[vOpen](RDDLib.pdfv.IVCallback) ^ callback, int page_gap) |
-| void | **[vClose](classRDDLib.pdfv.CRDVLayout#function-vclose)**() |
-| void | **[vSetPos](RDDLib.pdfv.PDFPos) & pos) |
-| void | **[vGotoPage](classRDDLib.pdfv.CRDVLayout#function-vgotopage)**(int pageno) |
-| [PDFPos](RDDLib.pdfv.PDFPos) | **[vGetPos](classRDDLib.pdfv.CRDVLayout#function-vgetpos)**(double vx, double vy) |
-| void | **[vResize](classRDDLib.pdfv.CRDVLayout#function-vresize)**(double cx, double cy) |
-| void | **[vZoomStart](classRDDLib.pdfv.CRDVLayout#function-vzoomstart)**() |
-| void | **[vZoomConfirm](classRDDLib.pdfv.CRDVLayout#function-vzoomconfirm)**() |
-| void | **[vZoomSet](classRDDLib.pdfv.CRDVLayout#function-vzoomset)**(double zoom) |
-| virtual void | **[vDraw](classRDDLib.pdfv.CRDVLayout#function-vdraw)**() |
-| void | **[vDrawFind](classRDDLib.pdfv.CRDVLayout#function-vdrawfind)**(double offx, double offy) |
-| double | **[vGetX](classRDDLib.pdfv.CRDVLayout#function-vgetx)**() |
-| void | **[vSetX](classRDDLib.pdfv.CRDVLayout#function-vsetx)**(double x) |
-| double | **[vGetY](classRDDLib.pdfv.CRDVLayout#function-vgety)**() |
-| void | **[vSetY](classRDDLib.pdfv.CRDVLayout#function-vsety)**(double y) |
-| bool | **[vGetAutoFit](classRDDLib.pdfv.CRDVLayout#function-vgetautofit)**() |
-| void | **[vSetAutoFit](classRDDLib.pdfv.CRDVLayout#function-vsetautofit)**(bool val) |
-| double | **[vGetScale](classRDDLib.pdfv.CRDVLayout#function-vgetscale)**() |
-| void | **[vFindStart](classRDDLib.pdfv.CRDVLayout#function-vfindstart)**(String ^ key, bool match_case, bool whole_word) |
-| void | **[vFindGoto](classRDDLib.pdfv.CRDVLayout#function-vfindgoto)**() |
-| int | **[vFind](classRDDLib.pdfv.CRDVLayout#function-vfind)**(int dir) |
-| void | **[vFindEnd](classRDDLib.pdfv.CRDVLayout#function-vfindend)**() |
-| bool | **[vHasFind](classRDDLib.pdfv.CRDVLayout#function-vhasfind)**() |
-| double | **[vGetLayW](classRDDLib.pdfv.CRDVLayout#function-vgetlayw)**() |
-| double | **[vGetLayH](classRDDLib.pdfv.CRDVLayout#function-vgetlayh)**() |
-| double | **[vGetVW](classRDDLib.pdfv.CRDVLayout#function-vgetvw)**() |
-| double | **[vGetVH](classRDDLib.pdfv.CRDVLayout#function-vgetvh)**() |
+| | **[CRDVLayout](RDDLib.pdfv.CRDVLayout#function-crdvlayout)**() |
+| virtual | **[~CRDVLayout](RDDLib.pdfv.CRDVLayout#function-~crdvlayout)**() |
+| void | **[vOpen](RDDLib.pdfv.CRDVLayout#function-vopen)**(PDFDoc ^ doc, [IVCallback](RDDLib.pdfv.IVCallback) ^ callback, int page_gap) |
+| void | **[vClose](RDDLib.pdfv.CRDVLayout#function-vclose)**() |
+| void | **[vSetPos](RDDLib.pdfv.CRDVLayout#function-vsetpos)**(double vx, double vy, const [PDFPos](RDDLib.pdfv.PDFPos) & pos) |
+| void | **[vGotoPage](RDDLib.pdfv.CRDVLayout#function-vgotopage)**(int pageno) |
+| [PDFPos](RDDLib.pdfv.PDFPos) | **[vGetPos](RDDLib.pdfv.CRDVLayout#function-vgetpos)**(double vx, double vy) |
+| void | **[vResize](RDDLib.pdfv.CRDVLayout#function-vresize)**(double cx, double cy) |
+| void | **[vZoomStart](RDDLib.pdfv.CRDVLayout#function-vzoomstart)**() |
+| void | **[vZoomConfirm](RDDLib.pdfv.CRDVLayout#function-vzoomconfirm)**() |
+| void | **[vZoomSet](RDDLib.pdfv.CRDVLayout#function-vzoomset)**(double zoom) |
+| virtual void | **[vDraw](RDDLib.pdfv.CRDVLayout#function-vdraw)**() |
+| void | **[vDrawFind](RDDLib.pdfv.CRDVLayout#function-vdrawfind)**(double offx, double offy) |
+| double | **[vGetX](RDDLib.pdfv.CRDVLayout#function-vgetx)**() |
+| void | **[vSetX](RDDLib.pdfv.CRDVLayout#function-vsetx)**(double x) |
+| double | **[vGetY](RDDLib.pdfv.CRDVLayout#function-vgety)**() |
+| void | **[vSetY](RDDLib.pdfv.CRDVLayout#function-vsety)**(double y) |
+| bool | **[vGetAutoFit](RDDLib.pdfv.CRDVLayout#function-vgetautofit)**() |
+| void | **[vSetAutoFit](RDDLib.pdfv.CRDVLayout#function-vsetautofit)**(bool val) |
+| double | **[vGetScale](RDDLib.pdfv.CRDVLayout#function-vgetscale)**() |
+| void | **[vFindStart](RDDLib.pdfv.CRDVLayout#function-vfindstart)**(String ^ key, bool match_case, bool whole_word) |
+| void | **[vFindGoto](RDDLib.pdfv.CRDVLayout#function-vfindgoto)**() |
+| int | **[vFind](RDDLib.pdfv.CRDVLayout#function-vfind)**(int dir) |
+| void | **[vFindEnd](RDDLib.pdfv.CRDVLayout#function-vfindend)**() |
+| bool | **[vHasFind](RDDLib.pdfv.CRDVLayout#function-vhasfind)**() |
+| double | **[vGetLayW](RDDLib.pdfv.CRDVLayout#function-vgetlayw)**() |
+| double | **[vGetLayH](RDDLib.pdfv.CRDVLayout#function-vgetlayh)**() |
+| double | **[vGetVW](RDDLib.pdfv.CRDVLayout#function-vgetvw)**() |
+| double | **[vGetVH](RDDLib.pdfv.CRDVLayout#function-vgetvh)**() |
 
 **Protected Functions inherited from [RDDLib::pdfv::CRDVLayout](RDDLib.pdfv.CRDVLayout)**
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual void | **[v_flush_range](classRDDLib.pdfv.CRDVLayout#function-v-flush-range)**() |
+| virtual void | **[v_flush_range](RDDLib.pdfv.CRDVLayout#function-v-flush-range)**() |
 
 **Protected Attributes inherited from [RDDLib::pdfv::CRDVLayout](RDDLib.pdfv.CRDVLayout)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [IVCallback](RDDLib.pdfv.IVCallback) | **[m_callback](classRDDLib.pdfv.CRDVLayout#variable-m-callback)**  |
-| PDFDoc | **[m_doc](classRDDLib.pdfv.CRDVLayout#variable-m-doc)**  |
-| [CRDVPage](RDDLib.pdfv.CRDVPage) * | **[m_pages](classRDDLib.pdfv.CRDVLayout#variable-m-pages)**  |
-| [CRDVFinder](RDDLib.pdfv.CRDVFinder) | **[m_finder](classRDDLib.pdfv.CRDVLayout#variable-m-finder)**  |
-| int | **[m_pages_cnt](classRDDLib.pdfv.CRDVLayout#variable-m-pages-cnt)**  |
-| int | **[m_page_gap](classRDDLib.pdfv.CRDVLayout#variable-m-page-gap)**  |
-| double | **[m_scale](classRDDLib.pdfv.CRDVLayout#variable-m-scale)**  |
-| double | **[m_vx](classRDDLib.pdfv.CRDVLayout#variable-m-vx)**  |
-| double | **[m_vy](classRDDLib.pdfv.CRDVLayout#variable-m-vy)**  |
-| double | **[m_vw](classRDDLib.pdfv.CRDVLayout#variable-m-vw)**  |
-| double | **[m_vh](classRDDLib.pdfv.CRDVLayout#variable-m-vh)**  |
-| double | **[m_layw](classRDDLib.pdfv.CRDVLayout#variable-m-layw)**  |
-| double | **[m_layh](classRDDLib.pdfv.CRDVLayout#variable-m-layh)**  |
-| int | **[m_pageno1](classRDDLib.pdfv.CRDVLayout#variable-m-pageno1)**  |
-| int | **[m_pageno2](classRDDLib.pdfv.CRDVLayout#variable-m-pageno2)**  |
-| double | **[m_dpi](classRDDLib.pdfv.CRDVLayout#variable-m-dpi)**  |
-| bool | **[m_auto_fit](classRDDLib.pdfv.CRDVLayout#variable-m-auto-fit)**  |
-| bool | **[m_closing](classRDDLib.pdfv.CRDVLayout#variable-m-closing)**  |
-| [CRDVThread](RDDLib.pdfv.CRDVThread) | **[m_thread](classRDDLib.pdfv.CRDVLayout#variable-m-thread)**  |
+| [IVCallback](RDDLib.pdfv.IVCallback) | **[m_callback](RDDLib.pdfv.CRDVLayout#variable-m-callback)**  |
+| PDFDoc | **[m_doc](RDDLib.pdfv.CRDVLayout#variable-m-doc)**  |
+| [CRDVPage](RDDLib.pdfv.CRDVPage) * | **[m_pages](RDDLib.pdfv.CRDVLayout#variable-m-pages)**  |
+| [CRDVFinder](RDDLib.pdfv.CRDVFinder) | **[m_finder](RDDLib.pdfv.CRDVLayout#variable-m-finder)**  |
+| int | **[m_pages_cnt](RDDLib.pdfv.CRDVLayout#variable-m-pages-cnt)**  |
+| int | **[m_page_gap](RDDLib.pdfv.CRDVLayout#variable-m-page-gap)**  |
+| double | **[m_scale](RDDLib.pdfv.CRDVLayout#variable-m-scale)**  |
+| double | **[m_vx](RDDLib.pdfv.CRDVLayout#variable-m-vx)**  |
+| double | **[m_vy](RDDLib.pdfv.CRDVLayout#variable-m-vy)**  |
+| double | **[m_vw](RDDLib.pdfv.CRDVLayout#variable-m-vw)**  |
+| double | **[m_vh](RDDLib.pdfv.CRDVLayout#variable-m-vh)**  |
+| double | **[m_layw](RDDLib.pdfv.CRDVLayout#variable-m-layw)**  |
+| double | **[m_layh](RDDLib.pdfv.CRDVLayout#variable-m-layh)**  |
+| int | **[m_pageno1](RDDLib.pdfv.CRDVLayout#variable-m-pageno1)**  |
+| int | **[m_pageno2](RDDLib.pdfv.CRDVLayout#variable-m-pageno2)**  |
+| double | **[m_dpi](RDDLib.pdfv.CRDVLayout#variable-m-dpi)**  |
+| bool | **[m_auto_fit](RDDLib.pdfv.CRDVLayout#variable-m-auto-fit)**  |
+| bool | **[m_closing](RDDLib.pdfv.CRDVLayout#variable-m-closing)**  |
+| [CRDVThread](RDDLib.pdfv.CRDVThread) | **[m_thread](RDDLib.pdfv.CRDVLayout#variable-m-thread)**  |
 
 
 ## Public Types Documentation
@@ -138,7 +138,7 @@ inline virtual int vGetPage(
 ```
 
 
-**Reimplements**: [RDDLib::pdfv::CRDVLayout::vGetPage](classRDDLib.pdfv.CRDVLayout#function-vgetpage)
+**Reimplements**: [RDDLib::pdfv::CRDVLayout::vGetPage](RDDLib.pdfv.CRDVLayout#function-vgetpage)
 
 
 ### function vLayout
@@ -150,7 +150,7 @@ inline virtual void vLayout(
 ```
 
 
-**Reimplements**: [RDDLib::pdfv::CRDVLayout::vLayout](classRDDLib.pdfv.CRDVLayout#function-vlayout)
+**Reimplements**: [RDDLib::pdfv::CRDVLayout::vLayout](RDDLib.pdfv.CRDVLayout#function-vlayout)
 
 
 ## Public Attributes Documentation
@@ -171,4 +171,4 @@ bool m_same_width;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -13,14 +13,14 @@ title: PDFViewerSDK_Win10.MenuDataSet
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[Init](classPDFViewerSDK_Win10.MenuDataSet#function-init)**(PDFDoc doc) |
+| void | **[Init](PDFViewerSDK_Win10.MenuDataSet#function-init)**(PDFDoc doc) |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[Length](classPDFViewerSDK_Win10.MenuDataSet#property-length)**  |
-| List< [MenuItem](PDFViewerSDK_Win10.MenuItem) > | **[Items](classPDFViewerSDK_Win10.MenuDataSet#property-items)**  |
+| int | **[Length](PDFViewerSDK_Win10.MenuDataSet#property-length)**  |
+| List< [MenuItem](PDFViewerSDK_Win10.MenuItem) > | **[Items](PDFViewerSDK_Win10.MenuDataSet#property-items)**  |
 
 ## Public Functions Documentation
 
@@ -51,4 +51,4 @@ List< MenuItem > Items;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

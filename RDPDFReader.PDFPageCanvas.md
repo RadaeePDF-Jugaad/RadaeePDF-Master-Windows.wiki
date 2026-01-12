@@ -15,22 +15,22 @@ Inherits from Canvas
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFPageCanvas](classRDPDFReader.PDFPageCanvas#function-pdfpagecanvas)**(PDFDoc doc) |
+| | **[PDFPageCanvas](RDPDFReader.PDFPageCanvas#function-pdfpagecanvas)**(PDFDoc doc) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override Windows.Foundation.Size | **[MeasureOverride](classRDPDFReader.PDFPageCanvas#function-measureoverride)**(Windows.Foundation.Size size) |
-| override Windows.Foundation.Size | **[ArrangeOverride](classRDPDFReader.PDFPageCanvas#function-arrangeoverride)**(Windows.Foundation.Size finalSize) |
+| override Windows.Foundation.Size | **[MeasureOverride](RDPDFReader.PDFPageCanvas#function-measureoverride)**(Windows.Foundation.Size size) |
+| override Windows.Foundation.Size | **[ArrangeOverride](RDPDFReader.PDFPageCanvas#function-arrangeoverride)**(Windows.Foundation.Size finalSize) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const int | **[CELL_W](classRDPDFReader.PDFPageCanvas#variable-cell-w)**  |
-| const int | **[CELL_H](classRDPDFReader.PDFPageCanvas#variable-cell-h)**  |
-| const int | **[CELL_GAP](classRDPDFReader.PDFPageCanvas#variable-cell-gap)**  |
+| const int | **[CELL_W](RDPDFReader.PDFPageCanvas#variable-cell-w)**  |
+| const int | **[CELL_H](RDPDFReader.PDFPageCanvas#variable-cell-h)**  |
+| const int | **[CELL_GAP](RDPDFReader.PDFPageCanvas#variable-cell-gap)**  |
 
 ## Public Functions Documentation
 
@@ -88,4 +88,4 @@ static const int CELL_GAP = 8;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

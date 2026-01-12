@@ -17,47 +17,47 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVBlk](classRDDLib.pdfv.CRDVBlk#function-crdvblk)**(PDFDoc^ doc, int pageno, double scale, int x, int y, int w, int h, double ph) |
-| | **[CRDVBlk](classRDDLib.pdfv.CRDVBlk#function-crdvblk)**(const CRDVBlk * src) |
-| | **[~CRDVBlk](classRDDLib.pdfv.CRDVBlk#function-~crdvblk)**() |
-| void | **[bk_render](classRDDLib.pdfv.CRDVBlk#function-bk-render)**() |
-| bool | **[ui_start](classRDDLib.pdfv.CRDVBlk#function-ui-start)**() |
-| bool | **[ui_end](RDDLib.pdfv.IVCallback)^ canvas) |
-| void | **[ui_cancel](RDDLib.pdfv.IVCallback)^ canvas) |
-| bool | **[ui_is_cancel](classRDDLib.pdfv.CRDVBlk#function-ui-is-cancel)**() |
-| void | **[ui_draw](RDDLib.pdfv.IVCallback)^ canvas, double orgx, double orgy) |
-| void | **[ui_draw](RDDLib.pdfv.IVCallback)^ canvas, int orgx, int orgy) |
-| bool | **[isCross](classRDDLib.pdfv.CRDVBlk#function-iscross)**(double left, double top, double right, double bottom) |
-| bool | **[isRender](classRDDLib.pdfv.CRDVBlk#function-isrender)**() |
-| bool | **[isFinished](classRDDLib.pdfv.CRDVBlk#function-isfinished)**() |
-| double | **[GetX](classRDDLib.pdfv.CRDVBlk#function-getx)**() |
-| double | **[GetY](classRDDLib.pdfv.CRDVBlk#function-gety)**() |
-| double | **[GetRight](classRDDLib.pdfv.CRDVBlk#function-getright)**() |
-| double | **[GetBottom](classRDDLib.pdfv.CRDVBlk#function-getbottom)**() |
-| double | **[GetW](classRDDLib.pdfv.CRDVBlk#function-getw)**() |
-| double | **[GetH](classRDDLib.pdfv.CRDVBlk#function-geth)**() |
-| int | **[GetPageNo](classRDDLib.pdfv.CRDVBlk#function-getpageno)**() |
+| | **[CRDVBlk](RDDLib.pdfv.CRDVBlk#function-crdvblk)**(PDFDoc^ doc, int pageno, double scale, int x, int y, int w, int h, double ph) |
+| | **[CRDVBlk](RDDLib.pdfv.CRDVBlk#function-crdvblk)**(const CRDVBlk * src) |
+| | **[~CRDVBlk](RDDLib.pdfv.CRDVBlk#function-~crdvblk)**() |
+| void | **[bk_render](RDDLib.pdfv.CRDVBlk#function-bk-render)**() |
+| bool | **[ui_start](RDDLib.pdfv.CRDVBlk#function-ui-start)**() |
+| bool | **[ui_end](RDDLib.pdfv.CRDVBlk#function-ui-end)**([IVCallback](RDDLib.pdfv.IVCallback)^ canvas) |
+| void | **[ui_cancel](RDDLib.pdfv.CRDVBlk#function-ui-cancel)**([IVCallback](RDDLib.pdfv.IVCallback)^ canvas) |
+| bool | **[ui_is_cancel](RDDLib.pdfv.CRDVBlk#function-ui-is-cancel)**() |
+| void | **[ui_draw](RDDLib.pdfv.CRDVBlk#function-ui-draw)**([IVCallback](RDDLib.pdfv.IVCallback)^ canvas, double orgx, double orgy) |
+| void | **[ui_draw](RDDLib.pdfv.CRDVBlk#function-ui-draw)**([IVCallback](RDDLib.pdfv.IVCallback)^ canvas, int orgx, int orgy) |
+| bool | **[isCross](RDDLib.pdfv.CRDVBlk#function-iscross)**(double left, double top, double right, double bottom) |
+| bool | **[isRender](RDDLib.pdfv.CRDVBlk#function-isrender)**() |
+| bool | **[isFinished](RDDLib.pdfv.CRDVBlk#function-isfinished)**() |
+| double | **[GetX](RDDLib.pdfv.CRDVBlk#function-getx)**() |
+| double | **[GetY](RDDLib.pdfv.CRDVBlk#function-gety)**() |
+| double | **[GetRight](RDDLib.pdfv.CRDVBlk#function-getright)**() |
+| double | **[GetBottom](RDDLib.pdfv.CRDVBlk#function-getbottom)**() |
+| double | **[GetW](RDDLib.pdfv.CRDVBlk#function-getw)**() |
+| double | **[GetH](RDDLib.pdfv.CRDVBlk#function-geth)**() |
+| int | **[GetPageNo](RDDLib.pdfv.CRDVBlk#function-getpageno)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[m_x](classRDDLib.pdfv.CRDVBlk#variable-m-x)**  |
-| int | **[m_y](classRDDLib.pdfv.CRDVBlk#variable-m-y)**  |
-| int | **[m_w](classRDDLib.pdfv.CRDVBlk#variable-m-w)**  |
-| int | **[m_h](classRDDLib.pdfv.CRDVBlk#variable-m-h)**  |
-| double | **[m_ph](classRDDLib.pdfv.CRDVBlk#variable-m-ph)**  |
-| int | **[m_status](classRDDLib.pdfv.CRDVBlk#variable-m-status)**  |
-| int | **[m_pageno](classRDDLib.pdfv.CRDVBlk#variable-m-pageno)**  |
-| double | **[m_scale](classRDDLib.pdfv.CRDVBlk#variable-m-scale)**  |
-| [PDF_DOC](UWPCom.h#typedef-pdf-doc) | **[m_doc](classRDDLib.pdfv.CRDVBlk#variable-m-doc)**  |
-| [PDF_PAGE](UWPPDF.h#typedef-pdf-page) | **[m_page](classRDDLib.pdfv.CRDVBlk#variable-m-page)**  |
-| [PDF_DIB](UWPCom.h#typedef-pdf-dib) | **[m_dib](classRDDLib.pdfv.CRDVBlk#variable-m-dib)**  |
-| Image | **[m_img](classRDDLib.pdfv.CRDVBlk#variable-m-img)**  |
-| WriteableBitmap | **[m_bmp](classRDDLib.pdfv.CRDVBlk#variable-m-bmp)**  |
-| bool | **[m_attached](classRDDLib.pdfv.CRDVBlk#variable-m-attached)**  |
-| RDBmp | **[m_def_bmp](classRDDLib.pdfv.CRDVBlk#variable-m-def-bmp)**  |
-| int | **[m_cell_size](classRDDLib.pdfv.CRDVBlk#variable-m-cell-size)**  |
+| int | **[m_x](RDDLib.pdfv.CRDVBlk#variable-m-x)**  |
+| int | **[m_y](RDDLib.pdfv.CRDVBlk#variable-m-y)**  |
+| int | **[m_w](RDDLib.pdfv.CRDVBlk#variable-m-w)**  |
+| int | **[m_h](RDDLib.pdfv.CRDVBlk#variable-m-h)**  |
+| double | **[m_ph](RDDLib.pdfv.CRDVBlk#variable-m-ph)**  |
+| int | **[m_status](RDDLib.pdfv.CRDVBlk#variable-m-status)**  |
+| int | **[m_pageno](RDDLib.pdfv.CRDVBlk#variable-m-pageno)**  |
+| double | **[m_scale](RDDLib.pdfv.CRDVBlk#variable-m-scale)**  |
+| [PDF_DOC](UWPCom.h#typedef-pdf-doc) | **[m_doc](RDDLib.pdfv.CRDVBlk#variable-m-doc)**  |
+| [PDF_PAGE](UWPPDF.h#typedef-pdf-page) | **[m_page](RDDLib.pdfv.CRDVBlk#variable-m-page)**  |
+| [PDF_DIB](UWPCom.h#typedef-pdf-dib) | **[m_dib](RDDLib.pdfv.CRDVBlk#variable-m-dib)**  |
+| Image | **[m_img](RDDLib.pdfv.CRDVBlk#variable-m-img)**  |
+| WriteableBitmap | **[m_bmp](RDDLib.pdfv.CRDVBlk#variable-m-bmp)**  |
+| bool | **[m_attached](RDDLib.pdfv.CRDVBlk#variable-m-attached)**  |
+| RDBmp | **[m_def_bmp](RDDLib.pdfv.CRDVBlk#variable-m-def-bmp)**  |
+| int | **[m_cell_size](RDDLib.pdfv.CRDVBlk#variable-m-cell-size)**  |
 
 ## Public Functions Documentation
 
@@ -345,4 +345,4 @@ static int m_cell_size = 0;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

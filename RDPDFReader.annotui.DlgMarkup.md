@@ -15,8 +15,8 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DlgMarkup](classRDPDFReader.annotui.DlgMarkup#function-dlgmarkup)**() |
-| int | **[getSelType](classRDPDFReader.annotui.DlgMarkup#function-getseltype)**() |
+| | **[DlgMarkup](RDPDFReader.annotui.DlgMarkup#function-dlgmarkup)**() |
+| int | **[getSelType](RDPDFReader.annotui.DlgMarkup#function-getseltype)**() |
 
 ## Public Functions Documentation
 
@@ -36,4 +36,4 @@ int getSelType()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

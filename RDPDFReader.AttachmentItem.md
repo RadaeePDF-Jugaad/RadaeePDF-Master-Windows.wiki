@@ -13,8 +13,8 @@ title: RDPDFReader.AttachmentItem
 
 |                | Name           |
 | -------------- | -------------- |
-| string | **[ESName](classRDPDFReader.AttachmentItem#variable-esname)**  |
-| int | **[index](classRDPDFReader.AttachmentItem#variable-index)**  |
+| string | **[ESName](RDPDFReader.AttachmentItem#variable-esname)**  |
+| int | **[index](RDPDFReader.AttachmentItem#variable-index)**  |
 
 ## Public Attributes Documentation
 
@@ -34,4 +34,4 @@ int index;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -15,11 +15,11 @@ Inherits from Button
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UIColorButton](classRDPDFReader.annotui.UIColorButton#function-uicolorbutton)**() |
-| uint | **[getColor](classRDPDFReader.annotui.UIColorButton#function-getcolor)**() |
-| void | **[setColor](classRDPDFReader.annotui.UIColorButton#function-setcolor)**(uint color) |
-| void | **[setHasEnable](classRDPDFReader.annotui.UIColorButton#function-sethasenable)**(bool has) |
-| void | **[init](classRDPDFReader.annotui.UIColorButton#function-init)**(RelativePanel root) |
+| | **[UIColorButton](RDPDFReader.annotui.UIColorButton#function-uicolorbutton)**() |
+| uint | **[getColor](RDPDFReader.annotui.UIColorButton#function-getcolor)**() |
+| void | **[setColor](RDPDFReader.annotui.UIColorButton#function-setcolor)**(uint color) |
+| void | **[setHasEnable](RDPDFReader.annotui.UIColorButton#function-sethasenable)**(bool has) |
+| void | **[init](RDPDFReader.annotui.UIColorButton#function-init)**(RelativePanel root) |
 
 ## Public Functions Documentation
 
@@ -66,4 +66,4 @@ void init(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

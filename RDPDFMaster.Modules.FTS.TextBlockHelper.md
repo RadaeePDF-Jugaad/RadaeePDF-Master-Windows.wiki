@@ -13,14 +13,14 @@ title: RDPDFMaster.Modules.FTS.TextBlockHelper
 
 |                | Name           |
 | -------------- | -------------- |
-| string | **[GetFormattedText](classRDPDFMaster.Modules.FTS.TextBlockHelper#function-getformattedtext)**(DependencyObject obj) |
-| void | **[SetFormattedText](classRDPDFMaster.Modules.FTS.TextBlockHelper#function-setformattedtext)**(DependencyObject obj, string value) |
+| string | **[GetFormattedText](RDPDFMaster.Modules.FTS.TextBlockHelper#function-getformattedtext)**(DependencyObject obj) |
+| void | **[SetFormattedText](RDPDFMaster.Modules.FTS.TextBlockHelper#function-setformattedtext)**(DependencyObject obj, string value) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| readonly DependencyProperty | **[FormattedTextProperty](classRDPDFMaster.Modules.FTS.TextBlockHelper#variable-formattedtextproperty)**  |
+| readonly DependencyProperty | **[FormattedTextProperty](RDPDFMaster.Modules.FTS.TextBlockHelper#variable-formattedtextproperty)**  |
 
 ## Public Functions Documentation
 
@@ -56,4 +56,4 @@ new PropertyMetadata(string.Empty, FormattedTextChanged));
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

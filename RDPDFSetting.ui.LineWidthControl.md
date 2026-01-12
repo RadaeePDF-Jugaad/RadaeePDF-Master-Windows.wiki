@@ -15,21 +15,21 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class| **[LineType](classRDPDFSetting.ui.LineWidthControl#enum-linetype)** { TypeInk, TypeRect, TypeEllipse} |
+| enum class| **[LineType](RDPDFSetting.ui.LineWidthControl#enum-linetype)** { TypeInk, TypeRect, TypeEllipse} |
 
 ## Public Events
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnLineWidthDialogClosedHandler](namespaceRDPDFSetting.ui#function-onlinewidthdialogclosedhandler) | **[OnLineWidthDialogClosed](classRDPDFSetting.ui.LineWidthControl#event-onlinewidthdialogclosed)**() |
+| [OnLineWidthDialogClosedHandler](RDPDFSetting.ui#function-onlinewidthdialogclosedhandler) | **[OnLineWidthDialogClosed](RDPDFSetting.ui.LineWidthControl#event-onlinewidthdialogclosed)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LineWidthControl](classRDPDFSetting.ui.LineWidthControl#function-linewidthcontrol)**([LineType](classRDPDFSetting.ui.LineWidthControl#enum-linetype) type) |
-| void | **[show](classRDPDFSetting.ui.LineWidthControl#function-show)**() |
-| void | **[dismiss](classRDPDFSetting.ui.LineWidthControl#function-dismiss)**() |
+| | **[LineWidthControl](RDPDFSetting.ui.LineWidthControl#function-linewidthcontrol)**([LineType](RDPDFSetting.ui.LineWidthControl#enum-linetype) type) |
+| void | **[show](RDPDFSetting.ui.LineWidthControl#function-show)**() |
+| void | **[dismiss](RDPDFSetting.ui.LineWidthControl#function-dismiss)**() |
 
 ## Public Types Documentation
 
@@ -80,4 +80,4 @@ void dismiss()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

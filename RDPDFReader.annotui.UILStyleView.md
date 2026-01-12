@@ -15,9 +15,9 @@ Inherits from Button
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UILStyleView](classRDPDFReader.annotui.UILStyleView#function-uilstyleview)**() |
-| float[] | **[getDash](classRDPDFReader.annotui.UILStyleView#function-getdash)**() |
-| void | **[setDash](classRDPDFReader.annotui.UILStyleView#function-setdash)**(float[] dash) |
+| | **[UILStyleView](RDPDFReader.annotui.UILStyleView#function-uilstyleview)**() |
+| float[] | **[getDash](RDPDFReader.annotui.UILStyleView#function-getdash)**() |
+| void | **[setDash](RDPDFReader.annotui.UILStyleView#function-setdash)**(float[] dash) |
 
 ## Public Functions Documentation
 
@@ -46,4 +46,4 @@ void setDash(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

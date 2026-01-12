@@ -15,19 +15,19 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnCloseDialogHandler](namespacePDFViewerSDK_Win10#function-onclosedialoghandler) | **[OnCloseDialog](classPDFViewerSDK_Win10.TextAnnotControl#event-onclosedialog)**() |
+| [OnCloseDialogHandler](PDFViewerSDK_Win10#function-onclosedialoghandler) | **[OnCloseDialog](PDFViewerSDK_Win10.TextAnnotControl#event-onclosedialog)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TextAnnotControl](classPDFViewerSDK_Win10.TextAnnotControl#function-textannotcontrol)**() |
-| | **[TextAnnotControl](classPDFViewerSDK_Win10.TextAnnotControl#function-textannotcontrol)**(String subject, String content) |
-| void | **[SetContent](classPDFViewerSDK_Win10.TextAnnotControl#function-setcontent)**(String subject, String content) |
-| void | **[SetAnnot](classPDFViewerSDK_Win10.TextAnnotControl#function-setannot)**(PDFAnnot annot) |
-| void | **[show](classPDFViewerSDK_Win10.TextAnnotControl#function-show)**() |
-| void | **[dismiss](classPDFViewerSDK_Win10.TextAnnotControl#function-dismiss)**() |
-| bool | **[isShown](classPDFViewerSDK_Win10.TextAnnotControl#function-isshown)**() |
+| | **[TextAnnotControl](PDFViewerSDK_Win10.TextAnnotControl#function-textannotcontrol)**() |
+| | **[TextAnnotControl](PDFViewerSDK_Win10.TextAnnotControl#function-textannotcontrol)**(String subject, String content) |
+| void | **[SetContent](PDFViewerSDK_Win10.TextAnnotControl#function-setcontent)**(String subject, String content) |
+| void | **[SetAnnot](PDFViewerSDK_Win10.TextAnnotControl#function-setannot)**(PDFAnnot annot) |
+| void | **[show](PDFViewerSDK_Win10.TextAnnotControl#function-show)**() |
+| void | **[dismiss](PDFViewerSDK_Win10.TextAnnotControl#function-dismiss)**() |
+| bool | **[isShown](PDFViewerSDK_Win10.TextAnnotControl#function-isshown)**() |
 
 ## Public Events Documentation
 
@@ -99,4 +99,4 @@ bool isShown()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

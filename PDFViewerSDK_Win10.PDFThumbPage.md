@@ -16,29 +16,29 @@ Inherits from Page, PDFView.PDFViewListener
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFThumbPage](classPDFViewerSDK_Win10.PDFThumbPage#function-pdfthumbpage)**() |
-| void | **[OnPDFPageChanged](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfpagechanged)**(int pageno) |
-| bool | **[OnPDFSingleTapped](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfsingletapped)**(float x, float y) |
-| void | **[OnPDFLongPressed](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdflongpressed)**(float x, float y) |
-| void | **[OnPDFFound](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdffound)**(bool found) |
-| void | **[OnPDFPageDisplayed](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfpagedisplayed)**(Canvas canvas, PDFVPage vpage) |
-| void | **[OnPDFSelecting](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfselecting)**(Canvas canvas, PDFRect rect1, PDFRect rect2) |
-| void | **[OnPDFSelected](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfselected)**() |
-| void | **[OnPDFAnnotClicked](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotclicked)**(PDFPage page, PDFAnnot annot) |
-| void | **[OnPDFAnnotEnd](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotend)**() |
-| void | **[OnPDFAnnotGoto](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotgoto)**(int pageno) |
-| void | **[OnPDFAnnotURI](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfannoturi)**(string uri) |
-| void | **[OnPDFAnnotPopup](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotpopup)**(PDFAnnot annot, string subj, string text) |
-| void | **[OnPDFAnnotRemoteDest](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotremotedest)**(string dest) |
-| void | **[OnPDFAnnotFileLink](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotfilelink)**(string filelink) |
-| void | **[OnPDFPageTapped](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfpagetapped)**(PDFVPage vpage) |
-| System.Threading.Tasks.Task | **[OnPDFAnnotRichMediaAsync](classPDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotrichmediaasync)**(PDFAnnot annot) |
+| | **[PDFThumbPage](PDFViewerSDK_Win10.PDFThumbPage#function-pdfthumbpage)**() |
+| void | **[OnPDFPageChanged](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfpagechanged)**(int pageno) |
+| bool | **[OnPDFSingleTapped](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfsingletapped)**(float x, float y) |
+| void | **[OnPDFLongPressed](PDFViewerSDK_Win10.PDFThumbPage#function-onpdflongpressed)**(float x, float y) |
+| void | **[OnPDFFound](PDFViewerSDK_Win10.PDFThumbPage#function-onpdffound)**(bool found) |
+| void | **[OnPDFPageDisplayed](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfpagedisplayed)**(Canvas canvas, PDFVPage vpage) |
+| void | **[OnPDFSelecting](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfselecting)**(Canvas canvas, PDFRect rect1, PDFRect rect2) |
+| void | **[OnPDFSelected](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfselected)**() |
+| void | **[OnPDFAnnotClicked](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotclicked)**(PDFPage page, PDFAnnot annot) |
+| void | **[OnPDFAnnotEnd](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotend)**() |
+| void | **[OnPDFAnnotGoto](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotgoto)**(int pageno) |
+| void | **[OnPDFAnnotURI](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfannoturi)**(string uri) |
+| void | **[OnPDFAnnotPopup](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotpopup)**(PDFAnnot annot, string subj, string text) |
+| void | **[OnPDFAnnotRemoteDest](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotremotedest)**(string dest) |
+| void | **[OnPDFAnnotFileLink](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotfilelink)**(string filelink) |
+| void | **[OnPDFPageTapped](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfpagetapped)**(PDFVPage vpage) |
+| System.Threading.Tasks.Task | **[OnPDFAnnotRichMediaAsync](PDFViewerSDK_Win10.PDFThumbPage#function-onpdfannotrichmediaasync)**(PDFAnnot annot) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override void | **[OnNavigatedTo](classPDFViewerSDK_Win10.PDFThumbPage#function-onnavigatedto)**(NavigationEventArgs e) |
+| override void | **[OnNavigatedTo](PDFViewerSDK_Win10.PDFThumbPage#function-onnavigatedto)**(NavigationEventArgs e) |
 
 ## Public Functions Documentation
 
@@ -210,4 +210,4 @@ override void OnNavigatedTo(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

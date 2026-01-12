@@ -39,9 +39,9 @@ title: RDPDFReader.annotui
 
 |                | Name           |
 | -------------- | -------------- |
-| delegate void | **[FTSClickCallback](namespaceRDPDFReader.annotui#function-ftsclickcallback)**(bool activate) |
-| delegate void | **[OnRichmediaControlButtonClickHandler](namespaceRDPDFReader.annotui#function-onrichmediacontrolbuttonclickhandler)**(int buttonCode) |
-| delegate void | **[OnCloseSaveDialogHandler](namespaceRDPDFReader.annotui#function-onclosesavedialoghandler)**(int button) |
+| delegate void | **[FTSClickCallback](RDPDFReader.annotui#function-ftsclickcallback)**(bool activate) |
+| delegate void | **[OnRichmediaControlButtonClickHandler](RDPDFReader.annotui#function-onrichmediacontrolbuttonclickhandler)**(int buttonCode) |
+| delegate void | **[OnCloseSaveDialogHandler](RDPDFReader.annotui#function-onclosesavedialoghandler)**(int button) |
 
 
 ## Functions Documentation
@@ -79,4 +79,4 @@ delegate void OnCloseSaveDialogHandler(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

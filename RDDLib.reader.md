@@ -22,7 +22,7 @@ title: RDDLib.reader
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class| **[RDLAYOUT_MODE](namespaceRDDLib.reader#enum-rdlayout-mode)** { layout_unknown = 0, layout_vert, layout_horz, layout_dual, layout_dual_cover, layout_hsingle, layout_hdual} |
+| enum class| **[RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode)** { layout_unknown = 0, layout_vert, layout_horz, layout_dual, layout_dual_cover, layout_hsingle, layout_hdual} |
 
 ## Types Documentation
 
@@ -48,4 +48,4 @@ title: RDDLib.reader
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -12,20 +12,20 @@ title: RDDLib.comm.IRDStream
 
 `#include <RDCom.h>`
 
-Inherited by [RDDLib.util.PDFAESStream](RDDLib.util.PDFStreamWrap)
+Inherited by [RDDLib.util.PDFAESStream](RDDLib.util.PDFAESStream), [RDDLib.util.PDFStreamWrap](RDDLib.util.PDFStreamWrap)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[Writeable](interfaceRDDLib.comm.IRDStream#function-writeable)**()<br>Get if the stream writeable.  |
-| long long | **[GetLength](interfaceRDDLib.comm.IRDStream#function-getlength)**()<br>Get available data length.  |
-| long long | **[GetPosition](interfaceRDDLib.comm.IRDStream#function-getposition)**()<br>Get current position in the stream.  |
-| bool | **[SetPosition](interfaceRDDLib.comm.IRDStream#function-setposition)**(long long pos)<br>Set and jump to specified postion in the stream.  |
-| int | **[Read](interfaceRDDLib.comm.IRDStream#function-read)**(WriteOnlyArray< BYTE >^ buf)<br>Read data from stream into buffer.  |
-| int | **[Write](interfaceRDDLib.comm.IRDStream#function-write)**(const Array< BYTE >^ buf)<br>Write data into stream from buffer.  |
-| void | **[Close](interfaceRDDLib.comm.IRDStream#function-close)**()<br>Close the stream.  |
-| void | **[Flush](interfaceRDDLib.comm.IRDStream#function-flush)**()<br>Flush changes into stream.  |
+| bool | **[Writeable](RDDLib.comm.IRDStream#function-writeable)**()<br>Get if the stream writeable.  |
+| long long | **[GetLength](RDDLib.comm.IRDStream#function-getlength)**()<br>Get available data length.  |
+| long long | **[GetPosition](RDDLib.comm.IRDStream#function-getposition)**()<br>Get current position in the stream.  |
+| bool | **[SetPosition](RDDLib.comm.IRDStream#function-setposition)**(long long pos)<br>Set and jump to specified postion in the stream.  |
+| int | **[Read](RDDLib.comm.IRDStream#function-read)**(WriteOnlyArray< BYTE >^ buf)<br>Read data from stream into buffer.  |
+| int | **[Write](RDDLib.comm.IRDStream#function-write)**(const Array< BYTE >^ buf)<br>Write data into stream from buffer.  |
+| void | **[Close](RDDLib.comm.IRDStream#function-close)**()<br>Close the stream.  |
+| void | **[Flush](RDDLib.comm.IRDStream#function-flush)**()<br>Flush changes into stream.  |
 
 ## Public Functions Documentation
 
@@ -39,7 +39,7 @@ Get if the stream writeable.
 
 **Return**: True or false
 
-**Reimplemented by**: [RDDLib::util::PDFAESStream::Writeable](classRDDLib.util.PDFAESStream#function-writeable), [RDDLib::util::PDFStreamWrap::Writeable](classRDDLib.util.PDFStreamWrap#function-writeable)
+**Reimplemented by**: [RDDLib::util::PDFAESStream::Writeable](RDDLib.util.PDFAESStream#function-writeable), [RDDLib::util::PDFStreamWrap::Writeable](RDDLib.util.PDFStreamWrap#function-writeable)
 
 
 ### function GetLength
@@ -52,7 +52,7 @@ Get available data length.
 
 **Return**: Length of the data
 
-**Reimplemented by**: [RDDLib::util::PDFAESStream::GetLength](classRDDLib.util.PDFAESStream#function-getlength), [RDDLib::util::PDFStreamWrap::GetLength](classRDDLib.util.PDFStreamWrap#function-getlength)
+**Reimplemented by**: [RDDLib::util::PDFAESStream::GetLength](RDDLib.util.PDFAESStream#function-getlength), [RDDLib::util::PDFStreamWrap::GetLength](RDDLib.util.PDFStreamWrap#function-getlength)
 
 
 ### function GetPosition
@@ -65,7 +65,7 @@ Get current position in the stream.
 
 **Return**: Index of the position
 
-**Reimplemented by**: [RDDLib::util::PDFAESStream::GetPosition](classRDDLib.util.PDFAESStream#function-getposition), [RDDLib::util::PDFStreamWrap::GetPosition](classRDDLib.util.PDFStreamWrap#function-getposition)
+**Reimplemented by**: [RDDLib::util::PDFAESStream::GetPosition](RDDLib.util.PDFAESStream#function-getposition), [RDDLib::util::PDFStreamWrap::GetPosition](RDDLib.util.PDFStreamWrap#function-getposition)
 
 
 ### function SetPosition
@@ -127,7 +127,7 @@ void Close()
 
 Close the stream. 
 
-**Reimplemented by**: [RDDLib::util::PDFAESStream::Close](classRDDLib.util.PDFAESStream#function-close), [RDDLib::util::PDFStreamWrap::Close](classRDDLib.util.PDFStreamWrap#function-close)
+**Reimplemented by**: [RDDLib::util::PDFAESStream::Close](RDDLib.util.PDFAESStream#function-close), [RDDLib::util::PDFStreamWrap::Close](RDDLib.util.PDFStreamWrap#function-close)
 
 
 ### function Flush
@@ -138,9 +138,9 @@ void Flush()
 
 Flush changes into stream. 
 
-**Reimplemented by**: [RDDLib::util::PDFAESStream::Flush](classRDDLib.util.PDFAESStream#function-flush), [RDDLib::util::PDFStreamWrap::Flush](classRDDLib.util.PDFStreamWrap#function-flush)
+**Reimplemented by**: [RDDLib::util::PDFAESStream::Flush](RDDLib.util.PDFAESStream#function-flush), [RDDLib::util::PDFStreamWrap::Flush](RDDLib.util.PDFStreamWrap#function-flush)
 
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

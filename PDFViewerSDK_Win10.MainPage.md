@@ -16,19 +16,19 @@ Inherits from Page
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MainPage](classPDFViewerSDK_Win10.MainPage#function-mainpage)**() |
+| | **[MainPage](PDFViewerSDK_Win10.MainPage#function-mainpage)**() |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override async void | **[OnNavigatedTo](classPDFViewerSDK_Win10.MainPage#function-onnavigatedto)**(NavigationEventArgs e) |
+| override async void | **[OnNavigatedTo](PDFViewerSDK_Win10.MainPage#function-onnavigatedto)**(NavigationEventArgs e) |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| string | **[FileToken](classPDFViewerSDK_Win10.MainPage#property-filetoken)**  |
+| string | **[FileToken](PDFViewerSDK_Win10.MainPage#property-filetoken)**  |
 
 ## Public Functions Documentation
 
@@ -61,4 +61,4 @@ static string FileToken;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -15,19 +15,19 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PopSearch](classRDPDFReader.annotui.PopSearch#function-popsearch)**() |
-| void | **[init](classRDPDFReader.annotui.PopSearch#function-init)**(RoutedEventHandler callback) |
-| bool | **[IsCase](classRDPDFReader.annotui.PopSearch#function-iscase)**() |
-| bool | **[IsWhole](classRDPDFReader.annotui.PopSearch#function-iswhole)**() |
-| String | **[getKey](classRDPDFReader.annotui.PopSearch#function-getkey)**() |
-| void | **[SwitchFTSMode](classRDPDFReader.annotui.PopSearch#function-switchftsmode)**(bool activate, RoutedEventHandler searchEventHandler, RoutedEventHandler closeEventHandler) |
-| void | **[EnableFTSMode](classRDPDFReader.annotui.PopSearch#function-enableftsmode)**() |
+| | **[PopSearch](RDPDFReader.annotui.PopSearch#function-popsearch)**() |
+| void | **[init](RDPDFReader.annotui.PopSearch#function-init)**(RoutedEventHandler callback) |
+| bool | **[IsCase](RDPDFReader.annotui.PopSearch#function-iscase)**() |
+| bool | **[IsWhole](RDPDFReader.annotui.PopSearch#function-iswhole)**() |
+| String | **[getKey](RDPDFReader.annotui.PopSearch#function-getkey)**() |
+| void | **[SwitchFTSMode](RDPDFReader.annotui.PopSearch#function-switchftsmode)**(bool activate, RoutedEventHandler searchEventHandler, RoutedEventHandler closeEventHandler) |
+| void | **[EnableFTSMode](RDPDFReader.annotui.PopSearch#function-enableftsmode)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [FTSClickCallback](namespaceRDPDFReader.annotui#function-ftsclickcallback) | **[mFTSClicked](classRDPDFReader.annotui.PopSearch#variable-mftsclicked)**  |
+| [FTSClickCallback](RDPDFReader.annotui#function-ftsclickcallback) | **[mFTSClicked](RDPDFReader.annotui.PopSearch#variable-mftsclicked)**  |
 
 ## Public Functions Documentation
 
@@ -97,4 +97,4 @@ FTSClickCallback mFTSClicked;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

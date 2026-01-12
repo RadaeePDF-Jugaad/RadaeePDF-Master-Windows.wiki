@@ -15,99 +15,99 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[cFillRect](RDDLib.comm.RDRect) rect, Color clr) |
-| void | **[cSetPos](classcom.radaee.master.PDFReader#function-csetpos)**(double vx, double vy) |
-| void | **[cDetachBmp](classcom.radaee.master.PDFReader#function-cdetachbmp)**(WriteableBitmap bmp) |
-| void | **[cAttachBmp](classcom.radaee.master.PDFReader#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
-| void | **[cFound](classcom.radaee.master.PDFReader#function-cfound)**(bool found) |
-| | **[PDFReader](classcom.radaee.master.PDFReader#function-pdfreader)**() |
-| bool | **[PDFOpen](RDDLib.reader.IPDFViewListener) listener) |
-| void | **[PDFSaveView](classcom.radaee.master.PDFReader#function-pdfsaveview)**() |
-| void | **[PDFRestoreView](classcom.radaee.master.PDFReader#function-pdfrestoreview)**() |
-| void | **[PDFClose](classcom.radaee.master.PDFReader#function-pdfclose)**() |
-| int | **[PDFGetCurPageNo](classcom.radaee.master.PDFReader#function-pdfgetcurpageno)**() |
-| [PDFPos](RDDLib.pdfv.PDFPos) | **[PDFGetCurPos](classcom.radaee.master.PDFReader#function-pdfgetcurpos)**() |
-| float | **[PDFGetScale](classcom.radaee.master.PDFReader#function-pdfgetscale)**() |
-| void | **[PDFGotoPage](classcom.radaee.master.PDFReader#function-pdfgotopage)**(int pageno) |
-| void | **[PDFRenderPage](classcom.radaee.master.PDFReader#function-pdfrenderpage)**(int pageno) |
-| void | **[PDFUndo](classcom.radaee.master.PDFReader#function-pdfundo)**() |
-| void | **[PDFRedo](classcom.radaee.master.PDFReader#function-pdfredo)**() |
-| void | **[PDFSelStart](classcom.radaee.master.PDFReader#function-pdfselstart)**() |
-| void | **[PDFSelEnd](classcom.radaee.master.PDFReader#function-pdfselend)**() |
-| void | **[PDFSelCancel](classcom.radaee.master.PDFReader#function-pdfselcancel)**() |
-| String | **[PDFSelGetText](classcom.radaee.master.PDFReader#function-pdfselgettext)**() |
-| bool | **[PDFSelSetMarkup](classcom.radaee.master.PDFReader#function-pdfselsetmarkup)**(uint color, int type) |
-| bool | **[PDFSelRemove](classcom.radaee.master.PDFReader#function-pdfselremove)**() |
-| void | **[PDFAnnotPerform](classcom.radaee.master.PDFReader#function-pdfannotperform)**() |
-| void | **[PDFAnnotRemove](classcom.radaee.master.PDFReader#function-pdfannotremove)**() |
-| void | **[PDFAnnotEnd](classcom.radaee.master.PDFReader#function-pdfannotend)**() |
-| void | **[PDFUpdateAnnotPage](classcom.radaee.master.PDFReader#function-pdfupdateannotpage)**() |
-| bool | **[PDFEllipseStart](classcom.radaee.master.PDFReader#function-pdfellipsestart)**() |
-| void | **[PDFEllipseCancel](classcom.radaee.master.PDFReader#function-pdfellipsecancel)**() |
-| void | **[PDFEllipseEnd](classcom.radaee.master.PDFReader#function-pdfellipseend)**() |
-| bool | **[PDFRectStart](classcom.radaee.master.PDFReader#function-pdfrectstart)**() |
-| void | **[PDFRectCancel](classcom.radaee.master.PDFReader#function-pdfrectcancel)**() |
-| void | **[PDFRectEnd](classcom.radaee.master.PDFReader#function-pdfrectend)**() |
-| bool | **[PDFStampStart](classcom.radaee.master.PDFReader#function-pdfstampstart)**() |
-| void | **[PDFStampCancel](classcom.radaee.master.PDFReader#function-pdfstampcancel)**() |
-| void | **[PDFStampEnd](classcom.radaee.master.PDFReader#function-pdfstampend)**() |
-| bool | **[PDFInkStart](classcom.radaee.master.PDFReader#function-pdfinkstart)**() |
-| void | **[PDFInkCancel](classcom.radaee.master.PDFReader#function-pdfinkcancel)**() |
-| void | **[PDFInkEnd](classcom.radaee.master.PDFReader#function-pdfinkend)**() |
-| bool | **[PDFPolygonStart](classcom.radaee.master.PDFReader#function-pdfpolygonstart)**() |
-| void | **[PDFPolygonCancel](classcom.radaee.master.PDFReader#function-pdfpolygoncancel)**() |
-| void | **[PDFPolygonEnd](classcom.radaee.master.PDFReader#function-pdfpolygonend)**() |
-| bool | **[PDFPolylineStart](classcom.radaee.master.PDFReader#function-pdfpolylinestart)**() |
-| void | **[PDFPolylineCancel](classcom.radaee.master.PDFReader#function-pdfpolylinecancel)**() |
-| void | **[PDFPolylineEnd](classcom.radaee.master.PDFReader#function-pdfpolylineend)**() |
-| bool | **[PDFLineStart](classcom.radaee.master.PDFReader#function-pdflinestart)**() |
-| void | **[PDFLineCancel](classcom.radaee.master.PDFReader#function-pdflinecancel)**() |
-| void | **[PDFLineEnd](classcom.radaee.master.PDFReader#function-pdflineend)**() |
-| bool | **[PDFNoteStart](classcom.radaee.master.PDFReader#function-pdfnotestart)**() |
-| void | **[PDFNoteRemoveLast](classcom.radaee.master.PDFReader#function-pdfnoteremovelast)**() |
-| void | **[PDFNoteCancel](classcom.radaee.master.PDFReader#function-pdfnotecancel)**() |
-| void | **[PDFNoteEnd](classcom.radaee.master.PDFReader#function-pdfnoteend)**() |
-| bool | **[PDFEditTextStart](classcom.radaee.master.PDFReader#function-pdfedittextstart)**() |
-| void | **[PDFEditTextCancel](classcom.radaee.master.PDFReader#function-pdfedittextcancel)**() |
-| void | **[PDFEditTextEnd](classcom.radaee.master.PDFReader#function-pdfedittextend)**() |
-| bool | **[PDFFieldEditTextStart](classcom.radaee.master.PDFReader#function-pdffieldedittextstart)**() |
-| void | **[PDFFieldEditTextCancel](classcom.radaee.master.PDFReader#function-pdffieldedittextcancel)**() |
-| void | **[PDFFieldEditTextEnd](classcom.radaee.master.PDFReader#function-pdffieldedittextend)**() |
-| bool | **[PDFFieldCheckStart](classcom.radaee.master.PDFReader#function-pdffieldcheckstart)**() |
-| void | **[PDFFieldCheckCancel](classcom.radaee.master.PDFReader#function-pdffieldcheckcancel)**() |
-| void | **[PDFFieldCheckEnd](classcom.radaee.master.PDFReader#function-pdffieldcheckend)**() |
-| bool | **[PDFFieldSignStart](classcom.radaee.master.PDFReader#function-pdffieldsignstart)**() |
-| void | **[PDFFieldSignCancel](classcom.radaee.master.PDFReader#function-pdffieldsigncancel)**() |
-| void | **[PDFFieldSignEnd](classcom.radaee.master.PDFReader#function-pdffieldsignend)**() |
-| bool | **[PDFFieldRadioStart](classcom.radaee.master.PDFReader#function-pdffieldradiostart)**() |
-| void | **[PDFFieldRadioCancel](classcom.radaee.master.PDFReader#function-pdffieldradiocancel)**() |
-| void | **[PDFFieldRadioEnd](classcom.radaee.master.PDFReader#function-pdffieldradioend)**() |
-| bool | **[PDFPageEditStart](classcom.radaee.master.PDFReader#function-pdfpageeditstart)**() |
-| void | **[PDFPageEditCancel](classcom.radaee.master.PDFReader#function-pdfpageeditcancel)**() |
-| void | **[PDFPageEditEnd](classcom.radaee.master.PDFReader#function-pdfpageeditend)**() |
-| void | **[PDFFindStart](classcom.radaee.master.PDFReader#function-pdffindstart)**(String pat, bool match_case, bool whole_word) |
-| void | **[PDFFind](classcom.radaee.master.PDFReader#function-pdffind)**(int dir) |
-| void | **[PDFFindEnd](classcom.radaee.master.PDFReader#function-pdffindend)**() |
-| void | **[PDFSetFTSRect](classcom.radaee.master.PDFReader#function-pdfsetftsrect)**(Object rect, int pageno) |
-| double | **[GetScale](classcom.radaee.master.PDFReader#function-getscale)**() |
+| void | **[cFillRect](com.radaee.master.PDFReader#function-cfillrect)**(ref [RDRect](RDDLib.comm.RDRect) rect, Color clr) |
+| void | **[cSetPos](com.radaee.master.PDFReader#function-csetpos)**(double vx, double vy) |
+| void | **[cDetachBmp](com.radaee.master.PDFReader#function-cdetachbmp)**(WriteableBitmap bmp) |
+| void | **[cAttachBmp](com.radaee.master.PDFReader#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
+| void | **[cFound](com.radaee.master.PDFReader#function-cfound)**(bool found) |
+| | **[PDFReader](com.radaee.master.PDFReader#function-pdfreader)**() |
+| bool | **[PDFOpen](com.radaee.master.PDFReader#function-pdfopen)**(RelativePanel parent, PDFDoc doc, [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) lmode, [IPDFViewListener](RDDLib.reader.IPDFViewListener) listener) |
+| void | **[PDFSaveView](com.radaee.master.PDFReader#function-pdfsaveview)**() |
+| void | **[PDFRestoreView](com.radaee.master.PDFReader#function-pdfrestoreview)**() |
+| void | **[PDFClose](com.radaee.master.PDFReader#function-pdfclose)**() |
+| int | **[PDFGetCurPageNo](com.radaee.master.PDFReader#function-pdfgetcurpageno)**() |
+| [PDFPos](RDDLib.pdfv.PDFPos) | **[PDFGetCurPos](com.radaee.master.PDFReader#function-pdfgetcurpos)**() |
+| float | **[PDFGetScale](com.radaee.master.PDFReader#function-pdfgetscale)**() |
+| void | **[PDFGotoPage](com.radaee.master.PDFReader#function-pdfgotopage)**(int pageno) |
+| void | **[PDFRenderPage](com.radaee.master.PDFReader#function-pdfrenderpage)**(int pageno) |
+| void | **[PDFUndo](com.radaee.master.PDFReader#function-pdfundo)**() |
+| void | **[PDFRedo](com.radaee.master.PDFReader#function-pdfredo)**() |
+| void | **[PDFSelStart](com.radaee.master.PDFReader#function-pdfselstart)**() |
+| void | **[PDFSelEnd](com.radaee.master.PDFReader#function-pdfselend)**() |
+| void | **[PDFSelCancel](com.radaee.master.PDFReader#function-pdfselcancel)**() |
+| String | **[PDFSelGetText](com.radaee.master.PDFReader#function-pdfselgettext)**() |
+| bool | **[PDFSelSetMarkup](com.radaee.master.PDFReader#function-pdfselsetmarkup)**(uint color, int type) |
+| bool | **[PDFSelRemove](com.radaee.master.PDFReader#function-pdfselremove)**() |
+| void | **[PDFAnnotPerform](com.radaee.master.PDFReader#function-pdfannotperform)**() |
+| void | **[PDFAnnotRemove](com.radaee.master.PDFReader#function-pdfannotremove)**() |
+| void | **[PDFAnnotEnd](com.radaee.master.PDFReader#function-pdfannotend)**() |
+| void | **[PDFUpdateAnnotPage](com.radaee.master.PDFReader#function-pdfupdateannotpage)**() |
+| bool | **[PDFEllipseStart](com.radaee.master.PDFReader#function-pdfellipsestart)**() |
+| void | **[PDFEllipseCancel](com.radaee.master.PDFReader#function-pdfellipsecancel)**() |
+| void | **[PDFEllipseEnd](com.radaee.master.PDFReader#function-pdfellipseend)**() |
+| bool | **[PDFRectStart](com.radaee.master.PDFReader#function-pdfrectstart)**() |
+| void | **[PDFRectCancel](com.radaee.master.PDFReader#function-pdfrectcancel)**() |
+| void | **[PDFRectEnd](com.radaee.master.PDFReader#function-pdfrectend)**() |
+| bool | **[PDFStampStart](com.radaee.master.PDFReader#function-pdfstampstart)**() |
+| void | **[PDFStampCancel](com.radaee.master.PDFReader#function-pdfstampcancel)**() |
+| void | **[PDFStampEnd](com.radaee.master.PDFReader#function-pdfstampend)**() |
+| bool | **[PDFInkStart](com.radaee.master.PDFReader#function-pdfinkstart)**() |
+| void | **[PDFInkCancel](com.radaee.master.PDFReader#function-pdfinkcancel)**() |
+| void | **[PDFInkEnd](com.radaee.master.PDFReader#function-pdfinkend)**() |
+| bool | **[PDFPolygonStart](com.radaee.master.PDFReader#function-pdfpolygonstart)**() |
+| void | **[PDFPolygonCancel](com.radaee.master.PDFReader#function-pdfpolygoncancel)**() |
+| void | **[PDFPolygonEnd](com.radaee.master.PDFReader#function-pdfpolygonend)**() |
+| bool | **[PDFPolylineStart](com.radaee.master.PDFReader#function-pdfpolylinestart)**() |
+| void | **[PDFPolylineCancel](com.radaee.master.PDFReader#function-pdfpolylinecancel)**() |
+| void | **[PDFPolylineEnd](com.radaee.master.PDFReader#function-pdfpolylineend)**() |
+| bool | **[PDFLineStart](com.radaee.master.PDFReader#function-pdflinestart)**() |
+| void | **[PDFLineCancel](com.radaee.master.PDFReader#function-pdflinecancel)**() |
+| void | **[PDFLineEnd](com.radaee.master.PDFReader#function-pdflineend)**() |
+| bool | **[PDFNoteStart](com.radaee.master.PDFReader#function-pdfnotestart)**() |
+| void | **[PDFNoteRemoveLast](com.radaee.master.PDFReader#function-pdfnoteremovelast)**() |
+| void | **[PDFNoteCancel](com.radaee.master.PDFReader#function-pdfnotecancel)**() |
+| void | **[PDFNoteEnd](com.radaee.master.PDFReader#function-pdfnoteend)**() |
+| bool | **[PDFEditTextStart](com.radaee.master.PDFReader#function-pdfedittextstart)**() |
+| void | **[PDFEditTextCancel](com.radaee.master.PDFReader#function-pdfedittextcancel)**() |
+| void | **[PDFEditTextEnd](com.radaee.master.PDFReader#function-pdfedittextend)**() |
+| bool | **[PDFFieldEditTextStart](com.radaee.master.PDFReader#function-pdffieldedittextstart)**() |
+| void | **[PDFFieldEditTextCancel](com.radaee.master.PDFReader#function-pdffieldedittextcancel)**() |
+| void | **[PDFFieldEditTextEnd](com.radaee.master.PDFReader#function-pdffieldedittextend)**() |
+| bool | **[PDFFieldCheckStart](com.radaee.master.PDFReader#function-pdffieldcheckstart)**() |
+| void | **[PDFFieldCheckCancel](com.radaee.master.PDFReader#function-pdffieldcheckcancel)**() |
+| void | **[PDFFieldCheckEnd](com.radaee.master.PDFReader#function-pdffieldcheckend)**() |
+| bool | **[PDFFieldSignStart](com.radaee.master.PDFReader#function-pdffieldsignstart)**() |
+| void | **[PDFFieldSignCancel](com.radaee.master.PDFReader#function-pdffieldsigncancel)**() |
+| void | **[PDFFieldSignEnd](com.radaee.master.PDFReader#function-pdffieldsignend)**() |
+| bool | **[PDFFieldRadioStart](com.radaee.master.PDFReader#function-pdffieldradiostart)**() |
+| void | **[PDFFieldRadioCancel](com.radaee.master.PDFReader#function-pdffieldradiocancel)**() |
+| void | **[PDFFieldRadioEnd](com.radaee.master.PDFReader#function-pdffieldradioend)**() |
+| bool | **[PDFPageEditStart](com.radaee.master.PDFReader#function-pdfpageeditstart)**() |
+| void | **[PDFPageEditCancel](com.radaee.master.PDFReader#function-pdfpageeditcancel)**() |
+| void | **[PDFPageEditEnd](com.radaee.master.PDFReader#function-pdfpageeditend)**() |
+| void | **[PDFFindStart](com.radaee.master.PDFReader#function-pdffindstart)**(String pat, bool match_case, bool whole_word) |
+| void | **[PDFFind](com.radaee.master.PDFReader#function-pdffind)**(int dir) |
+| void | **[PDFFindEnd](com.radaee.master.PDFReader#function-pdffindend)**() |
+| void | **[PDFSetFTSRect](com.radaee.master.PDFReader#function-pdfsetftsrect)**(Object rect, int pageno) |
+| double | **[GetScale](com.radaee.master.PDFReader#function-getscale)**() |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| float | **[inkWidth](classcom.radaee.master.PDFReader#property-inkwidth)**  |
-| uint | **[inkColor](classcom.radaee.master.PDFReader#property-inkcolor)**  |
-| float | **[rectWidth](classcom.radaee.master.PDFReader#property-rectwidth)**  |
-| uint | **[rectColor](classcom.radaee.master.PDFReader#property-rectcolor)**  |
-| float | **[ovalWidth](classcom.radaee.master.PDFReader#property-ovalwidth)**  |
-| uint | **[ovalColor](classcom.radaee.master.PDFReader#property-ovalcolor)**  |
-| float | **[lineWidth](classcom.radaee.master.PDFReader#property-linewidth)**  |
-| uint | **[lineColor](classcom.radaee.master.PDFReader#property-linecolor)**  |
-| uint | **[textColor](classcom.radaee.master.PDFReader#property-textcolor)**  |
-| [RDLAYOUT_MODE](namespaceRDDLib.reader#enum-rdlayout-mode) | **[viewMode](classcom.radaee.master.PDFReader#property-viewmode)**  |
-| Boolean | **[PDFModified](classcom.radaee.master.PDFReader#property-pdfmodified)**  |
-| Boolean | **[PDFAutoFit](classcom.radaee.master.PDFReader#property-pdfautofit)**  |
-| [RDLAYOUT_MODE](namespaceRDDLib.reader#enum-rdlayout-mode) | **[PDFViewMode](classcom.radaee.master.PDFReader#property-pdfviewmode)**  |
+| float | **[inkWidth](com.radaee.master.PDFReader#property-inkwidth)**  |
+| uint | **[inkColor](com.radaee.master.PDFReader#property-inkcolor)**  |
+| float | **[rectWidth](com.radaee.master.PDFReader#property-rectwidth)**  |
+| uint | **[rectColor](com.radaee.master.PDFReader#property-rectcolor)**  |
+| float | **[ovalWidth](com.radaee.master.PDFReader#property-ovalwidth)**  |
+| uint | **[ovalColor](com.radaee.master.PDFReader#property-ovalcolor)**  |
+| float | **[lineWidth](com.radaee.master.PDFReader#property-linewidth)**  |
+| uint | **[lineColor](com.radaee.master.PDFReader#property-linecolor)**  |
+| uint | **[textColor](com.radaee.master.PDFReader#property-textcolor)**  |
+| [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) | **[viewMode](com.radaee.master.PDFReader#property-viewmode)**  |
+| Boolean | **[PDFModified](com.radaee.master.PDFReader#property-pdfmodified)**  |
+| Boolean | **[PDFAutoFit](com.radaee.master.PDFReader#property-pdfautofit)**  |
+| [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) | **[PDFViewMode](com.radaee.master.PDFReader#property-pdfviewmode)**  |
 
 ## Public Functions Documentation
 
@@ -131,7 +131,7 @@ void cSetPos(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](interfaceRDDLib.reader.IContentListener#function-csetpos)
+**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](RDDLib.reader.IContentListener#function-csetpos)
 
 
 ### function cDetachBmp
@@ -162,7 +162,7 @@ void cFound(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cFound](interfaceRDDLib.reader.IContentListener#function-cfound)
+**Reimplements**: [RDDLib::reader::IContentListener::cFound](RDDLib.reader.IContentListener#function-cfound)
 
 
 ### function PDFReader
@@ -771,4 +771,4 @@ RDLAYOUT_MODE PDFViewMode;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

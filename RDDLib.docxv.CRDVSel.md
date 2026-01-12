@@ -16,27 +16,27 @@ title: RDDLib.docxv.CRDVSel
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVSel](classRDDLib.docxv.CRDVSel#function-crdvsel)**(DOCXDoc ^ doc, int pageno, double offx, double offy) |
-| void | **[Clear](classRDDLib.docxv.CRDVSel#function-clear)**() |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](classRDDLib.docxv.CRDVSel#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](classRDDLib.docxv.CRDVSel#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
-| int | **[GetPageNo](classRDDLib.docxv.CRDVSel#function-getpageno)**() |
-| void | **[SetSel](classRDDLib.docxv.CRDVSel#function-setsel)**(float x1, float y1, float x2, float y2) |
-| String | **[GetSelString](classRDDLib.docxv.CRDVSel#function-getselstring)**() |
-| void | **[DrawSel](RDDLib.docxv.CRDVPage) * page) |
+| | **[CRDVSel](RDDLib.docxv.CRDVSel#function-crdvsel)**(DOCXDoc ^ doc, int pageno, double offx, double offy) |
+| void | **[Clear](RDDLib.docxv.CRDVSel#function-clear)**() |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](RDDLib.docxv.CRDVSel#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](RDDLib.docxv.CRDVSel#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
+| int | **[GetPageNo](RDDLib.docxv.CRDVSel#function-getpageno)**() |
+| void | **[SetSel](RDDLib.docxv.CRDVSel#function-setsel)**(float x1, float y1, float x2, float y2) |
+| String | **[GetSelString](RDDLib.docxv.CRDVSel#function-getselstring)**() |
+| void | **[DrawSel](RDDLib.docxv.CRDVSel#function-drawsel)**([IVCallback](RDDLib.docxv.IVCallback) ^ canvas, [CRDVPage](RDDLib.docxv.CRDVPage) * page) |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[m_pageno](classRDDLib.docxv.CRDVSel#variable-m-pageno)**  |
-| double | **[m_offx](classRDDLib.docxv.CRDVSel#variable-m-offx)**  |
-| double | **[m_offy](classRDDLib.docxv.CRDVSel#variable-m-offy)**  |
-| DOCXPage | **[m_page](classRDDLib.docxv.CRDVSel#variable-m-page)**  |
-| int | **[m_index1](classRDDLib.docxv.CRDVSel#variable-m-index1)**  |
-| int | **[m_index2](classRDDLib.docxv.CRDVSel#variable-m-index2)**  |
-| bool | **[m_ok](classRDDLib.docxv.CRDVSel#variable-m-ok)**  |
-| bool | **[m_swiped](classRDDLib.docxv.CRDVSel#variable-m-swiped)**  |
+| int | **[m_pageno](RDDLib.docxv.CRDVSel#variable-m-pageno)**  |
+| double | **[m_offx](RDDLib.docxv.CRDVSel#variable-m-offx)**  |
+| double | **[m_offy](RDDLib.docxv.CRDVSel#variable-m-offy)**  |
+| DOCXPage | **[m_page](RDDLib.docxv.CRDVSel#variable-m-page)**  |
+| int | **[m_index1](RDDLib.docxv.CRDVSel#variable-m-index1)**  |
+| int | **[m_index2](RDDLib.docxv.CRDVSel#variable-m-index2)**  |
+| bool | **[m_ok](RDDLib.docxv.CRDVSel#variable-m-ok)**  |
+| bool | **[m_swiped](RDDLib.docxv.CRDVSel#variable-m-swiped)**  |
 
 ## Public Functions Documentation
 
@@ -179,4 +179,4 @@ bool m_swiped = false;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

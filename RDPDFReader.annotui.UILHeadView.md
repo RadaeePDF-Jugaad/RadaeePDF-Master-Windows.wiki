@@ -15,9 +15,9 @@ Inherits from Button
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UILHeadView](classRDPDFReader.annotui.UILHeadView#function-uilheadview)**() |
-| int | **[getHead](classRDPDFReader.annotui.UILHeadView#function-gethead)**() |
-| void | **[setHead](classRDPDFReader.annotui.UILHeadView#function-sethead)**(int head) |
+| | **[UILHeadView](RDPDFReader.annotui.UILHeadView#function-uilheadview)**() |
+| int | **[getHead](RDPDFReader.annotui.UILHeadView#function-gethead)**() |
+| void | **[setHead](RDPDFReader.annotui.UILHeadView#function-sethead)**(int head) |
 
 ## Public Functions Documentation
 
@@ -46,4 +46,4 @@ void setHead(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -17,17 +17,17 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDEvent](classRDDLib.pdfv.CRDEvent#function-crdevent)**() |
-| | **[~CRDEvent](classRDDLib.pdfv.CRDEvent#function-~crdevent)**() |
-| void | **[reset](classRDDLib.pdfv.CRDEvent#function-reset)**() |
-| void | **[notify](classRDDLib.pdfv.CRDEvent#function-notify)**() |
-| void | **[wait](classRDDLib.pdfv.CRDEvent#function-wait)**() |
+| | **[CRDEvent](RDDLib.pdfv.CRDEvent#function-crdevent)**() |
+| | **[~CRDEvent](RDDLib.pdfv.CRDEvent#function-~crdevent)**() |
+| void | **[reset](RDDLib.pdfv.CRDEvent#function-reset)**() |
+| void | **[notify](RDDLib.pdfv.CRDEvent#function-notify)**() |
+| void | **[wait](RDDLib.pdfv.CRDEvent#function-wait)**() |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| HANDLE | **[m_event](classRDDLib.pdfv.CRDEvent#variable-m-event)**  |
+| HANDLE | **[m_event](RDDLib.pdfv.CRDEvent#variable-m-event)**  |
 
 ## Public Functions Documentation
 
@@ -77,4 +77,4 @@ HANDLE m_event;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

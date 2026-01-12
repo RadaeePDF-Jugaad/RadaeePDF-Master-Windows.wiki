@@ -17,17 +17,17 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RDVSel](classRDDLib.pdfv.sealed#function-rdvsel)**(PDFDoc^ doc, int pageno, double offx, double offy) |
-| void | **[Clear](classRDDLib.pdfv.sealed#function-clear)**() |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](classRDDLib.pdfv.sealed#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](classRDDLib.pdfv.sealed#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
-| int | **[GetPageNo](classRDDLib.pdfv.sealed#function-getpageno)**() |
-| PDFPage | **[GetPage](classRDDLib.pdfv.sealed#function-getpage)**() |
-| void | **[SetSel](classRDDLib.pdfv.sealed#function-setsel)**(float x1, float y1, float x2, float y2) |
-| bool | **[SetSelMarkup](classRDDLib.pdfv.sealed#function-setselmarkup)**(unsigned int color, int type) |
-| bool | **[EraseSel](classRDDLib.pdfv.sealed#function-erasesel)**() |
-| String | **[GetSelString](classRDDLib.pdfv.sealed#function-getselstring)**() |
-| void | **[DrawSel](RDDLib.pdfv.IVCallback)^ canvas, long long vpage) |
+| | **[RDVSel](RDDLib.pdfv.sealed#function-rdvsel)**(PDFDoc^ doc, int pageno, double offx, double offy) |
+| void | **[Clear](RDDLib.pdfv.sealed#function-clear)**() |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](RDDLib.pdfv.sealed#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](RDDLib.pdfv.sealed#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
+| int | **[GetPageNo](RDDLib.pdfv.sealed#function-getpageno)**() |
+| PDFPage | **[GetPage](RDDLib.pdfv.sealed#function-getpage)**() |
+| void | **[SetSel](RDDLib.pdfv.sealed#function-setsel)**(float x1, float y1, float x2, float y2) |
+| bool | **[SetSelMarkup](RDDLib.pdfv.sealed#function-setselmarkup)**(unsigned int color, int type) |
+| bool | **[EraseSel](RDDLib.pdfv.sealed#function-erasesel)**() |
+| String | **[GetSelString](RDDLib.pdfv.sealed#function-getselstring)**() |
+| void | **[DrawSel](RDDLib.pdfv.sealed#function-drawsel)**([IVCallback](RDDLib.pdfv.IVCallback)^ canvas, long long vpage) |
 
 ## Public Functions Documentation
 
@@ -136,4 +136,4 @@ inline void DrawSel(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

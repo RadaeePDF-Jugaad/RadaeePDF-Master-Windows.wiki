@@ -12,22 +12,22 @@ title: RDDLib.pdfv.IVCallback
 
 `#include <RDPDFVCallback.h>`
 
-Inherited by [RDDLib::reader::sealed](RDDLib.reader.sealed)
+Inherited by [RDDLib::reader::sealed](RDDLib.reader.sealed), [RDDLib::reader::sealed](RDDLib.reader.sealed)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual void | **[vpDrawSelRect](interfaceRDDLib.pdfv.IVCallback#function-vpdrawselrect)**(double left, double top, double right, double bottom) =0 |
-| virtual void | **[vpDrawMarkRect](interfaceRDDLib.pdfv.IVCallback#function-vpdrawmarkrect)**(double left, double top, double right, double bottom) =0 |
-| virtual void | **[vpOnFound](interfaceRDDLib.pdfv.IVCallback#function-vponfound)**(bool found) =0 |
-| virtual CoreDispatcher | **[vpGetDisp](interfaceRDDLib.pdfv.IVCallback#function-vpgetdisp)**() =0 |
-| virtual void | **[vpShowBlock](interfaceRDDLib.pdfv.IVCallback#function-vpshowblock)**(Image^ img, double x, double y, double w, double h) =0 |
-| virtual void | **[vpRemoveBlock](interfaceRDDLib.pdfv.IVCallback#function-vpremoveblock)**(Image^ img) =0 |
-| virtual void | **[vpShowPNO](interfaceRDDLib.pdfv.IVCallback#function-vpshowpno)**(TextBlock^ txt, double left, double top, double right, double bottom) =0 |
-| virtual void | **[vpRemovePNO](interfaceRDDLib.pdfv.IVCallback#function-vpremovepno)**(TextBlock^ txt) =0 |
-| virtual void | **[vpDetachBmp](interfaceRDDLib.pdfv.IVCallback#function-vpdetachbmp)**(WriteableBitmap^ bmp) =0 |
-| virtual void | **[vpAttachBmp](interfaceRDDLib.pdfv.IVCallback#function-vpattachbmp)**(WriteableBitmap^ bmp, const Array< byte >^ arr) =0 |
+| virtual void | **[vpDrawSelRect](RDDLib.pdfv.IVCallback#function-vpdrawselrect)**(double left, double top, double right, double bottom) =0 |
+| virtual void | **[vpDrawMarkRect](RDDLib.pdfv.IVCallback#function-vpdrawmarkrect)**(double left, double top, double right, double bottom) =0 |
+| virtual void | **[vpOnFound](RDDLib.pdfv.IVCallback#function-vponfound)**(bool found) =0 |
+| virtual CoreDispatcher | **[vpGetDisp](RDDLib.pdfv.IVCallback#function-vpgetdisp)**() =0 |
+| virtual void | **[vpShowBlock](RDDLib.pdfv.IVCallback#function-vpshowblock)**(Image^ img, double x, double y, double w, double h) =0 |
+| virtual void | **[vpRemoveBlock](RDDLib.pdfv.IVCallback#function-vpremoveblock)**(Image^ img) =0 |
+| virtual void | **[vpShowPNO](RDDLib.pdfv.IVCallback#function-vpshowpno)**(TextBlock^ txt, double left, double top, double right, double bottom) =0 |
+| virtual void | **[vpRemovePNO](RDDLib.pdfv.IVCallback#function-vpremovepno)**(TextBlock^ txt) =0 |
+| virtual void | **[vpDetachBmp](RDDLib.pdfv.IVCallback#function-vpdetachbmp)**(WriteableBitmap^ bmp) =0 |
+| virtual void | **[vpAttachBmp](RDDLib.pdfv.IVCallback#function-vpattachbmp)**(WriteableBitmap^ bmp, const Array< byte >^ arr) =0 |
 
 ## Public Functions Documentation
 
@@ -43,7 +43,7 @@ virtual void vpDrawSelRect(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpDrawSelRect](classRDDLib.reader.sealed#function-vpdrawselrect), [RDDLib::reader::sealed::vpDrawSelRect](classRDDLib.reader.sealed#function-vpdrawselrect)
+**Reimplemented by**: [RDDLib::reader::sealed::vpDrawSelRect](RDDLib.reader.sealed#function-vpdrawselrect), [RDDLib::reader::sealed::vpDrawSelRect](RDDLib.reader.sealed#function-vpdrawselrect)
 
 
 ### function vpDrawMarkRect
@@ -58,7 +58,7 @@ virtual void vpDrawMarkRect(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpDrawMarkRect](classRDDLib.reader.sealed#function-vpdrawmarkrect), [RDDLib::reader::sealed::vpDrawMarkRect](classRDDLib.reader.sealed#function-vpdrawmarkrect)
+**Reimplemented by**: [RDDLib::reader::sealed::vpDrawMarkRect](RDDLib.reader.sealed#function-vpdrawmarkrect), [RDDLib::reader::sealed::vpDrawMarkRect](RDDLib.reader.sealed#function-vpdrawmarkrect)
 
 
 ### function vpOnFound
@@ -70,7 +70,7 @@ virtual void vpOnFound(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpOnFound](classRDDLib.reader.sealed#function-vponfound), [RDDLib::reader::sealed::vpOnFound](classRDDLib.reader.sealed#function-vponfound)
+**Reimplemented by**: [RDDLib::reader::sealed::vpOnFound](RDDLib.reader.sealed#function-vponfound), [RDDLib::reader::sealed::vpOnFound](RDDLib.reader.sealed#function-vponfound)
 
 
 ### function vpGetDisp
@@ -80,7 +80,7 @@ virtual CoreDispatcher vpGetDisp() =0
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpGetDisp](classRDDLib.reader.sealed#function-vpgetdisp), [RDDLib::reader::sealed::vpGetDisp](classRDDLib.reader.sealed#function-vpgetdisp)
+**Reimplemented by**: [RDDLib::reader::sealed::vpGetDisp](RDDLib.reader.sealed#function-vpgetdisp), [RDDLib::reader::sealed::vpGetDisp](RDDLib.reader.sealed#function-vpgetdisp)
 
 
 ### function vpShowBlock
@@ -96,7 +96,7 @@ virtual void vpShowBlock(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpShowBlock](classRDDLib.reader.sealed#function-vpshowblock), [RDDLib::reader::sealed::vpShowBlock](classRDDLib.reader.sealed#function-vpshowblock)
+**Reimplemented by**: [RDDLib::reader::sealed::vpShowBlock](RDDLib.reader.sealed#function-vpshowblock), [RDDLib::reader::sealed::vpShowBlock](RDDLib.reader.sealed#function-vpshowblock)
 
 
 ### function vpRemoveBlock
@@ -108,7 +108,7 @@ virtual void vpRemoveBlock(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpRemoveBlock](classRDDLib.reader.sealed#function-vpremoveblock), [RDDLib::reader::sealed::vpRemoveBlock](classRDDLib.reader.sealed#function-vpremoveblock)
+**Reimplemented by**: [RDDLib::reader::sealed::vpRemoveBlock](RDDLib.reader.sealed#function-vpremoveblock), [RDDLib::reader::sealed::vpRemoveBlock](RDDLib.reader.sealed#function-vpremoveblock)
 
 
 ### function vpShowPNO
@@ -124,7 +124,7 @@ virtual void vpShowPNO(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpShowPNO](classRDDLib.reader.sealed#function-vpshowpno), [RDDLib::reader::sealed::vpShowPNO](classRDDLib.reader.sealed#function-vpshowpno)
+**Reimplemented by**: [RDDLib::reader::sealed::vpShowPNO](RDDLib.reader.sealed#function-vpshowpno), [RDDLib::reader::sealed::vpShowPNO](RDDLib.reader.sealed#function-vpshowpno)
 
 
 ### function vpRemovePNO
@@ -136,7 +136,7 @@ virtual void vpRemovePNO(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpRemovePNO](classRDDLib.reader.sealed#function-vpremovepno), [RDDLib::reader::sealed::vpRemovePNO](classRDDLib.reader.sealed#function-vpremovepno)
+**Reimplemented by**: [RDDLib::reader::sealed::vpRemovePNO](RDDLib.reader.sealed#function-vpremovepno), [RDDLib::reader::sealed::vpRemovePNO](RDDLib.reader.sealed#function-vpremovepno)
 
 
 ### function vpDetachBmp
@@ -148,7 +148,7 @@ virtual void vpDetachBmp(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpDetachBmp](classRDDLib.reader.sealed#function-vpdetachbmp), [RDDLib::reader::sealed::vpDetachBmp](classRDDLib.reader.sealed#function-vpdetachbmp)
+**Reimplemented by**: [RDDLib::reader::sealed::vpDetachBmp](RDDLib.reader.sealed#function-vpdetachbmp), [RDDLib::reader::sealed::vpDetachBmp](RDDLib.reader.sealed#function-vpdetachbmp)
 
 
 ### function vpAttachBmp
@@ -161,9 +161,9 @@ virtual void vpAttachBmp(
 ```
 
 
-**Reimplemented by**: [RDDLib::reader::sealed::vpAttachBmp](classRDDLib.reader.sealed#function-vpattachbmp), [RDDLib::reader::sealed::vpAttachBmp](classRDDLib.reader.sealed#function-vpattachbmp)
+**Reimplemented by**: [RDDLib::reader::sealed::vpAttachBmp](RDDLib.reader.sealed#function-vpattachbmp), [RDDLib::reader::sealed::vpAttachBmp](RDDLib.reader.sealed#function-vpattachbmp)
 
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

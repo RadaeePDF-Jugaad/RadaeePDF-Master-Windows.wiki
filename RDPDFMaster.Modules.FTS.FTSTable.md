@@ -13,18 +13,18 @@ title: RDPDFMaster.Modules.FTS.FTSTable
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[CreateTable](classRDPDFMaster.Modules.FTS.FTSTable#function-createtable)**() |
-| void | **[Insert](RDPDFMaster.Modules.FTS.FTS) fts) |
-| void | **[Delete](classRDPDFMaster.Modules.FTS.FTSTable#function-delete)**(string document) |
-| bool | **[DoesFTSDocumentExist](classRDPDFMaster.Modules.FTS.FTSTable#function-doesftsdocumentexist)**(string document) |
-| List< [FTS](RDPDFMaster.Modules.FTS.FTS) > | **[SearchInDocument](classRDPDFMaster.Modules.FTS.FTSTable#function-searchindocument)**(string document, string query) |
-| List< [FTS](RDPDFMaster.Modules.FTS.FTS) > | **[SearchAllDocuments](classRDPDFMaster.Modules.FTS.FTSTable#function-searchalldocuments)**(string query) |
+| void | **[CreateTable](RDPDFMaster.Modules.FTS.FTSTable#function-createtable)**() |
+| void | **[Insert](RDPDFMaster.Modules.FTS.FTSTable#function-insert)**(SQLiteConnection db, [FTS](RDPDFMaster.Modules.FTS.FTS) fts) |
+| void | **[Delete](RDPDFMaster.Modules.FTS.FTSTable#function-delete)**(string document) |
+| bool | **[DoesFTSDocumentExist](RDPDFMaster.Modules.FTS.FTSTable#function-doesftsdocumentexist)**(string document) |
+| List< [FTS](RDPDFMaster.Modules.FTS.FTS) > | **[SearchInDocument](RDPDFMaster.Modules.FTS.FTSTable#function-searchindocument)**(string document, string query) |
+| List< [FTS](RDPDFMaster.Modules.FTS.FTS) > | **[SearchAllDocuments](RDPDFMaster.Modules.FTS.FTSTable#function-searchalldocuments)**(string query) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| readonly string | **[DBName](classRDPDFMaster.Modules.FTS.FTSTable#variable-dbname)**  |
+| readonly string | **[DBName](RDPDFMaster.Modules.FTS.FTSTable#variable-dbname)**  |
 
 ## Public Functions Documentation
 
@@ -93,4 +93,4 @@ static readonly string DBName = "fts.db";
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

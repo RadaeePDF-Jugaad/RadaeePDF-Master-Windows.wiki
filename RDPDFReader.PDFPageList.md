@@ -13,18 +13,18 @@ title: RDPDFReader.PDFPageList
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[vOnUpdatePage](RDPDFReader.UIPageItem) item) |
-| void | **[PDFOpen](classRDPDFReader.PDFPageList#function-pdfopen)**(ScrollViewer view, PDFDoc doc) |
-| delegate void | **[PageClickCallback](classRDPDFReader.PDFPageList#function-pageclickcallback)**(int pageNo) |
-| void | **[PDFClose](classRDPDFReader.PDFPageList#function-pdfclose)**() |
-| int[] | **[PDFGetRotate](classRDPDFReader.PDFPageList#function-pdfgetrotate)**() |
-| bool[] | **[PDFGetRemove](classRDPDFReader.PDFPageList#function-pdfgetremove)**() |
+| void | **[vOnUpdatePage](RDPDFReader.PDFPageList#function-vonupdatepage)**([UIPageItem](RDPDFReader.UIPageItem) item) |
+| void | **[PDFOpen](RDPDFReader.PDFPageList#function-pdfopen)**(ScrollViewer view, PDFDoc doc) |
+| delegate void | **[PageClickCallback](RDPDFReader.PDFPageList#function-pageclickcallback)**(int pageNo) |
+| void | **[PDFClose](RDPDFReader.PDFPageList#function-pdfclose)**() |
+| int[] | **[PDFGetRotate](RDPDFReader.PDFPageList#function-pdfgetrotate)**() |
+| bool[] | **[PDFGetRemove](RDPDFReader.PDFPageList#function-pdfgetremove)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [PageClickCallback](classRDPDFReader.PDFPageList#function-pageclickcallback) | **[mPageClickCallback](classRDPDFReader.PDFPageList#variable-mpageclickcallback)**  |
+| [PageClickCallback](RDPDFReader.PDFPageList#function-pageclickcallback) | **[mPageClickCallback](RDPDFReader.PDFPageList#variable-mpageclickcallback)**  |
 
 ## Public Functions Documentation
 
@@ -88,4 +88,4 @@ PageClickCallback mPageClickCallback;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

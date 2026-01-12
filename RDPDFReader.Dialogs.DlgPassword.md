@@ -15,13 +15,13 @@ Inherits from ContentDialog
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DlgPassword](classRDPDFReader.Dialogs.DlgPassword#function-dlgpassword)**() |
+| | **[DlgPassword](RDPDFReader.Dialogs.DlgPassword#function-dlgpassword)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| String | **[m_pswd](classRDPDFReader.Dialogs.DlgPassword#variable-m-pswd)**  |
+| String | **[m_pswd](RDPDFReader.Dialogs.DlgPassword#variable-m-pswd)**  |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ String m_pswd;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

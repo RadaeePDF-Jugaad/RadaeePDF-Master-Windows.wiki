@@ -16,15 +16,15 @@ title: RDDLib.docxv.sealed
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RDVSel](classRDDLib.docxv.sealed#function-rdvsel)**(DOCXDoc^ doc, int pageno, double offx, double offy) |
-| void | **[Clear](classRDDLib.docxv.sealed#function-clear)**() |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](classRDDLib.docxv.sealed#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](classRDDLib.docxv.sealed#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
-| int | **[GetPageNo](classRDDLib.docxv.sealed#function-getpageno)**() |
-| DOCXPage | **[GetPage](classRDDLib.docxv.sealed#function-getpage)**() |
-| void | **[SetSel](classRDDLib.docxv.sealed#function-setsel)**(float x1, float y1, float x2, float y2) |
-| String | **[GetSelString](classRDDLib.docxv.sealed#function-getselstring)**() |
-| void | **[DrawSel](RDDLib.docxv.IVCallback)^ canvas, long long vpage) |
+| | **[RDVSel](RDDLib.docxv.sealed#function-rdvsel)**(DOCXDoc^ doc, int pageno, double offx, double offy) |
+| void | **[Clear](RDDLib.docxv.sealed#function-clear)**() |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](RDDLib.docxv.sealed#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](RDDLib.docxv.sealed#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
+| int | **[GetPageNo](RDDLib.docxv.sealed#function-getpageno)**() |
+| DOCXPage | **[GetPage](RDDLib.docxv.sealed#function-getpage)**() |
+| void | **[SetSel](RDDLib.docxv.sealed#function-setsel)**(float x1, float y1, float x2, float y2) |
+| String | **[GetSelString](RDDLib.docxv.sealed#function-getselstring)**() |
+| void | **[DrawSel](RDDLib.docxv.sealed#function-drawsel)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, long long vpage) |
 
 ## Public Functions Documentation
 
@@ -116,4 +116,4 @@ inline void DrawSel(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

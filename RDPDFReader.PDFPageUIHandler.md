@@ -13,8 +13,8 @@ title: RDPDFReader.PDFPageUIHandler
 
 |                | Name           |
 | -------------- | -------------- |
-| CoreDispatcher | **[disp](structRDPDFReader.PDFPageUIHandler#variable-disp)**  |
-| [PDFPageList](RDPDFReader.PDFPageList) | **[list](structRDPDFReader.PDFPageUIHandler#variable-list)**  |
+| CoreDispatcher | **[disp](RDPDFReader.PDFPageUIHandler#variable-disp)**  |
+| [PDFPageList](RDPDFReader.PDFPageList) | **[list](RDPDFReader.PDFPageUIHandler#variable-list)**  |
 
 ## Public Attributes Documentation
 
@@ -34,4 +34,4 @@ PDFPageList list;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

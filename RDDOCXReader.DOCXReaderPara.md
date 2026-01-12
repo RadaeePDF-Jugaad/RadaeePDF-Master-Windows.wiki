@@ -13,18 +13,18 @@ title: RDDOCXReader.DOCXReaderPara
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DOCXReaderPara](classRDDOCXReader.DOCXReaderPara#function-docxreaderpara)**(IRandomAccessStream stream, DOCXDoc doc, [OnDOCXPageCloseHandler](namespaceRDDOCXReader#function-ondocxpageclosehandler) close) |
-| void | **[release](classRDDOCXReader.DOCXReaderPara#function-release)**() |
+| | **[DOCXReaderPara](RDDOCXReader.DOCXReaderPara#function-docxreaderpara)**(IRandomAccessStream stream, DOCXDoc doc, [OnDOCXPageCloseHandler](RDDOCXReader#function-ondocxpageclosehandler) close) |
+| void | **[release](RDDOCXReader.DOCXReaderPara#function-release)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| IRandomAccessStream | **[m_stream](classRDDOCXReader.DOCXReaderPara#variable-m-stream)**  |
-| DOCXDoc | **[m_doc](classRDDOCXReader.DOCXReaderPara#variable-m-doc)**  |
-| [OnDOCXPageCloseHandler](namespaceRDDOCXReader#function-ondocxpageclosehandler) | **[m_close](classRDDOCXReader.DOCXReaderPara#variable-m-close)**  |
-| int | **[m_vmode](classRDDOCXReader.DOCXReaderPara#variable-m-vmode)**  |
-| [DOCXPos](RDDLib.docxv.DOCXPos) | **[m_pos](classRDDOCXReader.DOCXReaderPara#variable-m-pos)**  |
+| IRandomAccessStream | **[m_stream](RDDOCXReader.DOCXReaderPara#variable-m-stream)**  |
+| DOCXDoc | **[m_doc](RDDOCXReader.DOCXReaderPara#variable-m-doc)**  |
+| [OnDOCXPageCloseHandler](RDDOCXReader#function-ondocxpageclosehandler) | **[m_close](RDDOCXReader.DOCXReaderPara#variable-m-close)**  |
+| int | **[m_vmode](RDDOCXReader.DOCXReaderPara#variable-m-vmode)**  |
+| [DOCXPos](RDDLib.docxv.DOCXPos) | **[m_pos](RDDOCXReader.DOCXReaderPara#variable-m-pos)**  |
 
 ## Public Functions Documentation
 
@@ -85,4 +85,4 @@ DOCXPos m_pos;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

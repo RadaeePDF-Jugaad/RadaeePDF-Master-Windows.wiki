@@ -33,8 +33,8 @@ title: RDDLib.pdfv
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[utf16_cpy](namespaceRDDLib.pdfv#function-utf16-cpy)**(wchar_t * sDst, const wchar_t * sSrc) |
-| void | **[utf16_from_i32](namespaceRDDLib.pdfv#function-utf16-from-i32)**(wchar_t * sVal, int iVal) |
+| void | **[utf16_cpy](RDDLib.pdfv#function-utf16-cpy)**(wchar_t * sDst, const wchar_t * sSrc) |
+| void | **[utf16_from_i32](RDDLib.pdfv#function-utf16-from-i32)**(wchar_t * sVal, int iVal) |
 
 
 ## Functions Documentation
@@ -65,4 +65,4 @@ static void utf16_from_i32(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

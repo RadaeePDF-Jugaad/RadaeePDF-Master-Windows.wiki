@@ -13,7 +13,7 @@ title: com.radaee.master.PDFGlobal
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[init](classcom.radaee.master.PDFGlobal#function-init)**() |
+| bool | **[init](com.radaee.master.PDFGlobal#function-init)**() |
 
 ## Public Functions Documentation
 
@@ -26,4 +26,4 @@ static bool init()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

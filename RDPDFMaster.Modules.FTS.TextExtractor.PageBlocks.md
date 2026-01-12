@@ -13,8 +13,8 @@ title: RDPDFMaster.Modules.FTS.TextExtractor.PageBlocks
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[Page](classRDPDFMaster.Modules.FTS.TextExtractor.PageBlocks#property-page)**  |
-| List< [Block](RDPDFMaster.Modules.FTS.TextExtractor.Block) > | **[Blocks](classRDPDFMaster.Modules.FTS.TextExtractor.PageBlocks#property-blocks)**  |
+| int | **[Page](RDPDFMaster.Modules.FTS.TextExtractor.PageBlocks#property-page)**  |
+| List< [Block](RDPDFMaster.Modules.FTS.TextExtractor.Block) > | **[Blocks](RDPDFMaster.Modules.FTS.TextExtractor.PageBlocks#property-blocks)**  |
 
 ## Public Property Documentation
 
@@ -34,4 +34,4 @@ List< Block > Blocks;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

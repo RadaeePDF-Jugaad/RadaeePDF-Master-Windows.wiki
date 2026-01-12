@@ -16,13 +16,13 @@ Inherits from Page
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[AboutPage](classPDFViewerSDK_Win10.AboutPage#function-aboutpage)**() |
+| | **[AboutPage](PDFViewerSDK_Win10.AboutPage#function-aboutpage)**() |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override void | **[OnNavigatedTo](classPDFViewerSDK_Win10.AboutPage#function-onnavigatedto)**(NavigationEventArgs e) |
+| override void | **[OnNavigatedTo](PDFViewerSDK_Win10.AboutPage#function-onnavigatedto)**(NavigationEventArgs e) |
 
 ## Public Functions Documentation
 
@@ -46,4 +46,4 @@ override void OnNavigatedTo(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

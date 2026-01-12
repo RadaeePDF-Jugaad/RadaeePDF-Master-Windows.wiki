@@ -10,29 +10,29 @@ summary: 可用于自身或导航至 Frame 内部的空白页。
 
 可用于自身或导航至 Frame 内部的空白页。 
 
-Inherits from Page, [RDDLib::reader::IDOCXViewListener](RDDLib.reader.IThumbListener)
+Inherits from Page, [RDDLib::reader::IDOCXViewListener](RDDLib.reader.IDOCXViewListener), [RDDLib::reader::IThumbListener](RDDLib.reader.IThumbListener)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DOCXReaderPage](classRDDOCXReader.DOCXReaderPage#function-docxreaderpage)**() |
-| void | **[OnDOCXScaleChanged](classRDDOCXReader.DOCXReaderPage#function-ondocxscalechanged)**(double scale) |
-| void | **[OnDOCXPageChanged](classRDDOCXReader.DOCXReaderPage#function-ondocxpagechanged)**(int pageno)<br>fired when page no changed.  |
-| void | **[OnDOCXSingleTapped](classRDDOCXReader.DOCXReaderPage#function-ondocxsingletapped)**(float x, float y)<br>fired when single tapped on page, without annotations.  |
-| void | **[OnDOCXPageTapped](classRDDOCXReader.DOCXReaderPage#function-ondocxpagetapped)**(int pageno) |
-| void | **[OnDOCXLongPressed](classRDDOCXReader.DOCXReaderPage#function-ondocxlongpressed)**(float x, float y) |
-| void | **[OnDOCXFound](classRDDOCXReader.DOCXReaderPage#function-ondocxfound)**(bool found) |
-| void | **[OnDOCXSelecting](RDDLib.comm.RDRect) rect2) |
-| void | **[OnDOCXSelected](classRDDOCXReader.DOCXReaderPage#function-ondocxselected)**()<br>fired when text selected.  |
-| void | **[OnDOCXURI](classRDDOCXReader.DOCXReaderPage#function-ondocxuri)**(string uri) |
-| void | **[OnPageSelected](classRDDOCXReader.DOCXReaderPage#function-onpageselected)**(int pageno) |
+| | **[DOCXReaderPage](RDDOCXReader.DOCXReaderPage#function-docxreaderpage)**() |
+| void | **[OnDOCXScaleChanged](RDDOCXReader.DOCXReaderPage#function-ondocxscalechanged)**(double scale) |
+| void | **[OnDOCXPageChanged](RDDOCXReader.DOCXReaderPage#function-ondocxpagechanged)**(int pageno)<br>fired when page no changed.  |
+| void | **[OnDOCXSingleTapped](RDDOCXReader.DOCXReaderPage#function-ondocxsingletapped)**(float x, float y)<br>fired when single tapped on page, without annotations.  |
+| void | **[OnDOCXPageTapped](RDDOCXReader.DOCXReaderPage#function-ondocxpagetapped)**(int pageno) |
+| void | **[OnDOCXLongPressed](RDDOCXReader.DOCXReaderPage#function-ondocxlongpressed)**(float x, float y) |
+| void | **[OnDOCXFound](RDDOCXReader.DOCXReaderPage#function-ondocxfound)**(bool found) |
+| void | **[OnDOCXSelecting](RDDOCXReader.DOCXReaderPage#function-ondocxselecting)**(Canvas canvas, [RDRect](RDDLib.comm.RDRect) rect1, [RDRect](RDDLib.comm.RDRect) rect2) |
+| void | **[OnDOCXSelected](RDDOCXReader.DOCXReaderPage#function-ondocxselected)**()<br>fired when text selected.  |
+| void | **[OnDOCXURI](RDDOCXReader.DOCXReaderPage#function-ondocxuri)**(string uri) |
+| void | **[OnPageSelected](RDDOCXReader.DOCXReaderPage#function-onpageselected)**(int pageno) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override void | **[OnNavigatedTo](classRDDOCXReader.DOCXReaderPage#function-onnavigatedto)**(NavigationEventArgs e) |
+| override void | **[OnNavigatedTo](RDDOCXReader.DOCXReaderPage#function-onnavigatedto)**(NavigationEventArgs e) |
 
 ## Public Functions Documentation
 
@@ -52,7 +52,7 @@ void OnDOCXScaleChanged(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXScaleChanged](interfaceRDDLib.reader.IDOCXViewListener#function-ondocxscalechanged)
+**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXScaleChanged](RDDLib.reader.IDOCXViewListener#function-ondocxscalechanged)
 
 
 ### function OnDOCXPageChanged
@@ -70,7 +70,7 @@ fired when page no changed.
   * **pageno** page NO.
 
 
-**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXPageChanged](interfaceRDDLib.reader.IDOCXViewListener#function-ondocxpagechanged)
+**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXPageChanged](RDDLib.reader.IDOCXViewListener#function-ondocxpagechanged)
 
 
 ### function OnDOCXSingleTapped
@@ -92,7 +92,7 @@ fired when single tapped on page, without annotations.
 
 **Return**: 
 
-**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXSingleTapped](interfaceRDDLib.reader.IDOCXViewListener#function-ondocxsingletapped)
+**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXSingleTapped](RDDLib.reader.IDOCXViewListener#function-ondocxsingletapped)
 
 
 ### function OnDOCXPageTapped
@@ -104,7 +104,7 @@ void OnDOCXPageTapped(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXPageTapped](interfaceRDDLib.reader.IDOCXViewListener#function-ondocxpagetapped)
+**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXPageTapped](RDDLib.reader.IDOCXViewListener#function-ondocxpagetapped)
 
 
 ### function OnDOCXLongPressed
@@ -117,7 +117,7 @@ void OnDOCXLongPressed(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXLongPressed](interfaceRDDLib.reader.IDOCXViewListener#function-ondocxlongpressed)
+**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXLongPressed](RDDLib.reader.IDOCXViewListener#function-ondocxlongpressed)
 
 
 ### function OnDOCXFound
@@ -148,7 +148,7 @@ void OnDOCXSelected()
 
 fired when text selected. 
 
-**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXSelected](interfaceRDDLib.reader.IDOCXViewListener#function-ondocxselected)
+**Reimplements**: [RDDLib::reader::IDOCXViewListener::OnDOCXSelected](RDDLib.reader.IDOCXViewListener#function-ondocxselected)
 
 
 using vGetSelText to get texts. using vSelEnd to end selecting status. using vSelMarkup to set markup annotation. 
@@ -172,7 +172,7 @@ void OnPageSelected(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IThumbListener::OnPageSelected](interfaceRDDLib.reader.IThumbListener#function-onpageselected)
+**Reimplements**: [RDDLib::reader::IThumbListener::OnPageSelected](RDDLib.reader.IThumbListener#function-onpageselected)
 
 
 ## Protected Functions Documentation
@@ -188,4 +188,4 @@ override void OnNavigatedTo(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -15,11 +15,11 @@ Inherits from [com.radaee.master.PDFReader.IAnnoitOP](com.radaee.master.PDFReade
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[AnnotOpLine](classcom.radaee.master.PDFReader.AnnotOpLine#function-annotopline)**([PDFReader](classcom.radaee.master.PDFReader#function-pdfreader) reader) |
-| void | **[OnDraw](classcom.radaee.master.PDFReader.AnnotOpLine#function-ondraw)**() |
-| void | **[OnTouchBeg](classcom.radaee.master.PDFReader.AnnotOpLine#function-ontouchbeg)**(Point point) |
-| void | **[OnTouchEnd](classcom.radaee.master.PDFReader.AnnotOpLine#function-ontouchend)**(Point point) |
-| void | **[OnTouchMove](classcom.radaee.master.PDFReader.AnnotOpLine#function-ontouchmove)**(Point point) |
+| | **[AnnotOpLine](com.radaee.master.PDFReader.AnnotOpLine#function-annotopline)**([PDFReader](com.radaee.master.PDFReader#function-pdfreader) reader) |
+| void | **[OnDraw](com.radaee.master.PDFReader.AnnotOpLine#function-ondraw)**() |
+| void | **[OnTouchBeg](com.radaee.master.PDFReader.AnnotOpLine#function-ontouchbeg)**(Point point) |
+| void | **[OnTouchEnd](com.radaee.master.PDFReader.AnnotOpLine#function-ontouchend)**(Point point) |
+| void | **[OnTouchMove](com.radaee.master.PDFReader.AnnotOpLine#function-ontouchmove)**(Point point) |
 
 ## Public Functions Documentation
 
@@ -39,7 +39,7 @@ void OnDraw()
 ```
 
 
-**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnDraw](interfacecom.radaee.master.PDFReader.IAnnoitOP#function-ondraw)
+**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnDraw](com.radaee.master.PDFReader.IAnnoitOP#function-ondraw)
 
 
 ### function OnTouchBeg
@@ -51,7 +51,7 @@ void OnTouchBeg(
 ```
 
 
-**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchBeg](interfacecom.radaee.master.PDFReader.IAnnoitOP#function-ontouchbeg)
+**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchBeg](com.radaee.master.PDFReader.IAnnoitOP#function-ontouchbeg)
 
 
 ### function OnTouchEnd
@@ -63,7 +63,7 @@ void OnTouchEnd(
 ```
 
 
-**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchEnd](interfacecom.radaee.master.PDFReader.IAnnoitOP#function-ontouchend)
+**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchEnd](com.radaee.master.PDFReader.IAnnoitOP#function-ontouchend)
 
 
 ### function OnTouchMove
@@ -75,9 +75,9 @@ void OnTouchMove(
 ```
 
 
-**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchMove](interfacecom.radaee.master.PDFReader.IAnnoitOP#function-ontouchmove)
+**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchMove](com.radaee.master.PDFReader.IAnnoitOP#function-ontouchmove)
 
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

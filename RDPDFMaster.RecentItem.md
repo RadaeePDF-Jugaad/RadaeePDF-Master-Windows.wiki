@@ -13,14 +13,14 @@ title: RDPDFMaster.RecentItem
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RecentItem](classRDPDFMaster.RecentItem#function-recentitem)**(String token) |
-| String | **[get_token](classRDPDFMaster.RecentItem#function-get-token)**() |
+| | **[RecentItem](RDPDFMaster.RecentItem#function-recentitem)**(String token) |
+| String | **[get_token](RDPDFMaster.RecentItem#function-get-token)**() |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| String | **[Title](classRDPDFMaster.RecentItem#property-title)**  |
+| String | **[Title](RDPDFMaster.RecentItem#property-title)**  |
 
 ## Public Functions Documentation
 
@@ -51,4 +51,4 @@ String Title;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

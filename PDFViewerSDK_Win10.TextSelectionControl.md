@@ -15,15 +15,15 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnCloseSelectDialogHandler](namespacePDFViewerSDK__Win10#function-oncloseselectdialoghandler) | **[OnCloseDialog](classPDFViewerSDK__Win10.TextSelectionControl#event-onclosedialog)**() |
+| [OnCloseSelectDialogHandler](PDFViewerSDK_Win10#function-oncloseselectdialoghandler) | **[OnCloseDialog](PDFViewerSDK_Win10.TextSelectionControl#event-onclosedialog)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TextSelectionControl](classPDFViewerSDK__Win10.TextSelectionControl#function-textselectioncontrol)**(string selection) |
-| void | **[show](classPDFViewerSDK__Win10.TextSelectionControl#function-show)**() |
-| void | **[dismiss](classPDFViewerSDK__Win10.TextSelectionControl#function-dismiss)**() |
+| | **[TextSelectionControl](PDFViewerSDK_Win10.TextSelectionControl#function-textselectioncontrol)**(string selection) |
+| void | **[show](PDFViewerSDK_Win10.TextSelectionControl#function-show)**() |
+| void | **[dismiss](PDFViewerSDK_Win10.TextSelectionControl#function-dismiss)**() |
 
 ## Public Events Documentation
 
@@ -61,4 +61,4 @@ void dismiss()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

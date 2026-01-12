@@ -13,8 +13,8 @@ title: PDFReader.util.ComboItem
 
 |                | Name           |
 | -------------- | -------------- |
-| string | **[Title](classPDFReader.util.ComboItem#property-title)**  |
-| int | **[Index](classPDFReader.util.ComboItem#property-index)**  |
+| string | **[Title](PDFReader.util.ComboItem#property-title)**  |
+| int | **[Index](PDFReader.util.ComboItem#property-index)**  |
 
 ## Public Property Documentation
 
@@ -34,4 +34,4 @@ int Index;
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

@@ -16,20 +16,20 @@ title: RDDLib.docxv.CRDVFinder
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVFinder](classRDDLib.docxv.CRDVFinder#function-crdvfinder)**() |
-| | **[~CRDVFinder](classRDDLib.docxv.CRDVFinder#function-~crdvfinder)**() |
-| void | **[find_start](classRDDLib.docxv.CRDVFinder#function-find-start)**(DOCXDoc ^ doc, int page_start, String^ str, bool match_case, bool whole)<br>Set and activate text search mode.  |
-| void | **[find_start](classRDDLib.docxv.CRDVFinder#function-find-start)**(DOCXDoc^ doc, int page_start, String ^ str, bool match_case, bool whole, bool skipBlank)<br>Set and activate text search mode.  |
-| int | **[find_prepare](classRDDLib.docxv.CRDVFinder#function-find-prepare)**(int dir) |
-| int | **[find](classRDDLib.docxv.CRDVFinder#function-find)**()<br>Start searching.  |
-| [RDRect](RDDLib.comm.RDRect) | **[find_get_pos](classRDDLib.docxv.CRDVFinder#function-find-get-pos)**()<br>get current found's bound.  |
-| void | **[find_draw_sel](RDDLib.docxv.CRDVPage) * page, int index, double scrollx, double scrolly) |
-| void | **[find_draw_mark](RDDLib.docxv.CRDVPage) * page, int index, double scrollx, double scrolly) |
-| void | **[find_draw](RDDLib.docxv.CRDVPage) * page, double scrollx, double scrolly) |
-| int | **[find_get_page](classRDDLib.docxv.CRDVFinder#function-find-get-page)**() |
-| void | **[find_end](classRDDLib.docxv.CRDVFinder#function-find-end)**() |
-| int | **[ucs_find](classRDDLib.docxv.CRDVFinder#function-ucs-find)**(const wchar_t * str, wchar_t code) |
-| bool | **[doesArabicSpecialCharsExist](classRDDLib.docxv.CRDVFinder#function-doesarabicspecialcharsexist)**(const wchar_t * input) |
+| | **[CRDVFinder](RDDLib.docxv.CRDVFinder#function-crdvfinder)**() |
+| | **[~CRDVFinder](RDDLib.docxv.CRDVFinder#function-~crdvfinder)**() |
+| void | **[find_start](RDDLib.docxv.CRDVFinder#function-find-start)**(DOCXDoc ^ doc, int page_start, String^ str, bool match_case, bool whole)<br>Set and activate text search mode.  |
+| void | **[find_start](RDDLib.docxv.CRDVFinder#function-find-start)**(DOCXDoc^ doc, int page_start, String ^ str, bool match_case, bool whole, bool skipBlank)<br>Set and activate text search mode.  |
+| int | **[find_prepare](RDDLib.docxv.CRDVFinder#function-find-prepare)**(int dir) |
+| int | **[find](RDDLib.docxv.CRDVFinder#function-find)**()<br>Start searching.  |
+| [RDRect](RDDLib.comm.RDRect) | **[find_get_pos](RDDLib.docxv.CRDVFinder#function-find-get-pos)**()<br>get current found's bound.  |
+| void | **[find_draw_sel](RDDLib.docxv.CRDVFinder#function-find-draw-sel)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, [CRDVPage](RDDLib.docxv.CRDVPage) * page, int index, double scrollx, double scrolly) |
+| void | **[find_draw_mark](RDDLib.docxv.CRDVFinder#function-find-draw-mark)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, [CRDVPage](RDDLib.docxv.CRDVPage) * page, int index, double scrollx, double scrolly) |
+| void | **[find_draw](RDDLib.docxv.CRDVFinder#function-find-draw)**([IVCallback](RDDLib.docxv.IVCallback)^ canvas, [CRDVPage](RDDLib.docxv.CRDVPage) * page, double scrollx, double scrolly) |
+| int | **[find_get_page](RDDLib.docxv.CRDVFinder#function-find-get-page)**() |
+| void | **[find_end](RDDLib.docxv.CRDVFinder#function-find-end)**() |
+| int | **[ucs_find](RDDLib.docxv.CRDVFinder#function-ucs-find)**(const wchar_t * str, wchar_t code) |
+| bool | **[doesArabicSpecialCharsExist](RDDLib.docxv.CRDVFinder#function-doesarabicspecialcharsexist)**(const wchar_t * input) |
 
 ## Public Functions Documentation
 
@@ -197,4 +197,4 @@ static inline bool doesArabicSpecialCharsExist(
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100

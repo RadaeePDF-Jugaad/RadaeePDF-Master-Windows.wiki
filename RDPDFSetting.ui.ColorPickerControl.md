@@ -15,22 +15,22 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class| **[ColorType](classRDPDFSetting.ui.ColorPickerControl#enum-colortype)** { TypeInk, TypeRect, TypeEllipse} |
+| enum class| **[ColorType](RDPDFSetting.ui.ColorPickerControl#enum-colortype)** { TypeInk, TypeRect, TypeEllipse} |
 
 ## Public Events
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnColorPickerClosedHandler](namespaceRDPDFSetting.ui#function-oncolorpickerclosedhandler) | **[OnColorPickerClosed](classRDPDFSetting.ui.ColorPickerControl#event-oncolorpickerclosed)**() |
+| [OnColorPickerClosedHandler](RDPDFSetting.ui#function-oncolorpickerclosedhandler) | **[OnColorPickerClosed](RDPDFSetting.ui.ColorPickerControl#event-oncolorpickerclosed)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ColorPickerControl](classRDPDFSetting.ui.ColorPickerControl#function-colorpickercontrol)**([ColorType](classRDPDFSetting.ui.ColorPickerControl#enum-colortype) type) |
-| void | **[show](classRDPDFSetting.ui.ColorPickerControl#function-show)**() |
-| void | **[dismiss](classRDPDFSetting.ui.ColorPickerControl#function-dismiss)**() |
-| bool | **[isShown](classRDPDFSetting.ui.ColorPickerControl#function-isshown)**() |
+| | **[ColorPickerControl](RDPDFSetting.ui.ColorPickerControl#function-colorpickercontrol)**([ColorType](RDPDFSetting.ui.ColorPickerControl#enum-colortype) type) |
+| void | **[show](RDPDFSetting.ui.ColorPickerControl#function-show)**() |
+| void | **[dismiss](RDPDFSetting.ui.ColorPickerControl#function-dismiss)**() |
+| bool | **[isShown](RDPDFSetting.ui.ColorPickerControl#function-isshown)**() |
 
 ## Public Types Documentation
 
@@ -88,4 +88,4 @@ bool isShown()
 
 -------------------------------
 
-Updated on 2026-01-12 at 11:46:16 +0100
+Updated on 2026-01-12 at 14:44:24 +0100
