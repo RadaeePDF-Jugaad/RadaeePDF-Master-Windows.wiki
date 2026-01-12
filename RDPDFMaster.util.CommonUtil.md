@@ -13,7 +13,7 @@ title: RDPDFMaster.util.CommonUtil
 
 |                | Name           |
 | -------------- | -------------- |
-| PDFDocForm | **[createImageForm](RDPDFMaster.util.CommonUtil#function-createimageform)**(PDFDoc doc, WriteableBitmap bitmap, float width, float height) |
+| [PDFDocForm](RDDLib.pdf.PDFDocForm) | **[createImageForm](RDPDFMaster.util.CommonUtil#function-createimageform)**([PDFDoc](RDDLib.pdf.PDFDoc) doc, WriteableBitmap bitmap, float width, float height) |
 | void | **[ShowToastNotification](RDPDFMaster.util.CommonUtil#function-showtoastnotification)**(string title, string stringContent, double toastTimeout) |
 
 ## Public Functions Documentation
@@ -43,4 +43,4 @@ static void ShowToastNotification(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

@@ -9,7 +9,7 @@ title: com.radaee.master.PDFReader.AnnotOpPoly
 
 
 
-Inherits from [com.radaee.master.PDFReader.IAnnoitOP](com.radaee.master.PDFReader.IAnnoitOP)
+Inherits from com.radaee.master.PDFReader.IAnnoitOP
 
 ## Public Functions
 
@@ -39,9 +39,6 @@ void OnDraw()
 ```
 
 
-**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnDraw](com.radaee.master.PDFReader.IAnnoitOP#function-ondraw)
-
-
 ### function OnTouchBeg
 
 ```csharp
@@ -49,9 +46,6 @@ void OnTouchBeg(
     Point point
 )
 ```
-
-
-**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchBeg](com.radaee.master.PDFReader.IAnnoitOP#function-ontouchbeg)
 
 
 ### function OnTouchEnd
@@ -63,9 +57,6 @@ void OnTouchEnd(
 ```
 
 
-**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchEnd](com.radaee.master.PDFReader.IAnnoitOP#function-ontouchend)
-
-
 ### function OnTouchMove
 
 ```csharp
@@ -75,9 +66,6 @@ void OnTouchMove(
 ```
 
 
-**Reimplements**: [com::radaee::master::PDFReader::IAnnoitOP::OnTouchMove](com.radaee.master.PDFReader.IAnnoitOP#function-ontouchmove)
-
-
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:21 +0100

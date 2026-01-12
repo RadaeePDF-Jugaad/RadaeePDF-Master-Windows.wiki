@@ -14,9 +14,9 @@ title: RDPDFMaster.Modules.FTS.RadaeeFTSManager
 |                | Name           |
 | -------------- | -------------- |
 | void | **[Init](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-init)**()<br>Initializes the [FTS](RDPDFMaster.Modules.FTS.FTS) search mode, creates the [FTS](RDPDFMaster.Modules.FTS.FTS) DB and table if needed.  |
-| async Task< string > | **[AddIndexAsync](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-addindexasync)**(PDFDoc doc, bool selRtoL)<br>Extracts the text from the given document and add it to the [FTS](RDPDFMaster.Modules.FTS.FTS) DB table.  |
-| string | **[RemoveFromIndex](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-removefromindex)**(PDFDoc doc)<br>Removes the given document from the [FTS](RDPDFMaster.Modules.FTS.FTS) DB table.  |
-| List< [FTS](RDPDFMaster.Modules.FTS.FTS) > | **[Search](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-search)**(PDFDoc document, string query) |
+| async Task< string > | **[AddIndexAsync](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-addindexasync)**([PDFDoc](RDDLib.pdf.PDFDoc) doc, bool selRtoL)<br>Extracts the text from the given document and add it to the [FTS](RDPDFMaster.Modules.FTS.FTS) DB table.  |
+| string | **[RemoveFromIndex](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-removefromindex)**([PDFDoc](RDDLib.pdf.PDFDoc) doc)<br>Removes the given document from the [FTS](RDPDFMaster.Modules.FTS.FTS) DB table.  |
+| List< [FTS](RDPDFMaster.Modules.FTS.FTS) > | **[Search](RDPDFMaster.Modules.FTS.RadaeeFTSManager#function-search)**([PDFDoc](RDDLib.pdf.PDFDoc) document, string query) |
 
 ## Public Properties
 
@@ -122,4 +122,4 @@ static const int FtsQueryMinLength = 3;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

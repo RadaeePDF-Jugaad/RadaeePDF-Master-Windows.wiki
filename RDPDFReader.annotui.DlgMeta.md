@@ -16,7 +16,7 @@ Inherits from ContentDialog
 |                | Name           |
 | -------------- | -------------- |
 | | **[DlgMeta](RDPDFReader.annotui.DlgMeta#function-dlgmeta)**() |
-| void | **[loadMeta](RDPDFReader.annotui.DlgMeta#function-loadmeta)**(PDFDoc doc) |
+| void | **[loadMeta](RDPDFReader.annotui.DlgMeta#function-loadmeta)**([PDFDoc](RDDLib.pdf.PDFDoc) doc) |
 
 ## Public Functions Documentation
 
@@ -38,4 +38,4 @@ void loadMeta(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

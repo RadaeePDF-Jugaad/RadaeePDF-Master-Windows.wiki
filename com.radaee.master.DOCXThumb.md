@@ -16,7 +16,7 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 |                | Name           |
 | -------------- | -------------- |
 | | **[DOCXThumb](com.radaee.master.DOCXThumb#function-docxthumb)**() |
-| bool | **[DOCXOpen](com.radaee.master.DOCXThumb#function-docxopen)**(RelativePanel parent, DOCXDoc doc, [IThumbListener](RDDLib.reader.IThumbListener) listener) |
+| bool | **[DOCXOpen](com.radaee.master.DOCXThumb#function-docxopen)**(RelativePanel parent, [DOCXDoc](RDDLib.docx.DOCXDoc) doc, [IThumbListener](RDDLib.reader.IThumbListener) listener) |
 | void | **[DOCXSetSelPage](com.radaee.master.DOCXThumb#function-docxsetselpage)**(int pageno) |
 | void | **[DOCXUpdatePage](com.radaee.master.DOCXThumb#function-docxupdatepage)**(int pageno) |
 | void | **[DOCXClose](com.radaee.master.DOCXThumb#function-docxclose)**() |
@@ -127,4 +127,4 @@ void cFound(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:21 +0100

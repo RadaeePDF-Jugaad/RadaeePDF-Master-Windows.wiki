@@ -26,13 +26,13 @@ Inherits from Page, [RDDLib::reader::IPDFViewListener](RDDLib.reader.IPDFViewLis
 | void | **[OnPDFFound](RDPDFReader.PDFReaderPage#function-onpdffound)**(bool found) |
 | void | **[OnPDFSelecting](RDPDFReader.PDFReaderPage#function-onpdfselecting)**(Canvas canvas, [RDRect](RDDLib.comm.RDRect) rect1, [RDRect](RDDLib.comm.RDRect) rect2) |
 | void | **[OnPDFSelected](RDPDFReader.PDFReaderPage#function-onpdfselected)**()<br>fired when text selected.  |
-| async void | **[OnPDFAnnotClicked](RDPDFReader.PDFReaderPage#function-onpdfannotclicked)**(PDFPage page, int pageno, PDFAnnot annot, [RDRect](RDDLib.comm.RDRect) rect) |
+| async void | **[OnPDFAnnotClicked](RDPDFReader.PDFReaderPage#function-onpdfannotclicked)**([PDFPage](RDDLib.pdf.PDFPage) page, int pageno, [PDFAnnot](RDDLib.pdf.PDFAnnot) annot, [RDRect](RDDLib.comm.RDRect) rect) |
 | void | **[OnPDFAnnotEnd](RDPDFReader.PDFReaderPage#function-onpdfannotend)**()<br>fired when annotation status leaved.  |
 | void | **[OnPDFAnnotGoto](RDPDFReader.PDFReaderPage#function-onpdfannotgoto)**(int pageno)<br>fired when goto link annotation performed.  |
 | void | **[OnPDFAnnotURI](RDPDFReader.PDFReaderPage#function-onpdfannoturi)**(string uri) |
-| void | **[OnPDFAnnotRichMedia](RDPDFReader.PDFReaderPage#function-onpdfannotrichmedia)**(PDFAnnot annot) |
-| void | **[OnPDFAnnotRendition](RDPDFReader.PDFReaderPage#function-onpdfannotrendition)**(PDFAnnot annot) |
-| void | **[OnPDFAnnotPopup](RDPDFReader.PDFReaderPage#function-onpdfannotpopup)**(PDFAnnot annot, string subj, string text) |
+| void | **[OnPDFAnnotRichMedia](RDPDFReader.PDFReaderPage#function-onpdfannotrichmedia)**([PDFAnnot](RDDLib.pdf.PDFAnnot) annot) |
+| void | **[OnPDFAnnotRendition](RDPDFReader.PDFReaderPage#function-onpdfannotrendition)**([PDFAnnot](RDDLib.pdf.PDFAnnot) annot) |
+| void | **[OnPDFAnnotPopup](RDPDFReader.PDFReaderPage#function-onpdfannotpopup)**([PDFAnnot](RDDLib.pdf.PDFAnnot) annot, string subj, string text) |
 | void | **[OnPDFAnnotRemoteDest](RDPDFReader.PDFReaderPage#function-onpdfannotremotedest)**(string dest) |
 | void | **[OnPDFAnnotFileLink](RDPDFReader.PDFReaderPage#function-onpdfannotfilelink)**(string filelink) |
 | void | **[vClose](RDPDFReader.PDFReaderPage#function-vclose)**(bool close_doc) |
@@ -327,4 +327,4 @@ override void OnNavigatingFrom(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

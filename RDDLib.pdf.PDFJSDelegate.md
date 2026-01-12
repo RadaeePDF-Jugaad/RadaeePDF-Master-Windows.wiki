@@ -19,7 +19,7 @@ title: RDDLib.pdf.PDFJSDelegate
 | void | **[OnConsole](RDDLib.pdf.PDFJSDelegate#function-onconsole)**(int cmd, String ^ para)<br>Console command.  |
 | int | **[OnAlert](RDDLib.pdf.PDFJSDelegate#function-onalert)**(int btn, String ^ msg, String ^ title)<br>Show a alert dialog on screen.  |
 | bool | **[OnDocClose](RDDLib.pdf.PDFJSDelegate#function-ondocclose)**()<br>Callback when document closed.  |
-| String | **[OnTmpFile](RDDLib.pdf.PDFJSDelegate#function-ontmpfile)**()<br>Generate a tmp file name that JS needed in background.  |
+| String ^ | **[OnTmpFile](RDDLib.pdf.PDFJSDelegate#function-ontmpfile)**()<br>Generate a tmp file name that JS needed in background.  |
 | void | **[OnUncaughtException](RDDLib.pdf.PDFJSDelegate#function-onuncaughtexception)**(int code, String^ msg)<br>Callback when an Uncaught exception appears.  |
 
 ## Public Functions Documentation
@@ -75,7 +75,7 @@ Callback when document closed.
 ### function OnTmpFile
 
 ```cpp
-String OnTmpFile()
+String ^ OnTmpFile()
 ```
 
 Generate a tmp file name that JS needed in background. 
@@ -101,4 +101,4 @@ Callback when an Uncaught exception appears.
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

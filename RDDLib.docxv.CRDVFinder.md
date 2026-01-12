@@ -18,8 +18,8 @@ title: RDDLib.docxv.CRDVFinder
 | -------------- | -------------- |
 | | **[CRDVFinder](RDDLib.docxv.CRDVFinder#function-crdvfinder)**() |
 | | **[~CRDVFinder](RDDLib.docxv.CRDVFinder#function-~crdvfinder)**() |
-| void | **[find_start](RDDLib.docxv.CRDVFinder#function-find-start)**(DOCXDoc ^ doc, int page_start, String^ str, bool match_case, bool whole)<br>Set and activate text search mode.  |
-| void | **[find_start](RDDLib.docxv.CRDVFinder#function-find-start)**(DOCXDoc^ doc, int page_start, String ^ str, bool match_case, bool whole, bool skipBlank)<br>Set and activate text search mode.  |
+| void | **[find_start](RDDLib.docxv.CRDVFinder#function-find-start)**([DOCXDoc](RDDLib.docx.DOCXDoc) ^ doc, int page_start, String^ str, bool match_case, bool whole)<br>Set and activate text search mode.  |
+| void | **[find_start](RDDLib.docxv.CRDVFinder#function-find-start)**([DOCXDoc](RDDLib.docx.DOCXDoc)^ doc, int page_start, String ^ str, bool match_case, bool whole, bool skipBlank)<br>Set and activate text search mode.  |
 | int | **[find_prepare](RDDLib.docxv.CRDVFinder#function-find-prepare)**(int dir) |
 | int | **[find](RDDLib.docxv.CRDVFinder#function-find)**()<br>Start searching.  |
 | [RDRect](RDDLib.comm.RDRect) | **[find_get_pos](RDDLib.docxv.CRDVFinder#function-find-get-pos)**()<br>get current found's bound.  |
@@ -197,4 +197,4 @@ static inline bool doesArabicSpecialCharsExist(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

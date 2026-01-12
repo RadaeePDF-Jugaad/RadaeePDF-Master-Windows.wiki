@@ -47,10 +47,10 @@ inner class
 |                | Name           |
 | -------------- | -------------- |
 | HANDLE | **[m_hThread](RDDLib.pdfv.CRDVThread#variable-m-hthread)**  |
-| CoreDispatcher | **[m_disp](RDDLib.pdfv.CRDVThread#variable-m-disp)**  |
-| DispatchedHandler | **[m_render](RDDLib.pdfv.CRDVThread#variable-m-render)**  |
-| DispatchedHandler | **[m_finder](RDDLib.pdfv.CRDVThread#variable-m-finder)**  |
-| DispatchedHandler | **[m_destroy](RDDLib.pdfv.CRDVThread#variable-m-destroy)**  |
+| CoreDispatcher ^ | **[m_disp](RDDLib.pdfv.CRDVThread#variable-m-disp)**  |
+| DispatchedHandler ^ | **[m_render](RDDLib.pdfv.CRDVThread#variable-m-render)**  |
+| DispatchedHandler ^ | **[m_finder](RDDLib.pdfv.CRDVThread#variable-m-finder)**  |
+| DispatchedHandler ^ | **[m_destroy](RDDLib.pdfv.CRDVThread#variable-m-destroy)**  |
 | [QUEUE_NODE](RDDLib.pdfv.CRDVThread.QUEUE_NODE)[4096] | **[queue_items](RDDLib.pdfv.CRDVThread#variable-queue-items)**  |
 | int | **[queue_cur](RDDLib.pdfv.CRDVThread#variable-queue-cur)**  |
 | int | **[queue_next](RDDLib.pdfv.CRDVThread#variable-queue-next)**  |
@@ -186,28 +186,28 @@ HANDLE m_hThread;
 ### variable m_disp
 
 ```cpp
-CoreDispatcher m_disp;
+CoreDispatcher ^ m_disp;
 ```
 
 
 ### variable m_render
 
 ```cpp
-DispatchedHandler m_render;
+DispatchedHandler ^ m_render;
 ```
 
 
 ### variable m_finder
 
 ```cpp
-DispatchedHandler m_finder;
+DispatchedHandler ^ m_finder;
 ```
 
 
 ### variable m_destroy
 
 ```cpp
-DispatchedHandler m_destroy;
+DispatchedHandler ^ m_destroy;
 ```
 
 
@@ -248,4 +248,4 @@ CRDLocker m_locker;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

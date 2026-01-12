@@ -16,7 +16,7 @@ Inherits from UserControl, [RDPDFReader.annotui.IDlgProp](RDPDFReader.annotui.ID
 |                | Name           |
 | -------------- | -------------- |
 | | **[DlgPropLine](RDPDFReader.annotui.DlgPropLine#function-dlgpropline)**() |
-| void | **[loadAnnot](RDPDFReader.annotui.DlgPropLine#function-loadannot)**(PDFAnnot annot) |
+| void | **[loadAnnot](RDPDFReader.annotui.DlgPropLine#function-loadannot)**([PDFAnnot](RDDLib.pdf.PDFAnnot) annot) |
 | void | **[updateAnnot](RDPDFReader.annotui.DlgPropLine#function-updateannot)**() |
 
 ## Public Functions Documentation
@@ -49,4 +49,4 @@ void updateAnnot()
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

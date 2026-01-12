@@ -19,7 +19,7 @@ title: RDDLib.docxv.CRDVPage
 | void | **[free_blks](RDDLib.docxv.CRDVPage#function-free-blks)**() |
 | void | **[free_blks_zoom](RDDLib.docxv.CRDVPage#function-free-blks-zoom)**() |
 | | **[CRDVPage](RDDLib.docxv.CRDVPage#function-crdvpage)**() |
-| void | **[init](RDDLib.docxv.CRDVPage#function-init)**(DOCXDoc ^ doc, int pageno) |
+| void | **[init](RDDLib.docxv.CRDVPage#function-init)**([DOCXDoc](RDDLib.docx.DOCXDoc) ^ doc, int pageno) |
 | void | **[ui_layout](RDDLib.docxv.CRDVPage#function-ui-layout)**(double x, double y, double scale) |
 | void | **[ui_alloc](RDDLib.docxv.CRDVPage#function-ui-alloc)**() |
 | void | **[ui_set_dirty](RDDLib.docxv.CRDVPage#function-ui-set-dirty)**() |
@@ -47,13 +47,13 @@ title: RDDLib.docxv.CRDVPage
 | double | **[GetVY](RDDLib.docxv.CRDVPage#function-getvy)**(double pdfy) |
 | double | **[GetScale](RDDLib.docxv.CRDVPage#function-getscale)**() |
 | double | **[ToPDFSize](RDDLib.docxv.CRDVPage#function-topdfsize)**(double val) |
-| RDMatrix | **[CreateInvertMatrix](RDDLib.docxv.CRDVPage#function-createinvertmatrix)**(double scrollx, double scrolly) |
+| [RDMatrix](RDDLib.comm.RDMatrix) ^ | **[CreateInvertMatrix](RDDLib.docxv.CRDVPage#function-createinvertmatrix)**(double scrollx, double scrolly) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| DOCXDoc | **[m_doc](RDDLib.docxv.CRDVPage#variable-m-doc)**  |
+| [DOCXDoc](RDDLib.docx.DOCXDoc) ^ | **[m_doc](RDDLib.docxv.CRDVPage#variable-m-doc)**  |
 | int | **[m_pageno](RDDLib.docxv.CRDVPage#variable-m-pageno)**  |
 | double | **[m_left](RDDLib.docxv.CRDVPage#variable-m-left)**  |
 | double | **[m_top](RDDLib.docxv.CRDVPage#variable-m-top)**  |
@@ -67,7 +67,7 @@ title: RDDLib.docxv.CRDVPage
 | int | **[m_blks_cnt](RDDLib.docxv.CRDVPage#variable-m-blks-cnt)**  |
 | [CRDVBlk](RDDLib.docxv.CRDVBlk) ** | **[m_blks_zoom](RDDLib.docxv.CRDVPage#variable-m-blks-zoom)**  |
 | int | **[m_blks_zoom_cnt](RDDLib.docxv.CRDVPage#variable-m-blks-zoom-cnt)**  |
-| TextBlock | **[m_pno](RDDLib.docxv.CRDVPage#variable-m-pno)**  |
+| TextBlock ^ | **[m_pno](RDDLib.docxv.CRDVPage#variable-m-pno)**  |
 
 ## Public Functions Documentation
 
@@ -375,7 +375,7 @@ inline double ToPDFSize(
 ### function CreateInvertMatrix
 
 ```cpp
-inline RDMatrix CreateInvertMatrix(
+inline RDMatrix ^ CreateInvertMatrix(
     double scrollx,
     double scrolly
 )
@@ -387,7 +387,7 @@ inline RDMatrix CreateInvertMatrix(
 ### variable m_doc
 
 ```cpp
-DOCXDoc m_doc;
+DOCXDoc ^ m_doc;
 ```
 
 
@@ -485,10 +485,10 @@ int m_blks_zoom_cnt;
 ### variable m_pno
 
 ```cpp
-TextBlock m_pno;
+TextBlock ^ m_pno;
 ```
 
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

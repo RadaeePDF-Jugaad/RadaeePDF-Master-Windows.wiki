@@ -17,7 +17,7 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVBlk](RDDLib.pdfv.CRDVBlk#function-crdvblk)**(PDFDoc^ doc, int pageno, double scale, int x, int y, int w, int h, double ph) |
+| | **[CRDVBlk](RDDLib.pdfv.CRDVBlk#function-crdvblk)**([PDFDoc](RDDLib.pdf.PDFDoc)^ doc, int pageno, double scale, int x, int y, int w, int h, double ph) |
 | | **[CRDVBlk](RDDLib.pdfv.CRDVBlk#function-crdvblk)**(const CRDVBlk * src) |
 | | **[~CRDVBlk](RDDLib.pdfv.CRDVBlk#function-~crdvblk)**() |
 | void | **[bk_render](RDDLib.pdfv.CRDVBlk#function-bk-render)**() |
@@ -53,10 +53,10 @@ inner class
 | [PDF_DOC](UWPCom.h#typedef-pdf-doc) | **[m_doc](RDDLib.pdfv.CRDVBlk#variable-m-doc)**  |
 | [PDF_PAGE](UWPPDF.h#typedef-pdf-page) | **[m_page](RDDLib.pdfv.CRDVBlk#variable-m-page)**  |
 | [PDF_DIB](UWPCom.h#typedef-pdf-dib) | **[m_dib](RDDLib.pdfv.CRDVBlk#variable-m-dib)**  |
-| Image | **[m_img](RDDLib.pdfv.CRDVBlk#variable-m-img)**  |
-| WriteableBitmap | **[m_bmp](RDDLib.pdfv.CRDVBlk#variable-m-bmp)**  |
+| Image ^ | **[m_img](RDDLib.pdfv.CRDVBlk#variable-m-img)**  |
+| WriteableBitmap ^ | **[m_bmp](RDDLib.pdfv.CRDVBlk#variable-m-bmp)**  |
 | bool | **[m_attached](RDDLib.pdfv.CRDVBlk#variable-m-attached)**  |
-| RDBmp | **[m_def_bmp](RDDLib.pdfv.CRDVBlk#variable-m-def-bmp)**  |
+| [RDBmp](RDDLib.comm.RDBmp) ^ | **[m_def_bmp](RDDLib.pdfv.CRDVBlk#variable-m-def-bmp)**  |
 | int | **[m_cell_size](RDDLib.pdfv.CRDVBlk#variable-m-cell-size)**  |
 
 ## Public Functions Documentation
@@ -311,14 +311,14 @@ PDF_DIB m_dib;
 ### variable m_img
 
 ```cpp
-Image m_img;
+Image ^ m_img;
 ```
 
 
 ### variable m_bmp
 
 ```cpp
-WriteableBitmap m_bmp;
+WriteableBitmap ^ m_bmp;
 ```
 
 
@@ -332,7 +332,7 @@ bool m_attached;
 ### variable m_def_bmp
 
 ```cpp
-static RDBmp m_def_bmp = nullptr;
+static RDBmp ^ m_def_bmp = nullptr;
 ```
 
 
@@ -345,4 +345,4 @@ static int m_cell_size = 0;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

@@ -27,13 +27,13 @@ Inherited by [RDPDFReader.PDFReaderPage](RDPDFReader.PDFReaderPage)
 | void | **[OnPDFFound](RDDLib.reader.IPDFViewListener#function-onpdffound)**(Boolean found)<br>fired when text found.  |
 | void | **[OnPDFSelecting](RDDLib.reader.IPDFViewListener#function-onpdfselecting)**(Canvas^ canvas, [RDRect](RDDLib.comm.RDRect) rect1, [RDRect](RDDLib.comm.RDRect) rect2)<br>fired when selecting.  |
 | void | **[OnPDFSelected](RDDLib.reader.IPDFViewListener#function-onpdfselected)**()<br>fired when text selected.  |
-| void | **[OnPDFAnnotClicked](RDDLib.reader.IPDFViewListener#function-onpdfannotclicked)**(PDFPage^ page, int pageno, PDFAnnot^ annot, [RDRect](RDDLib.comm.RDRect) rect)<br>fired when an annotation single tapped.  |
+| void | **[OnPDFAnnotClicked](RDDLib.reader.IPDFViewListener#function-onpdfannotclicked)**([PDFPage](RDDLib.pdf.PDFPage)^ page, int pageno, [PDFAnnot](RDDLib.pdf.PDFAnnot)^ annot, [RDRect](RDDLib.comm.RDRect) rect)<br>fired when an annotation single tapped.  |
 | void | **[OnPDFAnnotEnd](RDDLib.reader.IPDFViewListener#function-onpdfannotend)**()<br>fired when annotation status leaved.  |
 | void | **[OnPDFAnnotGoto](RDDLib.reader.IPDFViewListener#function-onpdfannotgoto)**(int pageno)<br>fired when goto link annotation performed.  |
 | void | **[OnPDFAnnotURI](RDDLib.reader.IPDFViewListener#function-onpdfannoturi)**(String^ uri)<br>fired when uri link annotation performed.  |
-| void | **[OnPDFAnnotRichMedia](RDDLib.reader.IPDFViewListener#function-onpdfannotrichmedia)**(PDFAnnot^ annot)<br>fired when an annotation with rich media performed  |
-| void | **[OnPDFAnnotRendition](RDDLib.reader.IPDFViewListener#function-onpdfannotrendition)**(PDFAnnot^ annot) |
-| void | **[OnPDFAnnotPopup](RDDLib.reader.IPDFViewListener#function-onpdfannotpopup)**(PDFAnnot^ annot, String^ subj, String^ text)<br>fired when vAnnotPerform invoked or Note Annotation added.  |
+| void | **[OnPDFAnnotRichMedia](RDDLib.reader.IPDFViewListener#function-onpdfannotrichmedia)**([PDFAnnot](RDDLib.pdf.PDFAnnot)^ annot)<br>fired when an annotation with rich media performed  |
+| void | **[OnPDFAnnotRendition](RDDLib.reader.IPDFViewListener#function-onpdfannotrendition)**([PDFAnnot](RDDLib.pdf.PDFAnnot)^ annot) |
+| void | **[OnPDFAnnotPopup](RDDLib.reader.IPDFViewListener#function-onpdfannotpopup)**([PDFAnnot](RDDLib.pdf.PDFAnnot)^ annot, String^ subj, String^ text)<br>fired when vAnnotPerform invoked or Note Annotation added.  |
 | void | **[OnPDFAnnotRemoteDest](RDDLib.reader.IPDFViewListener#function-onpdfannotremotedest)**(String^ dest)<br>fired when remote destination (external file) annotation performed.  |
 | void | **[OnPDFAnnotFileLink](RDDLib.reader.IPDFViewListener#function-onpdfannotfilelink)**(String^ filelink)<br>fired when file link annotation performed.  |
 
@@ -317,4 +317,4 @@ fired when file link annotation performed.
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

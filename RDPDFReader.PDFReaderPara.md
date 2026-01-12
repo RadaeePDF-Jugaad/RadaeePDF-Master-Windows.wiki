@@ -13,7 +13,7 @@ title: RDPDFReader.PDFReaderPara
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFReaderPara](RDPDFReader.PDFReaderPara#function-pdfreaderpara)**(IRandomAccessStream stream, PDFDoc doc, [OnPDFPageCloseHandler](RDPDFReader#function-onpdfpageclosehandler) close) |
+| | **[PDFReaderPara](RDPDFReader.PDFReaderPara#function-pdfreaderpara)**(IRandomAccessStream stream, [PDFDoc](RDDLib.pdf.PDFDoc) doc, [OnPDFPageCloseHandler](RDPDFReader#function-onpdfpageclosehandler) close) |
 | void | **[release](RDPDFReader.PDFReaderPara#function-release)**() |
 
 ## Public Attributes
@@ -21,7 +21,7 @@ title: RDPDFReader.PDFReaderPara
 |                | Name           |
 | -------------- | -------------- |
 | IRandomAccessStream | **[m_stream](RDPDFReader.PDFReaderPara#variable-m-stream)**  |
-| PDFDoc | **[m_doc](RDPDFReader.PDFReaderPara#variable-m-doc)**  |
+| [PDFDoc](RDDLib.pdf.PDFDoc) | **[m_doc](RDPDFReader.PDFReaderPara#variable-m-doc)**  |
 | [OnPDFPageCloseHandler](RDPDFReader#function-onpdfpageclosehandler) | **[m_close](RDPDFReader.PDFReaderPara#variable-m-close)**  |
 | int | **[m_vmode](RDPDFReader.PDFReaderPara#variable-m-vmode)**  |
 | [PDFPos](RDDLib.pdfv.PDFPos) | **[m_pos](RDPDFReader.PDFReaderPara#variable-m-pos)**  |
@@ -85,4 +85,4 @@ PDFPos m_pos;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

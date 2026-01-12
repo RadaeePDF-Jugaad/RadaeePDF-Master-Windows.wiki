@@ -23,7 +23,7 @@ title: RDDLib.docxv
 | class | **[RDDLib::docxv::CRDVLayoutDualH](RDDLib.docxv.CRDVLayoutDualH)**  |
 | class | **[RDDLib::docxv::CRDVPage](RDDLib.docxv.CRDVPage)**  |
 | class | **[RDDLib::docxv::CRDVSel](RDDLib.docxv.CRDVSel)**  |
-| class | **[RDDLib::docxv::sealed](RDDLib.docxv.sealed)**  |
+| class | **[RDDLib::docxv::RDVSel](RDDLib.docxv.RDVSel)**  |
 | class | **[RDDLib::docxv::CRDLocker](RDDLib.docxv.CRDLocker)**  |
 | class | **[RDDLib::docxv::CRDEvent](RDDLib.docxv.CRDEvent)**  |
 | class | **[RDDLib::docxv::CRDVThread](RDDLib.docxv.CRDVThread)**  |
@@ -64,4 +64,4 @@ static void utf16_from_i32(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

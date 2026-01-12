@@ -21,7 +21,7 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 | void | **[cAttachBmp](com.radaee.master.DOCXReader#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
 | void | **[cFound](com.radaee.master.DOCXReader#function-cfound)**(bool found) |
 | | **[DOCXReader](com.radaee.master.DOCXReader#function-docxreader)**() |
-| bool | **[DOCXOpen](com.radaee.master.DOCXReader#function-docxopen)**(RelativePanel parent, DOCXDoc doc, [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) lmode, [IDOCXViewListener](RDDLib.reader.IDOCXViewListener) listener) |
+| bool | **[DOCXOpen](com.radaee.master.DOCXReader#function-docxopen)**(RelativePanel parent, [DOCXDoc](RDDLib.docx.DOCXDoc) doc, [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) lmode, [IDOCXViewListener](RDDLib.reader.IDOCXViewListener) listener) |
 | void | **[DOCXClose](com.radaee.master.DOCXReader#function-docxclose)**() |
 | int | **[DOCXGetCurPageNo](com.radaee.master.DOCXReader#function-docxgetcurpageno)**() |
 | [DOCXPos](RDDLib.docxv.DOCXPos) | **[DOCXGetCurPos](com.radaee.master.DOCXReader#function-docxgetcurpos)**() |
@@ -245,4 +245,4 @@ RDLAYOUT_MODE DOCXViewMode;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:21 +0100

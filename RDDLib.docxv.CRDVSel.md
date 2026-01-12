@@ -22,7 +22,7 @@ title: RDDLib.docxv.CRDVSel
 | [RDRect](RDDLib.comm.RDRect) | **[GetRect2](RDDLib.docxv.CRDVSel#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
 | int | **[GetPageNo](RDDLib.docxv.CRDVSel#function-getpageno)**() |
 | void | **[SetSel](RDDLib.docxv.CRDVSel#function-setsel)**(float x1, float y1, float x2, float y2) |
-| String | **[GetSelString](RDDLib.docxv.CRDVSel#function-getselstring)**() |
+| String ^ | **[GetSelString](RDDLib.docxv.CRDVSel#function-getselstring)**() |
 | void | **[DrawSel](RDDLib.docxv.CRDVSel#function-drawsel)**([IVCallback](RDDLib.docxv.IVCallback) ^ canvas, [CRDVPage](RDDLib.docxv.CRDVPage) * page) |
 
 ## Protected Attributes
@@ -32,7 +32,7 @@ title: RDDLib.docxv.CRDVSel
 | int | **[m_pageno](RDDLib.docxv.CRDVSel#variable-m-pageno)**  |
 | double | **[m_offx](RDDLib.docxv.CRDVSel#variable-m-offx)**  |
 | double | **[m_offy](RDDLib.docxv.CRDVSel#variable-m-offy)**  |
-| DOCXPage | **[m_page](RDDLib.docxv.CRDVSel#variable-m-page)**  |
+| DOCXPage ^ | **[m_page](RDDLib.docxv.CRDVSel#variable-m-page)**  |
 | int | **[m_index1](RDDLib.docxv.CRDVSel#variable-m-index1)**  |
 | int | **[m_index2](RDDLib.docxv.CRDVSel#variable-m-index2)**  |
 | bool | **[m_ok](RDDLib.docxv.CRDVSel#variable-m-ok)**  |
@@ -105,7 +105,7 @@ inline void SetSel(
 ### function GetSelString
 
 ```cpp
-inline String GetSelString()
+inline String ^ GetSelString()
 ```
 
 
@@ -145,7 +145,7 @@ double m_offy;
 ### variable m_page
 
 ```cpp
-DOCXPage m_page;
+DOCXPage ^ m_page;
 ```
 
 
@@ -179,4 +179,4 @@ bool m_swiped = false;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

@@ -39,11 +39,20 @@ title: index_classes
 * **namespace [RDDLib](RDDLib)** 
     * **namespace [comm](RDDLib.comm)** 
         * **interface [IRDStream](RDDLib.comm.IRDStream)** 
+        * **class [RDBmp](RDDLib.comm.RDBmp)** 
+        * **class [RDDIB](RDDLib.comm.RDDIB)** 
+        * **class [RDGlobal](RDDLib.comm.RDGlobal)** 
+        * **class [RDInk](RDDLib.comm.RDInk)** 
+        * **class [RDMatrix](RDDLib.comm.RDMatrix)** 
+        * **class [RDPath](RDDLib.comm.RDPath)** 
         * **struct [RDPoint](RDDLib.comm.RDPoint)** 
         * **struct [RDRect](RDDLib.comm.RDRect)** 
-        * **class [sealed](RDDLib.comm.sealed)** 
+        * **class [RDSoftBmp](RDDLib.comm.RDSoftBmp)** 
     * **namespace [docx](RDDLib.docx)** 
-        * **class [sealed](RDDLib.docx.sealed)** 
+        * **class [DOCXDoc](RDDLib.docx.DOCXDoc)** 
+            * **class [DOCXStreamInner](RDDLib.docx.DOCXDoc.DOCXStreamInner)** 
+        * **class [DOCXFinder](RDDLib.docx.DOCXFinder)** 
+        * **class [DOCXPage](RDDLib.docx.DOCXPage)** 
     * **namespace [docxv](RDDLib.docxv)** 
         * **class [CRDEvent](RDDLib.docxv.CRDEvent)** 
         * **class [CRDLocker](RDDLib.docxv.CRDLocker)** 
@@ -63,14 +72,34 @@ title: index_classes
             * **struct [QUEUE_NODE](RDDLib.docxv.CRDVThread.QUEUE_NODE)** 
         * **struct [DOCXPos](RDDLib.docxv.DOCXPos)** 
         * **interface [IVCallback](RDDLib.docxv.IVCallback)** 
-        * **class [sealed](RDDLib.docxv.sealed)** 
+        * **class [RDVSel](RDDLib.docxv.RDVSel)** 
     * **namespace [pdf](RDDLib.pdf)** 
+        * **class [PDFAnnot](RDDLib.pdf.PDFAnnot)** 
+        * **class [PDFDoc](RDDLib.pdf.PDFDoc)** 
+            * **class [PDFJSDelegateInner](RDDLib.pdf.PDFDoc.PDFJSDelegateInner)** 
+            * **class [PDFStreamInner](RDDLib.pdf.PDFDoc.PDFStreamInner)** 
+        * **class [PDFDocFont](RDDLib.pdf.PDFDocFont)** <br>class to record handle value of font object. 
+        * **class [PDFDocForm](RDDLib.pdf.PDFDocForm)** 
+        * **class [PDFDocGState](RDDLib.pdf.PDFDocGState)** <br>class to record handle value of graphic status object. 
+        * **class [PDFDocImage](RDDLib.pdf.PDFDocImage)** <br>class to record handle value of image object. 
+        * **class [PDFDocTag](RDDLib.pdf.PDFDocTag)** 
+        * **class [PDFEditNode](RDDLib.pdf.PDFEditNode)** 
+        * **class [PDFFinder](RDDLib.pdf.PDFFinder)** 
+        * **class [PDFHtmlExporter](RDDLib.pdf.PDFHtmlExporter)** <br>class for HTML exporting. 
+        * **class [PDFImportCtx](RDDLib.pdf.PDFImportCtx)** <br>Context handle for importing. 
         * **interface [PDFJSDelegate](RDDLib.pdf.PDFJSDelegate)** 
+        * **class [PDFObj](RDDLib.pdf.PDFObj)** 
+        * **class [PDFOutline](RDDLib.pdf.PDFOutline)** <br>Outline node class. 
+        * **class [PDFPage](RDDLib.pdf.PDFPage)** 
+        * **class [PDFPageContent](RDDLib.pdf.PDFPageContent)** 
+        * **class [PDFPageTag](RDDLib.pdf.PDFPageTag)** 
         * **struct [PDFRef](RDDLib.pdf.PDFRef)** <br>value to record object reference. 
+        * **class [PDFResFont](RDDLib.pdf.PDFResFont)** 
+        * **class [PDFResForm](RDDLib.pdf.PDFResForm)** 
+        * **class [PDFResGState](RDDLib.pdf.PDFResGState)** 
+        * **class [PDFResImage](RDDLib.pdf.PDFResImage)** 
+        * **class [PDFSign](RDDLib.pdf.PDFSign)** 
         * **struct [PDFTextRet](RDDLib.pdf.PDFTextRet)** <br>value to record text layout results. 
-        * **class [sealed](RDDLib.pdf.sealed)** <br>class for HTML exporting. 
-            * **class [PDFJSDelegateInner](RDDLib.pdf.sealed.PDFJSDelegateInner)** 
-            * **class [PDFStreamInner](RDDLib.pdf.sealed.PDFStreamInner)** 
     * **namespace [pdfv](RDDLib.pdfv)** 
         * **class [CRDEvent](RDDLib.pdfv.CRDEvent)** <br>inner class 
         * **class [CRDLocker](RDDLib.pdfv.CRDLocker)** <br>inner class 
@@ -91,15 +120,22 @@ title: index_classes
             * **struct [QUEUE_NODE](RDDLib.pdfv.CRDVThread.QUEUE_NODE)** 
         * **interface [IVCallback](RDDLib.pdfv.IVCallback)** 
         * **struct [PDFPos](RDDLib.pdfv.PDFPos)** 
-        * **class [sealed](RDDLib.pdfv.sealed)** <br>inner class 
+        * **class [RDVSel](RDDLib.pdfv.RDVSel)** <br>inner class 
     * **namespace [reader](RDDLib.reader)** 
+        * **class [DOCXVCanvas](RDDLib.reader.DOCXVCanvas)** 
+        * **class [DOCXVContent](RDDLib.reader.DOCXVContent)** 
         * **interface [IContentListener](RDDLib.reader.IContentListener)** 
         * **interface [IDOCXViewListener](RDDLib.reader.IDOCXViewListener)** 
         * **interface [IPDFOPItem](RDDLib.reader.IPDFOPItem)** 
         * **interface [IPDFViewListener](RDDLib.reader.IPDFViewListener)** 
         * **interface [IThumbListener](RDDLib.reader.IThumbListener)** 
+        * **class [PDFOPAdd](RDDLib.reader.PDFOPAdd)** 
+        * **class [PDFOPDel](RDDLib.reader.PDFOPDel)** 
         * **class [PDFOPItem](RDDLib.reader.PDFOPItem)** 
-        * **class [sealed](RDDLib.reader.sealed)** 
+        * **class [PDFOPMove](RDDLib.reader.PDFOPMove)** 
+        * **class [PDFOPStack](RDDLib.reader.PDFOPStack)** 
+        * **class [PDFVCanvas](RDDLib.reader.PDFVCanvas)** 
+        * **class [PDFVContent](RDDLib.reader.PDFVContent)** 
     * **namespace [util](RDDLib.util)** 
         * **class [PDFAESStream](RDDLib.util.PDFAESStream)** 
         * **class [PDFStreamWrap](RDDLib.util.PDFStreamWrap)** 
@@ -248,4 +284,4 @@ title: index_classes
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:25 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

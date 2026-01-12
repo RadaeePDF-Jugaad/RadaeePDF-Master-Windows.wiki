@@ -14,7 +14,7 @@ title: RDPDFReader.PDFPageList
 |                | Name           |
 | -------------- | -------------- |
 | void | **[vOnUpdatePage](RDPDFReader.PDFPageList#function-vonupdatepage)**([UIPageItem](RDPDFReader.UIPageItem) item) |
-| void | **[PDFOpen](RDPDFReader.PDFPageList#function-pdfopen)**(ScrollViewer view, PDFDoc doc) |
+| void | **[PDFOpen](RDPDFReader.PDFPageList#function-pdfopen)**(ScrollViewer view, [PDFDoc](RDDLib.pdf.PDFDoc) doc) |
 | delegate void | **[PageClickCallback](RDPDFReader.PDFPageList#function-pageclickcallback)**(int pageNo) |
 | void | **[PDFClose](RDPDFReader.PDFPageList#function-pdfclose)**() |
 | int[] | **[PDFGetRotate](RDPDFReader.PDFPageList#function-pdfgetrotate)**() |
@@ -88,4 +88,4 @@ PageClickCallback mPageClickCallback;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

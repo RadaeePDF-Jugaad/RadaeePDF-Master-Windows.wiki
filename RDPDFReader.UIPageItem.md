@@ -22,7 +22,7 @@ Inherits from UserControl
 |                | Name           |
 | -------------- | -------------- |
 | | **[UIPageItem](RDPDFReader.UIPageItem#function-uipageitem)**() |
-| void | **[ui_init](RDPDFReader.UIPageItem#function-ui-init)**(PDFDoc doc, int pageno, TappedEventHandler onDelete) |
+| void | **[ui_init](RDPDFReader.UIPageItem#function-ui-init)**([PDFDoc](RDDLib.pdf.PDFDoc) doc, int pageno, TappedEventHandler onDelete) |
 | void | **[ui_destroy](RDPDFReader.UIPageItem#function-ui-destroy)**() |
 | void | **[ui_clear](RDPDFReader.UIPageItem#function-ui-clear)**() |
 | void | **[ui_setpos](RDPDFReader.UIPageItem#function-ui-setpos)**(double x, double y) |
@@ -145,4 +145,4 @@ bool m_deleted;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

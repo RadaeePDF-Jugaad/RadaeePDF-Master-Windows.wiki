@@ -24,7 +24,7 @@ title: RDDLib.pdfv
 | class | **[RDDLib::pdfv::CRDVLayoutDualH](RDDLib.pdfv.CRDVLayoutDualH)** <br>inner class  |
 | class | **[RDDLib::pdfv::CRDVPage](RDDLib.pdfv.CRDVPage)** <br>inner class  |
 | class | **[RDDLib::pdfv::CRDVSel](RDDLib.pdfv.CRDVSel)** <br>inner class  |
-| class | **[RDDLib::pdfv::sealed](RDDLib.pdfv.sealed)** <br>inner class  |
+| class | **[RDDLib::pdfv::RDVSel](RDDLib.pdfv.RDVSel)** <br>inner class  |
 | class | **[RDDLib::pdfv::CRDLocker](RDDLib.pdfv.CRDLocker)** <br>inner class  |
 | class | **[RDDLib::pdfv::CRDEvent](RDDLib.pdfv.CRDEvent)** <br>inner class  |
 | class | **[RDDLib::pdfv::CRDVThread](RDDLib.pdfv.CRDVThread)** <br>inner class  |
@@ -65,4 +65,4 @@ static void utf16_from_i32(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

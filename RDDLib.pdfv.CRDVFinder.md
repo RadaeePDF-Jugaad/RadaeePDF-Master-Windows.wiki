@@ -19,8 +19,8 @@ inner class
 | -------------- | -------------- |
 | | **[CRDVFinder](RDDLib.pdfv.CRDVFinder#function-crdvfinder)**() |
 | | **[~CRDVFinder](RDDLib.pdfv.CRDVFinder#function-~crdvfinder)**() |
-| void | **[find_start](RDDLib.pdfv.CRDVFinder#function-find-start)**(PDFDoc ^ doc, int page_start, String^ str, bool match_case, bool whole)<br>Set and activate text search mode.  |
-| void | **[find_start](RDDLib.pdfv.CRDVFinder#function-find-start)**(PDFDoc^ doc, int page_start, String ^ str, bool match_case, bool whole, bool skipBlank)<br>Set and activate text search mode.  |
+| void | **[find_start](RDDLib.pdfv.CRDVFinder#function-find-start)**([PDFDoc](RDDLib.pdf.PDFDoc) ^ doc, int page_start, String^ str, bool match_case, bool whole)<br>Set and activate text search mode.  |
+| void | **[find_start](RDDLib.pdfv.CRDVFinder#function-find-start)**([PDFDoc](RDDLib.pdf.PDFDoc)^ doc, int page_start, String ^ str, bool match_case, bool whole, bool skipBlank)<br>Set and activate text search mode.  |
 | int | **[find_prepare](RDDLib.pdfv.CRDVFinder#function-find-prepare)**(int dir)<br>Prepare for text search mode.  |
 | int | **[find](RDDLib.pdfv.CRDVFinder#function-find)**()<br>Search for pre-set key word.  |
 | [RDRect](RDDLib.comm.RDRect) | **[find_get_pos](RDDLib.pdfv.CRDVFinder#function-find-get-pos)**()<br>get current found's bound.  |
@@ -206,4 +206,4 @@ static inline bool doesArabicSpecialCharsExist(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

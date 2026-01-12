@@ -15,7 +15,7 @@ Inherits from Canvas
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFPageCanvas](RDPDFReader.PDFPageCanvas#function-pdfpagecanvas)**(PDFDoc doc) |
+| | **[PDFPageCanvas](RDPDFReader.PDFPageCanvas#function-pdfpagecanvas)**([PDFDoc](RDDLib.pdf.PDFDoc) doc) |
 
 ## Protected Functions
 
@@ -88,4 +88,4 @@ static const int CELL_GAP = 8;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

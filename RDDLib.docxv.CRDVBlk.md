@@ -16,7 +16,7 @@ title: RDDLib.docxv.CRDVBlk
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVBlk](RDDLib.docxv.CRDVBlk#function-crdvblk)**(DOCXDoc^ doc, int pageno, double scale, int x, int y, int w, int h, double ph) |
+| | **[CRDVBlk](RDDLib.docxv.CRDVBlk#function-crdvblk)**([DOCXDoc](RDDLib.docx.DOCXDoc)^ doc, int pageno, double scale, int x, int y, int w, int h, double ph) |
 | | **[CRDVBlk](RDDLib.docxv.CRDVBlk#function-crdvblk)**(const CRDVBlk * src) |
 | | **[~CRDVBlk](RDDLib.docxv.CRDVBlk#function-~crdvblk)**() |
 | void | **[bk_render](RDDLib.docxv.CRDVBlk#function-bk-render)**() |
@@ -52,10 +52,10 @@ title: RDDLib.docxv.CRDVBlk
 | [DOCX_DOC](UWPDOCX.h#typedef-docx-doc) | **[m_doc](RDDLib.docxv.CRDVBlk#variable-m-doc)**  |
 | [DOCX_PAGE](UWPDOCX.h#typedef-docx-page) | **[m_page](RDDLib.docxv.CRDVBlk#variable-m-page)**  |
 | [PDF_DIB](UWPCom.h#typedef-pdf-dib) | **[m_dib](RDDLib.docxv.CRDVBlk#variable-m-dib)**  |
-| Image | **[m_img](RDDLib.docxv.CRDVBlk#variable-m-img)**  |
-| WriteableBitmap | **[m_bmp](RDDLib.docxv.CRDVBlk#variable-m-bmp)**  |
+| Image ^ | **[m_img](RDDLib.docxv.CRDVBlk#variable-m-img)**  |
+| WriteableBitmap ^ | **[m_bmp](RDDLib.docxv.CRDVBlk#variable-m-bmp)**  |
 | bool | **[m_attached](RDDLib.docxv.CRDVBlk#variable-m-attached)**  |
-| RDBmp | **[m_def_bmp](RDDLib.docxv.CRDVBlk#variable-m-def-bmp)**  |
+| [RDBmp](RDDLib.comm.RDBmp) ^ | **[m_def_bmp](RDDLib.docxv.CRDVBlk#variable-m-def-bmp)**  |
 | int | **[m_cell_size](RDDLib.docxv.CRDVBlk#variable-m-cell-size)**  |
 
 ## Public Functions Documentation
@@ -310,14 +310,14 @@ PDF_DIB m_dib;
 ### variable m_img
 
 ```cpp
-Image m_img;
+Image ^ m_img;
 ```
 
 
 ### variable m_bmp
 
 ```cpp
-WriteableBitmap m_bmp;
+WriteableBitmap ^ m_bmp;
 ```
 
 
@@ -331,7 +331,7 @@ bool m_attached;
 ### variable m_def_bmp
 
 ```cpp
-static RDBmp m_def_bmp = nullptr;
+static RDBmp ^ m_def_bmp = nullptr;
 ```
 
 
@@ -344,4 +344,4 @@ static int m_cell_size = 0;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

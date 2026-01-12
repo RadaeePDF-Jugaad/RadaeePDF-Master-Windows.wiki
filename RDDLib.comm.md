@@ -13,8 +13,14 @@ title: RDDLib.comm
 | -------------- | -------------- |
 | struct | **[RDDLib::comm::RDPoint](RDDLib.comm.RDPoint)**  |
 | struct | **[RDDLib::comm::RDRect](RDDLib.comm.RDRect)**  |
-| class | **[RDDLib::comm::sealed](RDDLib.comm.sealed)**  |
+| class | **[RDDLib::comm::RDGlobal](RDDLib.comm.RDGlobal)**  |
+| class | **[RDDLib::comm::RDDIB](RDDLib.comm.RDDIB)**  |
+| class | **[RDDLib::comm::RDBmp](RDDLib.comm.RDBmp)**  |
 | interface | **[RDDLib::comm::IRDStream](RDDLib.comm.IRDStream)**  |
+| class | **[RDDLib::comm::RDSoftBmp](RDDLib.comm.RDSoftBmp)**  |
+| class | **[RDDLib::comm::RDPath](RDDLib.comm.RDPath)**  |
+| class | **[RDDLib::comm::RDInk](RDDLib.comm.RDInk)**  |
+| class | **[RDDLib::comm::RDMatrix](RDDLib.comm.RDMatrix)**  |
 
 ## Types
 
@@ -57,4 +63,4 @@ title: RDDLib.comm
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

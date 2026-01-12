@@ -25,7 +25,7 @@ inner class
 | void | **[SetSel](RDDLib.pdfv.CRDVSel#function-setsel)**(float x1, float y1, float x2, float y2) |
 | bool | **[SetSelMarkup](RDDLib.pdfv.CRDVSel#function-setselmarkup)**(unsigned int color, int type) |
 | bool | **[EsaseSel](RDDLib.pdfv.CRDVSel#function-esasesel)**() |
-| String | **[GetSelString](RDDLib.pdfv.CRDVSel#function-getselstring)**() |
+| String ^ | **[GetSelString](RDDLib.pdfv.CRDVSel#function-getselstring)**() |
 | void | **[DrawSel](RDDLib.pdfv.CRDVSel#function-drawsel)**([IVCallback](RDDLib.pdfv.IVCallback) ^ canvas, [CRDVPage](RDDLib.pdfv.CRDVPage) * page) |
 
 ## Protected Attributes
@@ -35,7 +35,7 @@ inner class
 | int | **[m_pageno](RDDLib.pdfv.CRDVSel#variable-m-pageno)**  |
 | double | **[m_offx](RDDLib.pdfv.CRDVSel#variable-m-offx)**  |
 | double | **[m_offy](RDDLib.pdfv.CRDVSel#variable-m-offy)**  |
-| PDFPage | **[m_page](RDDLib.pdfv.CRDVSel#variable-m-page)**  |
+| PDFPage ^ | **[m_page](RDDLib.pdfv.CRDVSel#variable-m-page)**  |
 | int | **[m_index1](RDDLib.pdfv.CRDVSel#variable-m-index1)**  |
 | int | **[m_index2](RDDLib.pdfv.CRDVSel#variable-m-index2)**  |
 | bool | **[m_ok](RDDLib.pdfv.CRDVSel#variable-m-ok)**  |
@@ -125,7 +125,7 @@ inline bool EsaseSel()
 ### function GetSelString
 
 ```cpp
-inline String GetSelString()
+inline String ^ GetSelString()
 ```
 
 
@@ -165,7 +165,7 @@ double m_offy;
 ### variable m_page
 
 ```cpp
-PDFPage m_page;
+PDFPage ^ m_page;
 ```
 
 
@@ -199,4 +199,4 @@ bool m_swiped = false;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

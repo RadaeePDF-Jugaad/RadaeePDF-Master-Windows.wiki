@@ -11,7 +11,9 @@ title: RDDLib.docx
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[RDDLib::docx::sealed](RDDLib.docx.sealed)**  |
+| class | **[RDDLib::docx::DOCXFinder](RDDLib.docx.DOCXFinder)**  |
+| class | **[RDDLib::docx::DOCXPage](RDDLib.docx.DOCXPage)**  |
+| class | **[RDDLib::docx::DOCXDoc](RDDLib.docx.DOCXDoc)**  |
 
 
 
@@ -20,4 +22,4 @@ title: RDDLib.docx
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

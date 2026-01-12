@@ -44,7 +44,7 @@ Inherits from [RDDLib::pdfv::CRDVLayout](RDDLib.pdfv.CRDVLayout)
 | -------------- | -------------- |
 | | **[CRDVLayout](RDDLib.pdfv.CRDVLayout#function-crdvlayout)**() |
 | virtual | **[~CRDVLayout](RDDLib.pdfv.CRDVLayout#function-~crdvlayout)**() |
-| void | **[vOpen](RDDLib.pdfv.CRDVLayout#function-vopen)**(PDFDoc ^ doc, [IVCallback](RDDLib.pdfv.IVCallback) ^ callback, int page_gap) |
+| void | **[vOpen](RDDLib.pdfv.CRDVLayout#function-vopen)**([PDFDoc](RDDLib.pdf.PDFDoc) ^ doc, [IVCallback](RDDLib.pdfv.IVCallback) ^ callback, int page_gap) |
 | void | **[vClose](RDDLib.pdfv.CRDVLayout#function-vclose)**() |
 | void | **[vSetPos](RDDLib.pdfv.CRDVLayout#function-vsetpos)**(double vx, double vy, const [PDFPos](RDDLib.pdfv.PDFPos) & pos) |
 | void | **[vGotoPage](RDDLib.pdfv.CRDVLayout#function-vgotopage)**(int pageno) |
@@ -82,8 +82,8 @@ Inherits from [RDDLib::pdfv::CRDVLayout](RDDLib.pdfv.CRDVLayout)
 
 |                | Name           |
 | -------------- | -------------- |
-| [IVCallback](RDDLib.pdfv.IVCallback) | **[m_callback](RDDLib.pdfv.CRDVLayout#variable-m-callback)**  |
-| PDFDoc | **[m_doc](RDDLib.pdfv.CRDVLayout#variable-m-doc)**  |
+| [IVCallback](RDDLib.pdfv.IVCallback) ^ | **[m_callback](RDDLib.pdfv.CRDVLayout#variable-m-callback)**  |
+| [PDFDoc](RDDLib.pdf.PDFDoc) ^ | **[m_doc](RDDLib.pdfv.CRDVLayout#variable-m-doc)**  |
 | [CRDVPage](RDDLib.pdfv.CRDVPage) * | **[m_pages](RDDLib.pdfv.CRDVLayout#variable-m-pages)**  |
 | [CRDVFinder](RDDLib.pdfv.CRDVFinder) | **[m_finder](RDDLib.pdfv.CRDVLayout#variable-m-finder)**  |
 | int | **[m_pages_cnt](RDDLib.pdfv.CRDVLayout#variable-m-pages-cnt)**  |
@@ -171,4 +171,4 @@ bool m_same_width;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:22 +0100

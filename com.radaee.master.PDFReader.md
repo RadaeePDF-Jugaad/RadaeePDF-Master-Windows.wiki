@@ -21,7 +21,7 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 | void | **[cAttachBmp](com.radaee.master.PDFReader#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
 | void | **[cFound](com.radaee.master.PDFReader#function-cfound)**(bool found) |
 | | **[PDFReader](com.radaee.master.PDFReader#function-pdfreader)**() |
-| bool | **[PDFOpen](com.radaee.master.PDFReader#function-pdfopen)**(RelativePanel parent, PDFDoc doc, [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) lmode, [IPDFViewListener](RDDLib.reader.IPDFViewListener) listener) |
+| bool | **[PDFOpen](com.radaee.master.PDFReader#function-pdfopen)**(RelativePanel parent, [PDFDoc](RDDLib.pdf.PDFDoc) doc, [RDLAYOUT_MODE](RDDLib.reader#enum-rdlayout-mode) lmode, [IPDFViewListener](RDDLib.reader.IPDFViewListener) listener) |
 | void | **[PDFSaveView](com.radaee.master.PDFReader#function-pdfsaveview)**() |
 | void | **[PDFRestoreView](com.radaee.master.PDFReader#function-pdfrestoreview)**() |
 | void | **[PDFClose](com.radaee.master.PDFReader#function-pdfclose)**() |
@@ -771,4 +771,4 @@ RDLAYOUT_MODE PDFViewMode;
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:21 +0100

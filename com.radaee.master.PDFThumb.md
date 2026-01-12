@@ -18,7 +18,7 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 | | **[PDFThumb](com.radaee.master.PDFThumb#function-pdfthumb)**() |
 | void | **[PDFSaveView](com.radaee.master.PDFThumb#function-pdfsaveview)**() |
 | void | **[PDFRestoreView](com.radaee.master.PDFThumb#function-pdfrestoreview)**() |
-| bool | **[PDFOpen](com.radaee.master.PDFThumb#function-pdfopen)**(RelativePanel parent, PDFDoc doc, [IThumbListener](RDDLib.reader.IThumbListener) listener) |
+| bool | **[PDFOpen](com.radaee.master.PDFThumb#function-pdfopen)**(RelativePanel parent, [PDFDoc](RDDLib.pdf.PDFDoc) doc, [IThumbListener](RDDLib.reader.IThumbListener) listener) |
 | void | **[PDFSetSelPage](com.radaee.master.PDFThumb#function-pdfsetselpage)**(int pageno) |
 | void | **[PDFUpdatePage](com.radaee.master.PDFThumb#function-pdfupdatepage)**(int pageno) |
 | void | **[PDFClose](com.radaee.master.PDFThumb#function-pdfclose)**() |
@@ -143,4 +143,4 @@ void cFound(
 
 -------------------------------
 
-Updated on 2026-01-12 at 14:44:24 +0100
+Updated on 2026-01-12 at 15:52:21 +0100
