@@ -13,8 +13,8 @@ title: PDFViewerSDK_Win10.MenuItem
 
 |                | Name           |
 | -------------- | -------------- |
-| string | **[Title](Classes/classPDFViewerSDK__Win10.MenuItem.md#property-title)**  |
-| int | **[Page](Classes/classPDFViewerSDK__Win10.MenuItem.md#property-page)**  |
+| string | **[Title](classPDFViewerSDK__Win10.MenuItem#property-title)**  |
+| int | **[Page](classPDFViewerSDK__Win10.MenuItem#property-page)**  |
 
 ## Public Property Documentation
 

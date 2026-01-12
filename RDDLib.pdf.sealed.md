@@ -17,164 +17,164 @@ class for HTML exporting.  [More...](#detailed-description)
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFObj](Classes/classRDDLib.pdf.sealed.md#function-pdfobj)**() |
-| bool | **[ExportPage](Classes/classRDDLib.pdf.sealed.md#function-exportpage)**(int pageno)<br>export page to destination file.  |
-| void | **[ExportEnd](Classes/classRDDLib.pdf.sealed.md#function-exportend)**(bool binary)<br>finish exporting and release all related resources.  |
-| | **[PDFDoc](Classes/classRDDLib.pdf.sealed.md#function-pdfdoc)**() |
-| [RD_ERROR](Namespaces/namespaceRDDLib.comm.md#enum-rd-error) | **[Open](Classes/classRDDLib.pdf.sealed.md#function-open)**(IRandomAccessStream ^ stream, String ^ password)<br>open document.  |
+| | **[PDFObj](classRDDLib.pdf.sealed#function-pdfobj)**() |
+| bool | **[ExportPage](classRDDLib.pdf.sealed#function-exportpage)**(int pageno)<br>export page to destination file.  |
+| void | **[ExportEnd](classRDDLib.pdf.sealed#function-exportend)**(bool binary)<br>finish exporting and release all related resources.  |
+| | **[PDFDoc](classRDDLib.pdf.sealed#function-pdfdoc)**() |
+| [RD_ERROR](namespaceRDDLib.comm#enum-rd-error) | **[Open](classRDDLib.pdf.sealed#function-open)**(IRandomAccessStream ^ stream, String ^ password)<br>open document.  |
 | [RD_ERROR](RDDLib.comm.IRDStream)^ stream, String ^ password)<br>open document from customer stream.  |
-| [RD_ERROR](Namespaces/namespaceRDDLib.comm.md#enum-rd-error) | **[OpenPath](Classes/classRDDLib.pdf.sealed.md#function-openpath)**(String ^ path, String ^ password)<br>open document.  |
-| [RD_ERROR](Namespaces/namespaceRDDLib.comm.md#enum-rd-error) | **[Create](Classes/classRDDLib.pdf.sealed.md#function-create)**(IRandomAccessStream ^ stream)<br>create a empty PDF document  |
+| [RD_ERROR](namespaceRDDLib.comm#enum-rd-error) | **[OpenPath](classRDDLib.pdf.sealed#function-openpath)**(String ^ path, String ^ password)<br>open document.  |
+| [RD_ERROR](namespaceRDDLib.comm#enum-rd-error) | **[Create](classRDDLib.pdf.sealed#function-create)**(IRandomAccessStream ^ stream)<br>create a empty PDF document  |
 | [RD_ERROR](RDDLib.comm.IRDStream)^ stream)<br>create a empty PDF document  |
-| [RD_ERROR](Namespaces/namespaceRDDLib.comm.md#enum-rd-error) | **[CreatePath](Classes/classRDDLib.pdf.sealed.md#function-createpath)**(String ^ path)<br>create a empty PDF document  |
-| Boolean | **[SaveAs](Classes/classRDDLib.pdf.sealed.md#function-saveas)**(String ^ path)<br>save as the document to another file.  |
-| Boolean | **[SaveAs](Classes/classRDDLib.pdf.sealed.md#function-saveas)**(String^ path, const Array< unsigned char >^ opts, float img_dpi)<br>save to file using optimize flags  |
-| Boolean | **[EncryptAs](Classes/classRDDLib.pdf.sealed.md#function-encryptas)**(String^ dst, String ^ User_pswd, String ^ Owner_pswd, int perm, int method, const Array< BYTE > ^ fid)<br>encrypt document and save as the document to another file.  |
-| void | **[Close](Classes/classRDDLib.pdf.sealed.md#function-close)**() |
-| float | **[GetPageHeight](Classes/classRDDLib.pdf.sealed.md#function-getpageheight)**(int pageno)<br>get page height by page NO.  |
-| String | **[GetPageLabel](Classes/classRDDLib.pdf.sealed.md#function-getpagelabel)**(int pageno)<br>get label of page  |
-| bool | **[SetPageRotate](Classes/classRDDLib.pdf.sealed.md#function-setpagerotate)**(int pageno, int degree)<br>set page rotate.  |
-| String | **[GetMeta](Classes/classRDDLib.pdf.sealed.md#function-getmeta)**(String ^ tag)<br>get meta data of document.  |
-| bool | **[SetMeta](Classes/classRDDLib.pdf.sealed.md#function-setmeta)**(String^ tag, String^ val)<br>set meta data for document.  |
-| String | **[ExportForm](Classes/classRDDLib.pdf.sealed.md#function-exportform)**()<br>export form data as xml string.  |
-| String | **[ExportXFDF](Classes/classRDDLib.pdf.sealed.md#function-exportxfdf)**(String^ href)<br>export XFDF format from PDF document.  |
-| bool | **[ImportXFDF](Classes/classRDDLib.pdf.sealed.md#function-importxfdf)**(String^ xfdf)<br>import XFDF to PDF document.  |
-| [PDFOutline](Classes/classRDDLib.pdf.sealed.md#variable-pdfoutline) | **[GetRootOutline](Classes/classRDDLib.pdf.sealed.md#function-getrootoutline)**() |
-| Boolean | **[AddRootOutline](Classes/classRDDLib.pdf.sealed.md#function-addrootoutline)**(String ^ label, int dest, float y) |
-| [PDFPage](Classes/classRDDLib.pdf.sealed.md#variable-pdfpage) | **[GetPage](Classes/classRDDLib.pdf.sealed.md#function-getpage)**(int pageno)<br>get a Page object for page NO.  |
-| [PDFDocImage](Classes/classRDDLib.pdf.sealed.md#function-pdfdocimage) | **[NewImage](Classes/classRDDLib.pdf.sealed.md#function-newimage)**(WriteableBitmap ^ bitmap, bool has_alpha, bool interpolate)<br>create an image from Bitmap object.  |
-| [PDFDocImage](Classes/classRDDLib.pdf.sealed.md#function-pdfdocimage) | **[NewImage](Classes/classRDDLib.pdf.sealed.md#function-newimage)**(SoftwareBitmap^ bitmap, bool has_alpha, bool interpolate) |
-| [PDFDocImage](Classes/classRDDLib.pdf.sealed.md#function-pdfdocimage) | **[NewImage](Classes/classRDDLib.pdf.sealed.md#function-newimage)**(WriteableBitmap^ bitmap, unsigned int matte, bool interpolate) |
-| [PDFDocImage](Classes/classRDDLib.pdf.sealed.md#function-pdfdocimage) | **[NewImage](Classes/classRDDLib.pdf.sealed.md#function-newimage)**(SoftwareBitmap^ bitmap, unsigned int matte, bool interpolate) |
-| [PDFDocImage](Classes/classRDDLib.pdf.sealed.md#function-pdfdocimage) | **[NewImageJPEG](Classes/classRDDLib.pdf.sealed.md#function-newimagejpeg)**(String ^ path, bool interpolate)<br>create an image from JPEG/JPG file.  |
-| [PDFDocImage](Classes/classRDDLib.pdf.sealed.md#function-pdfdocimage) | **[NewImageJPX](Classes/classRDDLib.pdf.sealed.md#function-newimagejpx)**(String ^ path, bool interpolate)<br>create an image from JPX/JPEG 2k file.  |
-| [PDFDocFont](Classes/classRDDLib.pdf.sealed.md#variable-pdfdocfont) | **[NewFontCID](Classes/classRDDLib.pdf.sealed.md#function-newfontcid)**(String ^ name, int style)<br>create a font object, used to write texts.  |
-| [PDFDocGState](Classes/classRDDLib.pdf.sealed.md#variable-pdfdocgstate) | **[NewGState](Classes/classRDDLib.pdf.sealed.md#function-newgstate)**()<br>create a ExtGraphicState object, used to set alpha values.  |
-| [PDFDocForm](Classes/classRDDLib.pdf.sealed.md#variable-pdfdocform) | **[NewForm](Classes/classRDDLib.pdf.sealed.md#function-newform)**()<br>new a form from Document level.  |
-| [PDFPage](Classes/classRDDLib.pdf.sealed.md#variable-pdfpage) | **[NewPage](Classes/classRDDLib.pdf.sealed.md#function-newpage)**(int pageno, float w, float h)<br>insert a page to Document   if pagheno >= page_count, it do same as append.  |
-| Boolean | **[RemovePage](Classes/classRDDLib.pdf.sealed.md#function-removepage)**(int pageno)<br>remove page by page NO.  |
-| Boolean | **[MovePage](Classes/classRDDLib.pdf.sealed.md#function-movepage)**(int srcno, int dstno)<br>move the page to other position.  |
-| [PDFImportCtx](Classes/classRDDLib.pdf.sealed.md#variable-pdfimportctx) | **[ImportStart](Classes/classRDDLib.pdf.sealed.md#function-importstart)**([PDFDoc](Classes/classRDDLib.pdf.sealed.md#variable-pdfdoc) ^ src)<br>Start import operations, import page from src   you shall maintenance the source Document object until all pages are imported and ImportContext.Destroy() invoked.  |
-| PDFHtmlExporter | **[HtmlExportStart](Classes/classRDDLib.pdf.sealed.md#function-htmlexportstart)**(String ^ path) |
-| void | **[SetFillAlpha](Classes/classRDDLib.pdf.sealed.md#function-setfillalpha)**(int alpha)<br>set alpha value for fill and other non-stroke operation  |
-| void | **[SetStrokeAlpha](Classes/classRDDLib.pdf.sealed.md#function-setstrokealpha)**(int alpha)<br>set alpha value for stroke operation  |
-| void | **[SetStrokeDash](Classes/classRDDLib.pdf.sealed.md#function-setstrokedash)**(const Array< float > ^ dash, float phase)<br>set dash for stroke operation.  |
-| void | **[SetBlendMode](Classes/classRDDLib.pdf.sealed.md#function-setblendmode)**(int bmode)<br>set blend mode to graphic state.  |
-| [PDFResForm](Classes/classRDDLib.pdf.sealed.md#function-pdfresform) | **[AddResForm](Classes/classRDDLib.pdf.sealed.md#function-addresform)**([PDFDocForm](Classes/classRDDLib.pdf.sealed.md#variable-pdfdocform) ^ sub)<br>add sub-form as resource of form.  |
-| [PDFResFont](Classes/classRDDLib.pdf.sealed.md#function-pdfresfont) | **[AddResFont](Classes/classRDDLib.pdf.sealed.md#function-addresfont)**([PDFDocFont](Classes/classRDDLib.pdf.sealed.md#variable-pdfdocfont) ^ font)<br>add font as resource of form.  |
-| [PDFResGState](Classes/classRDDLib.pdf.sealed.md#function-pdfresgstate) | **[AddResGState](Classes/classRDDLib.pdf.sealed.md#function-addresgstate)**([PDFDocGState](Classes/classRDDLib.pdf.sealed.md#variable-pdfdocgstate) ^ gs)<br>add Graphic State as resource of form.  |
-| [PDFResImage](Classes/classRDDLib.pdf.sealed.md#function-pdfresimage) | **[AddResImage](Classes/classRDDLib.pdf.sealed.md#function-addresimage)**([PDFDocImage](Classes/classRDDLib.pdf.sealed.md#function-pdfdocimage) ^ img)<br>add image as resource of form.  |
-| void | **[SetContent](Classes/classRDDLib.pdf.sealed.md#function-setcontent)**([PDFPageContent](Classes/classRDDLib.pdf.sealed.md#variable-pdfpagecontent) ^ content, float x, float y, float w, float h)<br>set content of form, need a box defined in form.  |
-| void | **[SetTransparency](Classes/classRDDLib.pdf.sealed.md#function-settransparency)**(bool isolate, bool knockout)<br>set this form as transparency.  |
-| Boolean | **[ImportPage](Classes/classRDDLib.pdf.sealed.md#function-importpage)**(int srcno, int dstno)<br>import a page to the document Do not forget to invoke ImportContext.Destroy() after all pages are imported.  |
+| [RD_ERROR](namespaceRDDLib.comm#enum-rd-error) | **[CreatePath](classRDDLib.pdf.sealed#function-createpath)**(String ^ path)<br>create a empty PDF document  |
+| Boolean | **[SaveAs](classRDDLib.pdf.sealed#function-saveas)**(String ^ path)<br>save as the document to another file.  |
+| Boolean | **[SaveAs](classRDDLib.pdf.sealed#function-saveas)**(String^ path, const Array< unsigned char >^ opts, float img_dpi)<br>save to file using optimize flags  |
+| Boolean | **[EncryptAs](classRDDLib.pdf.sealed#function-encryptas)**(String^ dst, String ^ User_pswd, String ^ Owner_pswd, int perm, int method, const Array< BYTE > ^ fid)<br>encrypt document and save as the document to another file.  |
+| void | **[Close](classRDDLib.pdf.sealed#function-close)**() |
+| float | **[GetPageHeight](classRDDLib.pdf.sealed#function-getpageheight)**(int pageno)<br>get page height by page NO.  |
+| String | **[GetPageLabel](classRDDLib.pdf.sealed#function-getpagelabel)**(int pageno)<br>get label of page  |
+| bool | **[SetPageRotate](classRDDLib.pdf.sealed#function-setpagerotate)**(int pageno, int degree)<br>set page rotate.  |
+| String | **[GetMeta](classRDDLib.pdf.sealed#function-getmeta)**(String ^ tag)<br>get meta data of document.  |
+| bool | **[SetMeta](classRDDLib.pdf.sealed#function-setmeta)**(String^ tag, String^ val)<br>set meta data for document.  |
+| String | **[ExportForm](classRDDLib.pdf.sealed#function-exportform)**()<br>export form data as xml string.  |
+| String | **[ExportXFDF](classRDDLib.pdf.sealed#function-exportxfdf)**(String^ href)<br>export XFDF format from PDF document.  |
+| bool | **[ImportXFDF](classRDDLib.pdf.sealed#function-importxfdf)**(String^ xfdf)<br>import XFDF to PDF document.  |
+| [PDFOutline](classRDDLib.pdf.sealed#variable-pdfoutline) | **[GetRootOutline](classRDDLib.pdf.sealed#function-getrootoutline)**() |
+| Boolean | **[AddRootOutline](classRDDLib.pdf.sealed#function-addrootoutline)**(String ^ label, int dest, float y) |
+| [PDFPage](classRDDLib.pdf.sealed#variable-pdfpage) | **[GetPage](classRDDLib.pdf.sealed#function-getpage)**(int pageno)<br>get a Page object for page NO.  |
+| [PDFDocImage](classRDDLib.pdf.sealed#function-pdfdocimage) | **[NewImage](classRDDLib.pdf.sealed#function-newimage)**(WriteableBitmap ^ bitmap, bool has_alpha, bool interpolate)<br>create an image from Bitmap object.  |
+| [PDFDocImage](classRDDLib.pdf.sealed#function-pdfdocimage) | **[NewImage](classRDDLib.pdf.sealed#function-newimage)**(SoftwareBitmap^ bitmap, bool has_alpha, bool interpolate) |
+| [PDFDocImage](classRDDLib.pdf.sealed#function-pdfdocimage) | **[NewImage](classRDDLib.pdf.sealed#function-newimage)**(WriteableBitmap^ bitmap, unsigned int matte, bool interpolate) |
+| [PDFDocImage](classRDDLib.pdf.sealed#function-pdfdocimage) | **[NewImage](classRDDLib.pdf.sealed#function-newimage)**(SoftwareBitmap^ bitmap, unsigned int matte, bool interpolate) |
+| [PDFDocImage](classRDDLib.pdf.sealed#function-pdfdocimage) | **[NewImageJPEG](classRDDLib.pdf.sealed#function-newimagejpeg)**(String ^ path, bool interpolate)<br>create an image from JPEG/JPG file.  |
+| [PDFDocImage](classRDDLib.pdf.sealed#function-pdfdocimage) | **[NewImageJPX](classRDDLib.pdf.sealed#function-newimagejpx)**(String ^ path, bool interpolate)<br>create an image from JPX/JPEG 2k file.  |
+| [PDFDocFont](classRDDLib.pdf.sealed#variable-pdfdocfont) | **[NewFontCID](classRDDLib.pdf.sealed#function-newfontcid)**(String ^ name, int style)<br>create a font object, used to write texts.  |
+| [PDFDocGState](classRDDLib.pdf.sealed#variable-pdfdocgstate) | **[NewGState](classRDDLib.pdf.sealed#function-newgstate)**()<br>create a ExtGraphicState object, used to set alpha values.  |
+| [PDFDocForm](classRDDLib.pdf.sealed#variable-pdfdocform) | **[NewForm](classRDDLib.pdf.sealed#function-newform)**()<br>new a form from Document level.  |
+| [PDFPage](classRDDLib.pdf.sealed#variable-pdfpage) | **[NewPage](classRDDLib.pdf.sealed#function-newpage)**(int pageno, float w, float h)<br>insert a page to Document   if pagheno >= page_count, it do same as append.  |
+| Boolean | **[RemovePage](classRDDLib.pdf.sealed#function-removepage)**(int pageno)<br>remove page by page NO.  |
+| Boolean | **[MovePage](classRDDLib.pdf.sealed#function-movepage)**(int srcno, int dstno)<br>move the page to other position.  |
+| [PDFImportCtx](classRDDLib.pdf.sealed#variable-pdfimportctx) | **[ImportStart](classRDDLib.pdf.sealed#function-importstart)**([PDFDoc](classRDDLib.pdf.sealed#variable-pdfdoc) ^ src)<br>Start import operations, import page from src   you shall maintenance the source Document object until all pages are imported and ImportContext.Destroy() invoked.  |
+| PDFHtmlExporter | **[HtmlExportStart](classRDDLib.pdf.sealed#function-htmlexportstart)**(String ^ path) |
+| void | **[SetFillAlpha](classRDDLib.pdf.sealed#function-setfillalpha)**(int alpha)<br>set alpha value for fill and other non-stroke operation  |
+| void | **[SetStrokeAlpha](classRDDLib.pdf.sealed#function-setstrokealpha)**(int alpha)<br>set alpha value for stroke operation  |
+| void | **[SetStrokeDash](classRDDLib.pdf.sealed#function-setstrokedash)**(const Array< float > ^ dash, float phase)<br>set dash for stroke operation.  |
+| void | **[SetBlendMode](classRDDLib.pdf.sealed#function-setblendmode)**(int bmode)<br>set blend mode to graphic state.  |
+| [PDFResForm](classRDDLib.pdf.sealed#function-pdfresform) | **[AddResForm](classRDDLib.pdf.sealed#function-addresform)**([PDFDocForm](classRDDLib.pdf.sealed#variable-pdfdocform) ^ sub)<br>add sub-form as resource of form.  |
+| [PDFResFont](classRDDLib.pdf.sealed#function-pdfresfont) | **[AddResFont](classRDDLib.pdf.sealed#function-addresfont)**([PDFDocFont](classRDDLib.pdf.sealed#variable-pdfdocfont) ^ font)<br>add font as resource of form.  |
+| [PDFResGState](classRDDLib.pdf.sealed#function-pdfresgstate) | **[AddResGState](classRDDLib.pdf.sealed#function-addresgstate)**([PDFDocGState](classRDDLib.pdf.sealed#variable-pdfdocgstate) ^ gs)<br>add Graphic State as resource of form.  |
+| [PDFResImage](classRDDLib.pdf.sealed#function-pdfresimage) | **[AddResImage](classRDDLib.pdf.sealed#function-addresimage)**([PDFDocImage](classRDDLib.pdf.sealed#function-pdfdocimage) ^ img)<br>add image as resource of form.  |
+| void | **[SetContent](classRDDLib.pdf.sealed#function-setcontent)**([PDFPageContent](classRDDLib.pdf.sealed#variable-pdfpagecontent) ^ content, float x, float y, float w, float h)<br>set content of form, need a box defined in form.  |
+| void | **[SetTransparency](classRDDLib.pdf.sealed#function-settransparency)**(bool isolate, bool knockout)<br>set this form as transparency.  |
+| Boolean | **[ImportPage](classRDDLib.pdf.sealed#function-importpage)**(int srcno, int dstno)<br>import a page to the document Do not forget to invoke ImportContext.Destroy() after all pages are imported.  |
 | Boolean | **[ImportPage2Page](RDDLib.comm.RDRect) rect)<br>import a page to another page.  |
-| [PDFOutline](Classes/classRDDLib.pdf.sealed.md#variable-pdfoutline) | **[GetNext](Classes/classRDDLib.pdf.sealed.md#function-getnext)**()<br>get next outline node.  |
-| [PDFOutline](Classes/classRDDLib.pdf.sealed.md#variable-pdfoutline) | **[GetChild](Classes/classRDDLib.pdf.sealed.md#function-getchild)**()<br>get first child outline node.  |
-| Boolean | **[AddNext](Classes/classRDDLib.pdf.sealed.md#function-addnext)**(String ^ label, int dest, float y)<br>insert outline after of this Outline.  |
-| Boolean | **[AddChild](Classes/classRDDLib.pdf.sealed.md#function-addchild)**(String ^ label, int dest, float y)<br>insert outline as first child of this Outline.  |
-| Boolean | **[RemoveFromDoc](Classes/classRDDLib.pdf.sealed.md#function-removefromdoc)**()<br>remove this Outline, and all children of this Outline.  |
-| | **[PDFPageContent](Classes/classRDDLib.pdf.sealed.md#function-pdfpagecontent)**() |
-| void | **[GSSave](Classes/classRDDLib.pdf.sealed.md#function-gssave)**()<br>PDF operator: gs_save, save current GraphicState.  |
-| void | **[GSRestore](Classes/classRDDLib.pdf.sealed.md#function-gsrestore)**()<br>PDF operator: gs_restore, restore GraphicState.  |
-| void | **[GSSet](Classes/classRDDLib.pdf.sealed.md#function-gsset)**([PDFResGState](Classes/classRDDLib.pdf.sealed.md#function-pdfresgstate) ^ gs)<br>PDF operator: set ExtGraphicState.  |
-| void | **[GSSetMatrix](Classes/classRDDLib.pdf.sealed.md#function-gssetmatrix)**(RDMatrix^ mat)<br>PDF operator: set matrix.  |
-| void | **[TextBegin](Classes/classRDDLib.pdf.sealed.md#function-textbegin)**()<br>PDF operator: begin text and set text position to (0,0).  |
-| void | **[TextEnd](Classes/classRDDLib.pdf.sealed.md#function-textend)**()<br>PDF operator: text end.  |
-| void | **[DrawImage](Classes/classRDDLib.pdf.sealed.md#function-drawimage)**([PDFResImage](Classes/classRDDLib.pdf.sealed.md#function-pdfresimage) ^ img)<br>PDF operator: show image.  |
-| void | **[DrawForm](Classes/classRDDLib.pdf.sealed.md#function-drawform)**([PDFResForm](Classes/classRDDLib.pdf.sealed.md#function-pdfresform) ^ form)<br>PDF operator: show form.  |
-| void | **[DrawText](Classes/classRDDLib.pdf.sealed.md#function-drawtext)**(String ^ text)<br>show text  |
-| int | **[DrawText](Classes/classRDDLib.pdf.sealed.md#function-drawtext)**(String^ text, int align, float width)<br>show text with special width  |
-| [PDFTextRet](RDDLib.pdf.PDFTextRet) | **[DrawText](Classes/classRDDLib.pdf.sealed.md#function-drawtext)**(String^ text, int align, float width, int max_lines)<br>show text with special width  |
-| [RDPoint](RDDLib.comm.RDPoint) | **[GetTextSize](Classes/classRDDLib.pdf.sealed.md#function-gettextsize)**(String ^ text, [PDFResFont](Classes/classRDDLib.pdf.sealed.md#function-pdfresfont) ^ pfont, float width, float height, float char_space, float word_space) |
-| void | **[StrokePath](Classes/classRDDLib.pdf.sealed.md#function-strokepath)**(RDPath ^ path)<br>stroke path.  |
-| void | **[FillPath](Classes/classRDDLib.pdf.sealed.md#function-fillpath)**(RDPath ^ path, Boolean winding)<br>stroke path.  |
-| void | **[ClipPath](Classes/classRDDLib.pdf.sealed.md#function-clippath)**(RDPath ^ path, Boolean winding)<br>set the path as clip path.  |
-| void | **[SetFillColor](Classes/classRDDLib.pdf.sealed.md#function-setfillcolor)**(unsigned int color)<br>PDF operator: set fill and other operations color.  |
-| void | **[SetStrokeColor](Classes/classRDDLib.pdf.sealed.md#function-setstrokecolor)**(unsigned int color)<br>PDF operator: set stroke color.  |
-| void | **[SetStrokeCap](Classes/classRDDLib.pdf.sealed.md#function-setstrokecap)**(int cap)<br>PDF operator: set line cap.  |
-| void | **[SetStrokeJoin](Classes/classRDDLib.pdf.sealed.md#function-setstrokejoin)**(int join)<br>PDF operator: set line join.  |
-| void | **[SetStrokeWidth](Classes/classRDDLib.pdf.sealed.md#function-setstrokewidth)**(float w)<br>PDF operator: set line width.  |
-| void | **[SetStrokeMiter](Classes/classRDDLib.pdf.sealed.md#function-setstrokemiter)**(float miter)<br>PDF operator: set miter limit.  |
-| void | **[SetStrokeDash](Classes/classRDDLib.pdf.sealed.md#function-setstrokedash)**(const Array< float >^ dash, float phase) |
-| void | **[TextSetCharSpace](Classes/classRDDLib.pdf.sealed.md#function-textsetcharspace)**(float space)<br>PDF operator: set char space(extra space between chars).  |
-| void | **[TextSetWordSpace](Classes/classRDDLib.pdf.sealed.md#function-textsetwordspace)**(float space)<br>PDF operator: set word space(extra space between words spit by blank char ' ' ).  |
-| void | **[TextSetLeading](Classes/classRDDLib.pdf.sealed.md#function-textsetleading)**(float leading)<br>PDF operator: set text leading, height between 2 text lines.  |
-| void | **[TextSetRise](Classes/classRDDLib.pdf.sealed.md#function-textsetrise)**(float rise)<br>PDF operator: set text rise.  |
-| void | **[TextSetHScale](Classes/classRDDLib.pdf.sealed.md#function-textsethscale)**(int scale)<br>PDF operator: set horizon scale for chars.  |
-| void | **[TextNextLine](Classes/classRDDLib.pdf.sealed.md#function-textnextline)**()<br>PDF operator: new a text line.  |
-| void | **[TextMove](Classes/classRDDLib.pdf.sealed.md#function-textmove)**(float x, float y)<br>PDF operator: move text position relative to previous line.  |
-| void | **[TextSetFont](Classes/classRDDLib.pdf.sealed.md#function-textsetfont)**([PDFResFont](Classes/classRDDLib.pdf.sealed.md#function-pdfresfont) ^ font, float size)<br>set text font  |
-| void | **[TextSetRenderMode](Classes/classRDDLib.pdf.sealed.md#function-textsetrendermode)**(int mode)<br>PDF operator: set text render mode.  |
-| void | **[TagStart](Classes/classRDDLib.pdf.sealed.md#function-tagstart)**(PDFPageTag^ tag)<br>start a tag, this function shall pair with [TagEnd()]().  |
-| void | **[TagEnd](Classes/classRDDLib.pdf.sealed.md#function-tagend)**()<br>end a tag, this function shall pair with TagBlockStart();  |
-| int | **[GetCount](Classes/classRDDLib.pdf.sealed.md#function-getcount)**()<br>get matched count in this page.  |
-| int | **[GetFirstChar](Classes/classRDDLib.pdf.sealed.md#function-getfirstchar)**(int index)<br>get first char index.  |
-| int | **[GetLastChar](Classes/classRDDLib.pdf.sealed.md#function-getlastchar)**(int index) |
-| long long | **[caret_regular_start](Classes/classRDDLib.pdf.sealed.md#function-caret-regular-start)**(long long pos) |
-| long long | **[GetCharPos](Classes/classRDDLib.pdf.sealed.md#function-getcharpos)**(float pdfx, float pdfy) |
-| long long | **[GetCharPrev](Classes/classRDDLib.pdf.sealed.md#function-getcharprev)**(long long pos) |
-| long long | **[GetCharNext](Classes/classRDDLib.pdf.sealed.md#function-getcharnext)**(long long pos) |
-| long long | **[GetCharPrevLine](Classes/classRDDLib.pdf.sealed.md#function-getcharprevline)**(float y, long long pos) |
-| long long | **[GetCharNextLine](Classes/classRDDLib.pdf.sealed.md#function-getcharnextline)**(float y, long long pos) |
-| [RDRect](RDDLib.comm.RDRect) | **[GetCharRect](Classes/classRDDLib.pdf.sealed.md#function-getcharrect)**(long long pos)<br>get relative rect area in Text block  |
-| void | **[CharDelete](Classes/classRDDLib.pdf.sealed.md#function-chardelete)**(long long start, long long end) |
-| String | **[CharGetString](Classes/classRDDLib.pdf.sealed.md#function-chargetstring)**(long long start, long long end) |
-| void | **[CharReturn](Classes/classRDDLib.pdf.sealed.md#function-charreturn)**(long long pos) |
-| long long | **[CharInsert](Classes/classRDDLib.pdf.sealed.md#function-charinsert)**(long long pos, String^ sval) |
-| long long | **[CharHome](Classes/classRDDLib.pdf.sealed.md#function-charhome)**(long long pos) |
-| long long | **[CharEnd](Classes/classRDDLib.pdf.sealed.md#function-charend)**(long long pos) |
-| [PDFAnnot](Classes/classRDDLib.pdf.sealed.md#variable-pdfannot) | **[GetAnnot](Classes/classRDDLib.pdf.sealed.md#function-getannot)**(float x, float y)<br>get annotation by PDF point.  |
-| Boolean | **[FlatAnnots](Classes/classRDDLib.pdf.sealed.md#function-flatannots)**()<br>remove all annotations and display it as normal content on page.  |
+| [PDFOutline](classRDDLib.pdf.sealed#variable-pdfoutline) | **[GetNext](classRDDLib.pdf.sealed#function-getnext)**()<br>get next outline node.  |
+| [PDFOutline](classRDDLib.pdf.sealed#variable-pdfoutline) | **[GetChild](classRDDLib.pdf.sealed#function-getchild)**()<br>get first child outline node.  |
+| Boolean | **[AddNext](classRDDLib.pdf.sealed#function-addnext)**(String ^ label, int dest, float y)<br>insert outline after of this Outline.  |
+| Boolean | **[AddChild](classRDDLib.pdf.sealed#function-addchild)**(String ^ label, int dest, float y)<br>insert outline as first child of this Outline.  |
+| Boolean | **[RemoveFromDoc](classRDDLib.pdf.sealed#function-removefromdoc)**()<br>remove this Outline, and all children of this Outline.  |
+| | **[PDFPageContent](classRDDLib.pdf.sealed#function-pdfpagecontent)**() |
+| void | **[GSSave](classRDDLib.pdf.sealed#function-gssave)**()<br>PDF operator: gs_save, save current GraphicState.  |
+| void | **[GSRestore](classRDDLib.pdf.sealed#function-gsrestore)**()<br>PDF operator: gs_restore, restore GraphicState.  |
+| void | **[GSSet](classRDDLib.pdf.sealed#function-gsset)**([PDFResGState](classRDDLib.pdf.sealed#function-pdfresgstate) ^ gs)<br>PDF operator: set ExtGraphicState.  |
+| void | **[GSSetMatrix](classRDDLib.pdf.sealed#function-gssetmatrix)**(RDMatrix^ mat)<br>PDF operator: set matrix.  |
+| void | **[TextBegin](classRDDLib.pdf.sealed#function-textbegin)**()<br>PDF operator: begin text and set text position to (0,0).  |
+| void | **[TextEnd](classRDDLib.pdf.sealed#function-textend)**()<br>PDF operator: text end.  |
+| void | **[DrawImage](classRDDLib.pdf.sealed#function-drawimage)**([PDFResImage](classRDDLib.pdf.sealed#function-pdfresimage) ^ img)<br>PDF operator: show image.  |
+| void | **[DrawForm](classRDDLib.pdf.sealed#function-drawform)**([PDFResForm](classRDDLib.pdf.sealed#function-pdfresform) ^ form)<br>PDF operator: show form.  |
+| void | **[DrawText](classRDDLib.pdf.sealed#function-drawtext)**(String ^ text)<br>show text  |
+| int | **[DrawText](classRDDLib.pdf.sealed#function-drawtext)**(String^ text, int align, float width)<br>show text with special width  |
+| [PDFTextRet](RDDLib.pdf.PDFTextRet) | **[DrawText](classRDDLib.pdf.sealed#function-drawtext)**(String^ text, int align, float width, int max_lines)<br>show text with special width  |
+| [RDPoint](RDDLib.comm.RDPoint) | **[GetTextSize](classRDDLib.pdf.sealed#function-gettextsize)**(String ^ text, [PDFResFont](classRDDLib.pdf.sealed#function-pdfresfont) ^ pfont, float width, float height, float char_space, float word_space) |
+| void | **[StrokePath](classRDDLib.pdf.sealed#function-strokepath)**(RDPath ^ path)<br>stroke path.  |
+| void | **[FillPath](classRDDLib.pdf.sealed#function-fillpath)**(RDPath ^ path, Boolean winding)<br>stroke path.  |
+| void | **[ClipPath](classRDDLib.pdf.sealed#function-clippath)**(RDPath ^ path, Boolean winding)<br>set the path as clip path.  |
+| void | **[SetFillColor](classRDDLib.pdf.sealed#function-setfillcolor)**(unsigned int color)<br>PDF operator: set fill and other operations color.  |
+| void | **[SetStrokeColor](classRDDLib.pdf.sealed#function-setstrokecolor)**(unsigned int color)<br>PDF operator: set stroke color.  |
+| void | **[SetStrokeCap](classRDDLib.pdf.sealed#function-setstrokecap)**(int cap)<br>PDF operator: set line cap.  |
+| void | **[SetStrokeJoin](classRDDLib.pdf.sealed#function-setstrokejoin)**(int join)<br>PDF operator: set line join.  |
+| void | **[SetStrokeWidth](classRDDLib.pdf.sealed#function-setstrokewidth)**(float w)<br>PDF operator: set line width.  |
+| void | **[SetStrokeMiter](classRDDLib.pdf.sealed#function-setstrokemiter)**(float miter)<br>PDF operator: set miter limit.  |
+| void | **[SetStrokeDash](classRDDLib.pdf.sealed#function-setstrokedash)**(const Array< float >^ dash, float phase) |
+| void | **[TextSetCharSpace](classRDDLib.pdf.sealed#function-textsetcharspace)**(float space)<br>PDF operator: set char space(extra space between chars).  |
+| void | **[TextSetWordSpace](classRDDLib.pdf.sealed#function-textsetwordspace)**(float space)<br>PDF operator: set word space(extra space between words spit by blank char ' ' ).  |
+| void | **[TextSetLeading](classRDDLib.pdf.sealed#function-textsetleading)**(float leading)<br>PDF operator: set text leading, height between 2 text lines.  |
+| void | **[TextSetRise](classRDDLib.pdf.sealed#function-textsetrise)**(float rise)<br>PDF operator: set text rise.  |
+| void | **[TextSetHScale](classRDDLib.pdf.sealed#function-textsethscale)**(int scale)<br>PDF operator: set horizon scale for chars.  |
+| void | **[TextNextLine](classRDDLib.pdf.sealed#function-textnextline)**()<br>PDF operator: new a text line.  |
+| void | **[TextMove](classRDDLib.pdf.sealed#function-textmove)**(float x, float y)<br>PDF operator: move text position relative to previous line.  |
+| void | **[TextSetFont](classRDDLib.pdf.sealed#function-textsetfont)**([PDFResFont](classRDDLib.pdf.sealed#function-pdfresfont) ^ font, float size)<br>set text font  |
+| void | **[TextSetRenderMode](classRDDLib.pdf.sealed#function-textsetrendermode)**(int mode)<br>PDF operator: set text render mode.  |
+| void | **[TagStart](classRDDLib.pdf.sealed#function-tagstart)**(PDFPageTag^ tag)<br>start a tag, this function shall pair with [TagEnd()]().  |
+| void | **[TagEnd](classRDDLib.pdf.sealed#function-tagend)**()<br>end a tag, this function shall pair with TagBlockStart();  |
+| int | **[GetCount](classRDDLib.pdf.sealed#function-getcount)**()<br>get matched count in this page.  |
+| int | **[GetFirstChar](classRDDLib.pdf.sealed#function-getfirstchar)**(int index)<br>get first char index.  |
+| int | **[GetLastChar](classRDDLib.pdf.sealed#function-getlastchar)**(int index) |
+| long long | **[caret_regular_start](classRDDLib.pdf.sealed#function-caret-regular-start)**(long long pos) |
+| long long | **[GetCharPos](classRDDLib.pdf.sealed#function-getcharpos)**(float pdfx, float pdfy) |
+| long long | **[GetCharPrev](classRDDLib.pdf.sealed#function-getcharprev)**(long long pos) |
+| long long | **[GetCharNext](classRDDLib.pdf.sealed#function-getcharnext)**(long long pos) |
+| long long | **[GetCharPrevLine](classRDDLib.pdf.sealed#function-getcharprevline)**(float y, long long pos) |
+| long long | **[GetCharNextLine](classRDDLib.pdf.sealed#function-getcharnextline)**(float y, long long pos) |
+| [RDRect](RDDLib.comm.RDRect) | **[GetCharRect](classRDDLib.pdf.sealed#function-getcharrect)**(long long pos)<br>get relative rect area in Text block  |
+| void | **[CharDelete](classRDDLib.pdf.sealed#function-chardelete)**(long long start, long long end) |
+| String | **[CharGetString](classRDDLib.pdf.sealed#function-chargetstring)**(long long start, long long end) |
+| void | **[CharReturn](classRDDLib.pdf.sealed#function-charreturn)**(long long pos) |
+| long long | **[CharInsert](classRDDLib.pdf.sealed#function-charinsert)**(long long pos, String^ sval) |
+| long long | **[CharHome](classRDDLib.pdf.sealed#function-charhome)**(long long pos) |
+| long long | **[CharEnd](classRDDLib.pdf.sealed#function-charend)**(long long pos) |
+| [PDFAnnot](classRDDLib.pdf.sealed#variable-pdfannot) | **[GetAnnot](classRDDLib.pdf.sealed#function-getannot)**(float x, float y)<br>get annotation by PDF point.  |
+| Boolean | **[FlatAnnots](classRDDLib.pdf.sealed#function-flatannots)**()<br>remove all annotations and display it as normal content on page.  |
 | Boolean | **[AddAnnotBitmap](RDDLib.comm.RDRect) rect)<br>add a bitmap object as an annotation to page.  |
 | Boolean | **[AddAnnotBitmap](RDDLib.comm.RDRect) rect) |
 | Boolean | **[AddAnnotRichMedia](RDDLib.comm.RDRect) rect)<br>add an RichMedia annotation to page.  |
-| Boolean | **[AddAnnotInk](Classes/classRDDLib.pdf.sealed.md#function-addannotink)**(RDInk ^ ink)<br>add hand-writing to page.  |
-| Boolean | **[AddAnnotPolygon](Classes/classRDDLib.pdf.sealed.md#function-addannotpolygon)**(RDPath ^ path, unsigned int color, unsigned int fill_color, float width)<br>add polygon to page.  |
-| Boolean | **[AddAnnotPolyline](Classes/classRDDLib.pdf.sealed.md#function-addannotpolyline)**(RDPath ^ path, unsigned int color, int style1, int style2, unsigned int fill_color, float width)<br>add polyline to page.  |
-| Boolean | **[AddAnnotLine](Classes/classRDDLib.pdf.sealed.md#function-addannotline)**(float x1, float y1, float x2, float y2, int style1, int style2, float width, unsigned int color, unsigned int icolor)<br>add line to page.  |
+| Boolean | **[AddAnnotInk](classRDDLib.pdf.sealed#function-addannotink)**(RDInk ^ ink)<br>add hand-writing to page.  |
+| Boolean | **[AddAnnotPolygon](classRDDLib.pdf.sealed#function-addannotpolygon)**(RDPath ^ path, unsigned int color, unsigned int fill_color, float width)<br>add polygon to page.  |
+| Boolean | **[AddAnnotPolyline](classRDDLib.pdf.sealed#function-addannotpolyline)**(RDPath ^ path, unsigned int color, int style1, int style2, unsigned int fill_color, float width)<br>add polyline to page.  |
+| Boolean | **[AddAnnotLine](classRDDLib.pdf.sealed#function-addannotline)**(float x1, float y1, float x2, float y2, int style1, int style2, float width, unsigned int color, unsigned int icolor)<br>add line to page.  |
 | Boolean | **[AddAnnotRect](RDDLib.comm.RDRect) rect, float width, unsigned int color, unsigned int icolor)<br>add rectangle to page.  |
 | Boolean | **[AddAnnotEllipse](RDDLib.comm.RDRect) rect, float width, unsigned int color, unsigned int icolor)<br>add ellipse to page.  |
-| Boolean | **[AddAnnotTextNote](Classes/classRDDLib.pdf.sealed.md#function-addannottextnote)**(float x, float y)<br>add a sticky text annotation to page.  |
+| Boolean | **[AddAnnotTextNote](classRDDLib.pdf.sealed#function-addannottextnote)**(float x, float y)<br>add a sticky text annotation to page.  |
 | Boolean | **[AddAnnotEditbox](RDDLib.comm.RDRect) rect, unsigned int line_clr, float line_w, unsigned int fill_clr, float tsize, unsigned int text_clr)<br>add an edit-box on page.  |
 | Boolean | **[AddAnnotAttachment](RDDLib.comm.RDRect) rect, String ^ path, int icon)<br>add a file as an attachment to page.  |
-| void | **[SetOpenFlag](Classes/classRDDLib.pdf.sealed.md#function-setopenflag)**(int flag) |
-| void | **[SetDefFont](Classes/classRDDLib.pdf.sealed.md#function-setdeffont)**(String^ fname) |
-| void | **[SetDefCJKFont](Classes/classRDDLib.pdf.sealed.md#function-setdefcjkfont)**(String^ fname) |
-| bool | **[caret_is_end](Classes/classRDDLib.pdf.sealed.md#function-caret-is-end)**(long long pos) |
-| bool | **[caret_is_vert](Classes/classRDDLib.pdf.sealed.md#function-caret-is-vert)**(long long pos) |
-| bool | **[caret_is_same](Classes/classRDDLib.pdf.sealed.md#function-caret-is-same)**(long long pos0, long long pos1) |
-| long long | **[caret_regular_end](Classes/classRDDLib.pdf.sealed.md#function-caret-regular-end)**(long long pos) |
-| bool | **[caret_is_first](Classes/classRDDLib.pdf.sealed.md#function-caret-is-first)**(long long pos) |
+| void | **[SetOpenFlag](classRDDLib.pdf.sealed#function-setopenflag)**(int flag) |
+| void | **[SetDefFont](classRDDLib.pdf.sealed#function-setdeffont)**(String^ fname) |
+| void | **[SetDefCJKFont](classRDDLib.pdf.sealed#function-setdefcjkfont)**(String^ fname) |
+| bool | **[caret_is_end](classRDDLib.pdf.sealed#function-caret-is-end)**(long long pos) |
+| bool | **[caret_is_vert](classRDDLib.pdf.sealed#function-caret-is-vert)**(long long pos) |
+| bool | **[caret_is_same](classRDDLib.pdf.sealed#function-caret-is-same)**(long long pos0, long long pos1) |
+| long long | **[caret_regular_end](classRDDLib.pdf.sealed#function-caret-regular-end)**(long long pos) |
+| bool | **[caret_is_first](classRDDLib.pdf.sealed#function-caret-is-first)**(long long pos) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| internal | **[__pad0__](Classes/classRDDLib.pdf.sealed.md#variable---pad0--)**  |
-| property int | **[type](Classes/classRDDLib.pdf.sealed.md#variable-type)**  |
-| [PDF_OBJ](Files/UWPPDF_8h.md#typedef-pdf-obj) | **[m_obj](Classes/classRDDLib.pdf.sealed.md#variable-m-obj)**  |
-| bool | **[m_ref](Classes/classRDDLib.pdf.sealed.md#variable-m-ref)**  |
-| internal [PDF_HTML_EXPORTER](Files/UWPPDF_8h.md#typedef-pdf-html-exporter) | **[exp](Classes/classRDDLib.pdf.sealed.md#variable-exp)**  |
-| | **[m_exp](Classes/classRDDLib.pdf.sealed.md#variable-m-exp)**  |
-| property int | **[LinearizedStatus](Classes/classRDDLib.pdf.sealed.md#variable-linearizedstatus)** <br>linearizied status.  |
-| property [RDPoint](RDDLib.comm.RDPoint) | **[MaxPageSize](Classes/classRDDLib.pdf.sealed.md#variable-maxpagesize)** <br>max width and max height of all pages.  |
-| property unsigned long long | **[Handler](Classes/classRDDLib.pdf.sealed.md#variable-handler)**  |
-| property String | **[Issue](Classes/classRDDLib.pdf.sealed.md#variable-issue)**  |
-| friend | **[PDFAnnot](Classes/classRDDLib.pdf.sealed.md#variable-pdfannot)**  |
-| [PDF_SIGN](Files/UWPPDF_8h.md#typedef-pdf-sign) | **[m_sign](Classes/classRDDLib.pdf.sealed.md#variable-m-sign)**  |
-| property float | **[Ascent](Classes/classRDDLib.pdf.sealed.md#variable-ascent)** <br>get ascent ascent based in 1, for example: 0.88f  |
-| friend | **[PDFPageContent](Classes/classRDDLib.pdf.sealed.md#variable-pdfpagecontent)**  |
-| [PDFDoc](Classes/classRDDLib.pdf.sealed.md#variable-pdfdoc) | **[m_doc](Classes/classRDDLib.pdf.sealed.md#variable-m-doc)**  |
-| [PDF_DOC_FONT](Files/UWPPDF_8h.md#typedef-pdf-doc-font) | **[m_font](Classes/classRDDLib.pdf.sealed.md#variable-m-font)**  |
-| property String | **[label](Classes/classRDDLib.pdf.sealed.md#variable-label)** <br>label of Outline  |
-| [PDF_OUTLINE](Files/UWPPDF_8h.md#typedef-pdf-outline) | **[m_outline](Classes/classRDDLib.pdf.sealed.md#variable-m-outline)**  |
-| property int | **[Type](Classes/classRDDLib.pdf.sealed.md#variable-type)** <br>annotation type.  |
-| property [RDRect](RDDLib.comm.RDRect) | **[CropBox](Classes/classRDDLib.pdf.sealed.md#variable-cropbox)** <br>rotated CropBox.  |
-| property int | **[AnnotCount](Classes/classRDDLib.pdf.sealed.md#variable-annotcount)** <br>get annotations count in this page.  |
-| property int | **[PGEditorNodeCount](Classes/classRDDLib.pdf.sealed.md#variable-pgeditornodecount)**  |
-| [PDF_PAGE](Files/UWPPDF_8h.md#typedef-pdf-page) | **[m_page](Classes/classRDDLib.pdf.sealed.md#variable-m-page)**  |
-| [PDFPage](Classes/classRDDLib.pdf.sealed.md#variable-pdfpage) | **[m_page](Classes/classRDDLib.pdf.sealed.md#variable-m-page)**  |
-| [PDF_ANNOT](Files/UWPPDF_8h.md#typedef-pdf-annot) | **[m_annot](Classes/classRDDLib.pdf.sealed.md#variable-m-annot)**  |
+| internal | **[__pad0__](classRDDLib.pdf.sealed#variable---pad0--)**  |
+| property int | **[type](classRDDLib.pdf.sealed#variable-type)**  |
+| [PDF_OBJ](UWPPDF_8h#typedef-pdf-obj) | **[m_obj](classRDDLib.pdf.sealed#variable-m-obj)**  |
+| bool | **[m_ref](classRDDLib.pdf.sealed#variable-m-ref)**  |
+| internal [PDF_HTML_EXPORTER](UWPPDF_8h#typedef-pdf-html-exporter) | **[exp](classRDDLib.pdf.sealed#variable-exp)**  |
+| | **[m_exp](classRDDLib.pdf.sealed#variable-m-exp)**  |
+| property int | **[LinearizedStatus](classRDDLib.pdf.sealed#variable-linearizedstatus)** <br>linearizied status.  |
+| property [RDPoint](RDDLib.comm.RDPoint) | **[MaxPageSize](classRDDLib.pdf.sealed#variable-maxpagesize)** <br>max width and max height of all pages.  |
+| property unsigned long long | **[Handler](classRDDLib.pdf.sealed#variable-handler)**  |
+| property String | **[Issue](classRDDLib.pdf.sealed#variable-issue)**  |
+| friend | **[PDFAnnot](classRDDLib.pdf.sealed#variable-pdfannot)**  |
+| [PDF_SIGN](UWPPDF_8h#typedef-pdf-sign) | **[m_sign](classRDDLib.pdf.sealed#variable-m-sign)**  |
+| property float | **[Ascent](classRDDLib.pdf.sealed#variable-ascent)** <br>get ascent ascent based in 1, for example: 0.88f  |
+| friend | **[PDFPageContent](classRDDLib.pdf.sealed#variable-pdfpagecontent)**  |
+| [PDFDoc](classRDDLib.pdf.sealed#variable-pdfdoc) | **[m_doc](classRDDLib.pdf.sealed#variable-m-doc)**  |
+| [PDF_DOC_FONT](UWPPDF_8h#typedef-pdf-doc-font) | **[m_font](classRDDLib.pdf.sealed#variable-m-font)**  |
+| property String | **[label](classRDDLib.pdf.sealed#variable-label)** <br>label of Outline  |
+| [PDF_OUTLINE](UWPPDF_8h#typedef-pdf-outline) | **[m_outline](classRDDLib.pdf.sealed#variable-m-outline)**  |
+| property int | **[Type](classRDDLib.pdf.sealed#variable-type)** <br>annotation type.  |
+| property [RDRect](RDDLib.comm.RDRect) | **[CropBox](classRDDLib.pdf.sealed#variable-cropbox)** <br>rotated CropBox.  |
+| property int | **[AnnotCount](classRDDLib.pdf.sealed#variable-annotcount)** <br>get annotations count in this page.  |
+| property int | **[PGEditorNodeCount](classRDDLib.pdf.sealed#variable-pgeditornodecount)**  |
+| [PDF_PAGE](UWPPDF_8h#typedef-pdf-page) | **[m_page](classRDDLib.pdf.sealed#variable-m-page)**  |
+| [PDFPage](classRDDLib.pdf.sealed#variable-pdfpage) | **[m_page](classRDDLib.pdf.sealed#variable-m-page)**  |
+| [PDF_ANNOT](UWPPDF_8h#typedef-pdf-annot) | **[m_annot](classRDDLib.pdf.sealed#variable-m-annot)**  |
 
 ## Detailed Description
 

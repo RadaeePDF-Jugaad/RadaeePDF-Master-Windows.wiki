@@ -16,14 +16,14 @@ title: RDDLib.docxv.sealed
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RDVSel](Classes/classRDDLib.docxv.sealed.md#function-rdvsel)**(DOCXDoc^ doc, int pageno, double offx, double offy) |
-| void | **[Clear](Classes/classRDDLib.docxv.sealed.md#function-clear)**() |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](Classes/classRDDLib.docxv.sealed.md#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](Classes/classRDDLib.docxv.sealed.md#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
-| int | **[GetPageNo](Classes/classRDDLib.docxv.sealed.md#function-getpageno)**() |
-| DOCXPage | **[GetPage](Classes/classRDDLib.docxv.sealed.md#function-getpage)**() |
-| void | **[SetSel](Classes/classRDDLib.docxv.sealed.md#function-setsel)**(float x1, float y1, float x2, float y2) |
-| String | **[GetSelString](Classes/classRDDLib.docxv.sealed.md#function-getselstring)**() |
+| | **[RDVSel](classRDDLib.docxv.sealed#function-rdvsel)**(DOCXDoc^ doc, int pageno, double offx, double offy) |
+| void | **[Clear](classRDDLib.docxv.sealed#function-clear)**() |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](classRDDLib.docxv.sealed#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](classRDDLib.docxv.sealed#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
+| int | **[GetPageNo](classRDDLib.docxv.sealed#function-getpageno)**() |
+| DOCXPage | **[GetPage](classRDDLib.docxv.sealed#function-getpage)**() |
+| void | **[SetSel](classRDDLib.docxv.sealed#function-setsel)**(float x1, float y1, float x2, float y2) |
+| String | **[GetSelString](classRDDLib.docxv.sealed#function-getselstring)**() |
 | void | **[DrawSel](RDDLib.docxv.IVCallback)^ canvas, long long vpage) |
 
 ## Public Functions Documentation

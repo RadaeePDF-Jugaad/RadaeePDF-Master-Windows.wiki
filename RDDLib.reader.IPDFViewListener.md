@@ -18,24 +18,24 @@ Inherited by [RDPDFReader.PDFReaderPage](RDPDFReader.PDFReaderPage)
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[OnPDFPageUpdated](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfpageupdated)**(int pageno) |
-| void | **[OnPDFScaleChanged](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfscalechanged)**(double scale) |
-| void | **[OnPDFPageChanged](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfpagechanged)**(int pageno)<br>fired when page no changed.  |
-| void | **[OnPDFSingleTapped](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfsingletapped)**(float x, float y)<br>fired when single tapped on page, without annotations.  |
-| void | **[OnPDFPageTapped](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfpagetapped)**(int pageno) |
-| void | **[OnPDFLongPressed](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdflongpressed)**(float x, float y) |
-| void | **[OnPDFFound](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdffound)**(Boolean found)<br>fired when text found.  |
+| void | **[OnPDFPageUpdated](interfaceRDDLib.reader.IPDFViewListener#function-onpdfpageupdated)**(int pageno) |
+| void | **[OnPDFScaleChanged](interfaceRDDLib.reader.IPDFViewListener#function-onpdfscalechanged)**(double scale) |
+| void | **[OnPDFPageChanged](interfaceRDDLib.reader.IPDFViewListener#function-onpdfpagechanged)**(int pageno)<br>fired when page no changed.  |
+| void | **[OnPDFSingleTapped](interfaceRDDLib.reader.IPDFViewListener#function-onpdfsingletapped)**(float x, float y)<br>fired when single tapped on page, without annotations.  |
+| void | **[OnPDFPageTapped](interfaceRDDLib.reader.IPDFViewListener#function-onpdfpagetapped)**(int pageno) |
+| void | **[OnPDFLongPressed](interfaceRDDLib.reader.IPDFViewListener#function-onpdflongpressed)**(float x, float y) |
+| void | **[OnPDFFound](interfaceRDDLib.reader.IPDFViewListener#function-onpdffound)**(Boolean found)<br>fired when text found.  |
 | void | **[OnPDFSelecting](RDDLib.comm.RDRect) rect2)<br>fired when selecting.  |
-| void | **[OnPDFSelected](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfselected)**()<br>fired when text selected.  |
+| void | **[OnPDFSelected](interfaceRDDLib.reader.IPDFViewListener#function-onpdfselected)**()<br>fired when text selected.  |
 | void | **[OnPDFAnnotClicked](RDDLib.comm.RDRect) rect)<br>fired when an annotation single tapped.  |
-| void | **[OnPDFAnnotEnd](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfannotend)**()<br>fired when annotation status leaved.  |
-| void | **[OnPDFAnnotGoto](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfannotgoto)**(int pageno)<br>fired when goto link annotation performed.  |
-| void | **[OnPDFAnnotURI](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfannoturi)**(String^ uri)<br>fired when uri link annotation performed.  |
-| void | **[OnPDFAnnotRichMedia](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfannotrichmedia)**(PDFAnnot^ annot)<br>fired when an annotation with rich media performed  |
-| void | **[OnPDFAnnotRendition](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfannotrendition)**(PDFAnnot^ annot) |
-| void | **[OnPDFAnnotPopup](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfannotpopup)**(PDFAnnot^ annot, String^ subj, String^ text)<br>fired when vAnnotPerform invoked or Note Annotation added.  |
-| void | **[OnPDFAnnotRemoteDest](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfannotremotedest)**(String^ dest)<br>fired when remote destination (external file) annotation performed.  |
-| void | **[OnPDFAnnotFileLink](Classes/interfaceRDDLib.reader.IPDFViewListener.md#function-onpdfannotfilelink)**(String^ filelink)<br>fired when file link annotation performed.  |
+| void | **[OnPDFAnnotEnd](interfaceRDDLib.reader.IPDFViewListener#function-onpdfannotend)**()<br>fired when annotation status leaved.  |
+| void | **[OnPDFAnnotGoto](interfaceRDDLib.reader.IPDFViewListener#function-onpdfannotgoto)**(int pageno)<br>fired when goto link annotation performed.  |
+| void | **[OnPDFAnnotURI](interfaceRDDLib.reader.IPDFViewListener#function-onpdfannoturi)**(String^ uri)<br>fired when uri link annotation performed.  |
+| void | **[OnPDFAnnotRichMedia](interfaceRDDLib.reader.IPDFViewListener#function-onpdfannotrichmedia)**(PDFAnnot^ annot)<br>fired when an annotation with rich media performed  |
+| void | **[OnPDFAnnotRendition](interfaceRDDLib.reader.IPDFViewListener#function-onpdfannotrendition)**(PDFAnnot^ annot) |
+| void | **[OnPDFAnnotPopup](interfaceRDDLib.reader.IPDFViewListener#function-onpdfannotpopup)**(PDFAnnot^ annot, String^ subj, String^ text)<br>fired when vAnnotPerform invoked or Note Annotation added.  |
+| void | **[OnPDFAnnotRemoteDest](interfaceRDDLib.reader.IPDFViewListener#function-onpdfannotremotedest)**(String^ dest)<br>fired when remote destination (external file) annotation performed.  |
+| void | **[OnPDFAnnotFileLink](interfaceRDDLib.reader.IPDFViewListener#function-onpdfannotfilelink)**(String^ filelink)<br>fired when file link annotation performed.  |
 
 ## Public Functions Documentation
 
@@ -48,7 +48,7 @@ void OnPDFPageUpdated(
 ```
 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFPageUpdated](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdfpageupdated)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFPageUpdated](classRDPDFReader.PDFReaderPage#function-onpdfpageupdated)
 
 
 ### function OnPDFScaleChanged
@@ -60,7 +60,7 @@ void OnPDFScaleChanged(
 ```
 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFScaleChanged](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdfscalechanged)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFScaleChanged](classRDPDFReader.PDFReaderPage#function-onpdfscalechanged)
 
 
 ### function OnPDFPageChanged
@@ -78,7 +78,7 @@ fired when page no changed.
   * **pageno** page NO.
 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFPageChanged](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdfpagechanged)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFPageChanged](classRDPDFReader.PDFReaderPage#function-onpdfpagechanged)
 
 
 ### function OnPDFSingleTapped
@@ -100,7 +100,7 @@ fired when single tapped on page, without annotations.
 
 **Return**: 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFSingleTapped](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdfsingletapped)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFSingleTapped](classRDPDFReader.PDFReaderPage#function-onpdfsingletapped)
 
 
 ### function OnPDFPageTapped
@@ -112,7 +112,7 @@ void OnPDFPageTapped(
 ```
 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFPageTapped](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdfpagetapped)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFPageTapped](classRDPDFReader.PDFReaderPage#function-onpdfpagetapped)
 
 
 ### function OnPDFLongPressed
@@ -125,7 +125,7 @@ void OnPDFLongPressed(
 ```
 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFLongPressed](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdflongpressed)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFLongPressed](classRDPDFReader.PDFReaderPage#function-onpdflongpressed)
 
 
 ### function OnPDFFound
@@ -170,7 +170,7 @@ void OnPDFSelected()
 
 fired when text selected. 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFSelected](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdfselected)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFSelected](classRDPDFReader.PDFReaderPage#function-onpdfselected)
 
 
 using vGetSelText to get texts. using vSelEnd to end selecting status. using vSelMarkup to set markup annotation. 
@@ -206,7 +206,7 @@ void OnPDFAnnotEnd()
 
 fired when annotation status leaved. 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFAnnotEnd](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdfannotend)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFAnnotEnd](classRDPDFReader.PDFReaderPage#function-onpdfannotend)
 
 
 ### function OnPDFAnnotGoto
@@ -224,7 +224,7 @@ fired when goto link annotation performed.
   * **pageno** 
 
 
-**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFAnnotGoto](Classes/classRDPDFReader.PDFReaderPage.md#function-onpdfannotgoto)
+**Reimplemented by**: [RDPDFReader::PDFReaderPage::OnPDFAnnotGoto](classRDPDFReader.PDFReaderPage#function-onpdfannotgoto)
 
 
 ### function OnPDFAnnotURI

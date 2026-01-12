@@ -17,45 +17,45 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[QUEUE_NODE](Classes/structRDDLib.pdfv.CRDVThread.QUEUE__NODE.md)**  |
+| struct | **[QUEUE_NODE](structRDDLib.pdfv.CRDVThread.QUEUE__NODE)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVThread](Classes/classRDDLib.pdfv.CRDVThread.md#function-crdvthread)**() |
-| | **[~CRDVThread](Classes/classRDDLib.pdfv.CRDVThread.md#function-~crdvthread)**() |
-| bool | **[is_run](Classes/classRDDLib.pdfv.CRDVThread.md#function-is-run)**() |
-| void | **[start](Classes/classRDDLib.pdfv.CRDVThread.md#function-start)**() |
-| void | **[destroy](Classes/classRDDLib.pdfv.CRDVThread.md#function-destroy)**() |
+| | **[CRDVThread](classRDDLib.pdfv.CRDVThread#function-crdvthread)**() |
+| | **[~CRDVThread](classRDDLib.pdfv.CRDVThread#function-~crdvthread)**() |
+| bool | **[is_run](classRDDLib.pdfv.CRDVThread#function-is-run)**() |
+| void | **[start](classRDDLib.pdfv.CRDVThread#function-start)**() |
+| void | **[destroy](classRDDLib.pdfv.CRDVThread#function-destroy)**() |
 | void | **[render_start](RDDLib.pdfv.CRDVBlk) * blk) |
 | bool | **[render_end](RDDLib.pdfv.CRDVBlk) * blk) |
 | [CRDVBlk](RDDLib.pdfv.CRDVBlk) * blk) |
 | void | **[find_start](RDDLib.pdfv.CRDVFinder) * finder) |
-| void | **[set_callback](Classes/classRDDLib.pdfv.CRDVThread.md#function-set-callback)**(CoreDispatcher ^ disp, DispatchedHandler ^ render, DispatchedHandler ^ finder, DispatchedHandler ^ destroy) |
+| void | **[set_callback](classRDDLib.pdfv.CRDVThread#function-set-callback)**(CoreDispatcher ^ disp, DispatchedHandler ^ render, DispatchedHandler ^ finder, DispatchedHandler ^ destroy) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| DWORD WINAPI | **[ProcWork](Classes/classRDDLib.pdfv.CRDVThread.md#function-procwork)**(void * para) |
-| void | **[post_msg](Classes/classRDDLib.pdfv.CRDVThread.md#function-post-msg)**(unsigned int mid, void * para1) |
-| bool | **[get_msg](Classes/classRDDLib.pdfv.CRDVThread.md#function-get-msg)**([QUEUE_NODE](Classes/structRDDLib.pdfv.CRDVThread.QUEUE__NODE.md) & ret) |
+| DWORD WINAPI | **[ProcWork](classRDDLib.pdfv.CRDVThread#function-procwork)**(void * para) |
+| void | **[post_msg](classRDDLib.pdfv.CRDVThread#function-post-msg)**(unsigned int mid, void * para1) |
+| bool | **[get_msg](classRDDLib.pdfv.CRDVThread#function-get-msg)**([QUEUE_NODE](structRDDLib.pdfv.CRDVThread.QUEUE__NODE) & ret) |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| HANDLE | **[m_hThread](Classes/classRDDLib.pdfv.CRDVThread.md#variable-m-hthread)**  |
-| CoreDispatcher | **[m_disp](Classes/classRDDLib.pdfv.CRDVThread.md#variable-m-disp)**  |
-| DispatchedHandler | **[m_render](Classes/classRDDLib.pdfv.CRDVThread.md#variable-m-render)**  |
-| DispatchedHandler | **[m_finder](Classes/classRDDLib.pdfv.CRDVThread.md#variable-m-finder)**  |
-| DispatchedHandler | **[m_destroy](Classes/classRDDLib.pdfv.CRDVThread.md#variable-m-destroy)**  |
-| [QUEUE_NODE](Classes/structRDDLib.pdfv.CRDVThread.QUEUE__NODE.md)[4096] | **[queue_items](Classes/classRDDLib.pdfv.CRDVThread.md#variable-queue-items)**  |
-| int | **[queue_cur](Classes/classRDDLib.pdfv.CRDVThread.md#variable-queue-cur)**  |
-| int | **[queue_next](Classes/classRDDLib.pdfv.CRDVThread.md#variable-queue-next)**  |
-| [CRDEvent](RDDLib.pdfv.CRDEvent) | **[queue_event](Classes/classRDDLib.pdfv.CRDVThread.md#variable-queue-event)**  |
-| [CRDLocker](RDDLib.pdfv.CRDLocker) | **[m_locker](Classes/classRDDLib.pdfv.CRDVThread.md#variable-m-locker)**  |
+| HANDLE | **[m_hThread](classRDDLib.pdfv.CRDVThread#variable-m-hthread)**  |
+| CoreDispatcher | **[m_disp](classRDDLib.pdfv.CRDVThread#variable-m-disp)**  |
+| DispatchedHandler | **[m_render](classRDDLib.pdfv.CRDVThread#variable-m-render)**  |
+| DispatchedHandler | **[m_finder](classRDDLib.pdfv.CRDVThread#variable-m-finder)**  |
+| DispatchedHandler | **[m_destroy](classRDDLib.pdfv.CRDVThread#variable-m-destroy)**  |
+| [QUEUE_NODE](structRDDLib.pdfv.CRDVThread.QUEUE__NODE)[4096] | **[queue_items](classRDDLib.pdfv.CRDVThread#variable-queue-items)**  |
+| int | **[queue_cur](classRDDLib.pdfv.CRDVThread#variable-queue-cur)**  |
+| int | **[queue_next](classRDDLib.pdfv.CRDVThread#variable-queue-next)**  |
+| [CRDEvent](RDDLib.pdfv.CRDEvent) | **[queue_event](classRDDLib.pdfv.CRDVThread#variable-queue-event)**  |
+| [CRDLocker](RDDLib.pdfv.CRDLocker) | **[m_locker](classRDDLib.pdfv.CRDVThread#variable-m-locker)**  |
 
 ## Public Functions Documentation
 

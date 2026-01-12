@@ -17,16 +17,16 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RDVSel](Classes/classRDDLib.pdfv.sealed.md#function-rdvsel)**(PDFDoc^ doc, int pageno, double offx, double offy) |
-| void | **[Clear](Classes/classRDDLib.pdfv.sealed.md#function-clear)**() |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](Classes/classRDDLib.pdfv.sealed.md#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](Classes/classRDDLib.pdfv.sealed.md#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
-| int | **[GetPageNo](Classes/classRDDLib.pdfv.sealed.md#function-getpageno)**() |
-| PDFPage | **[GetPage](Classes/classRDDLib.pdfv.sealed.md#function-getpage)**() |
-| void | **[SetSel](Classes/classRDDLib.pdfv.sealed.md#function-setsel)**(float x1, float y1, float x2, float y2) |
-| bool | **[SetSelMarkup](Classes/classRDDLib.pdfv.sealed.md#function-setselmarkup)**(unsigned int color, int type) |
-| bool | **[EraseSel](Classes/classRDDLib.pdfv.sealed.md#function-erasesel)**() |
-| String | **[GetSelString](Classes/classRDDLib.pdfv.sealed.md#function-getselstring)**() |
+| | **[RDVSel](classRDDLib.pdfv.sealed#function-rdvsel)**(PDFDoc^ doc, int pageno, double offx, double offy) |
+| void | **[Clear](classRDDLib.pdfv.sealed#function-clear)**() |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](classRDDLib.pdfv.sealed#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](classRDDLib.pdfv.sealed#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
+| int | **[GetPageNo](classRDDLib.pdfv.sealed#function-getpageno)**() |
+| PDFPage | **[GetPage](classRDDLib.pdfv.sealed#function-getpage)**() |
+| void | **[SetSel](classRDDLib.pdfv.sealed#function-setsel)**(float x1, float y1, float x2, float y2) |
+| bool | **[SetSelMarkup](classRDDLib.pdfv.sealed#function-setselmarkup)**(unsigned int color, int type) |
+| bool | **[EraseSel](classRDDLib.pdfv.sealed#function-erasesel)**() |
+| String | **[GetSelString](classRDDLib.pdfv.sealed#function-getselstring)**() |
 | void | **[DrawSel](RDDLib.pdfv.IVCallback)^ canvas, long long vpage) |
 
 ## Public Functions Documentation

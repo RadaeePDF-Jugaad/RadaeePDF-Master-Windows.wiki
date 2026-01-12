@@ -15,14 +15,14 @@ Inherits from RelativePanel
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFPopup](Classes/classcom.radaee.master.PDFPopup.md#function-pdfpopup)**(RelativePanel parent, FrameworkElement content, Rect rect) |
-| void | **[dismiss](Classes/classcom.radaee.master.PDFPopup.md#function-dismiss)**() |
+| | **[PDFPopup](classcom.radaee.master.PDFPopup#function-pdfpopup)**(RelativePanel parent, FrameworkElement content, Rect rect) |
+| void | **[dismiss](classcom.radaee.master.PDFPopup#function-dismiss)**() |
 
 ## Public Properties
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[DismissOnTouchOutside](Classes/classcom.radaee.master.PDFPopup.md#property-dismissontouchoutside)**  |
+| bool | **[DismissOnTouchOutside](classcom.radaee.master.PDFPopup#property-dismissontouchoutside)**  |
 
 ## Public Functions Documentation
 

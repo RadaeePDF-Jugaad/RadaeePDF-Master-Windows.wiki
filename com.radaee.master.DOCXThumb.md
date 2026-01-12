@@ -15,16 +15,16 @@ Inherits from [RDDLib::reader::IContentListener](RDDLib.reader.IContentListener)
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DOCXThumb](Classes/classcom.radaee.master.DOCXThumb.md#function-docxthumb)**() |
+| | **[DOCXThumb](classcom.radaee.master.DOCXThumb#function-docxthumb)**() |
 | bool | **[DOCXOpen](RDDLib.reader.IThumbListener) listener) |
-| void | **[DOCXSetSelPage](Classes/classcom.radaee.master.DOCXThumb.md#function-docxsetselpage)**(int pageno) |
-| void | **[DOCXUpdatePage](Classes/classcom.radaee.master.DOCXThumb.md#function-docxupdatepage)**(int pageno) |
-| void | **[DOCXClose](Classes/classcom.radaee.master.DOCXThumb.md#function-docxclose)**() |
+| void | **[DOCXSetSelPage](classcom.radaee.master.DOCXThumb#function-docxsetselpage)**(int pageno) |
+| void | **[DOCXUpdatePage](classcom.radaee.master.DOCXThumb#function-docxupdatepage)**(int pageno) |
+| void | **[DOCXClose](classcom.radaee.master.DOCXThumb#function-docxclose)**() |
 | void | **[cFillRect](RDDLib.comm.RDRect) rect, Windows.UI.Color clr) |
-| void | **[cSetPos](Classes/classcom.radaee.master.DOCXThumb.md#function-csetpos)**(double vx, double vy) |
-| void | **[cDetachBmp](Classes/classcom.radaee.master.DOCXThumb.md#function-cdetachbmp)**(WriteableBitmap bmp) |
-| void | **[cAttachBmp](Classes/classcom.radaee.master.DOCXThumb.md#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
-| void | **[cFound](Classes/classcom.radaee.master.DOCXThumb.md#function-cfound)**(bool found) |
+| void | **[cSetPos](classcom.radaee.master.DOCXThumb#function-csetpos)**(double vx, double vy) |
+| void | **[cDetachBmp](classcom.radaee.master.DOCXThumb#function-cdetachbmp)**(WriteableBitmap bmp) |
+| void | **[cAttachBmp](classcom.radaee.master.DOCXThumb#function-cattachbmp)**(WriteableBitmap bmp, byte[] data) |
+| void | **[cFound](classcom.radaee.master.DOCXThumb#function-cfound)**(bool found) |
 
 ## Public Functions Documentation
 
@@ -91,7 +91,7 @@ void cSetPos(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](Classes/interfaceRDDLib.reader.IContentListener.md#function-csetpos)
+**Reimplements**: [RDDLib::reader::IContentListener::cSetPos](interfaceRDDLib.reader.IContentListener#function-csetpos)
 
 
 ### function cDetachBmp
@@ -122,7 +122,7 @@ void cFound(
 ```
 
 
-**Reimplements**: [RDDLib::reader::IContentListener::cFound](Classes/interfaceRDDLib.reader.IContentListener.md#function-cfound)
+**Reimplements**: [RDDLib::reader::IContentListener::cFound](interfaceRDDLib.reader.IContentListener#function-cfound)
 
 
 -------------------------------

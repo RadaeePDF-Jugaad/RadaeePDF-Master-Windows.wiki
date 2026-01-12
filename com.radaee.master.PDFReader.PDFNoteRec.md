@@ -13,8 +13,8 @@ title: com.radaee.master.PDFReader.PDFNoteRec
 
 |                | Name           |
 | -------------- | -------------- |
-| long | **[vpage](Classes/structcom.radaee.master.PDFReader.PDFNoteRec.md#variable-vpage)**  |
-| int | **[index](Classes/structcom.radaee.master.PDFReader.PDFNoteRec.md#variable-index)**  |
+| long | **[vpage](structcom.radaee.master.PDFReader.PDFNoteRec#variable-vpage)**  |
+| int | **[index](structcom.radaee.master.PDFReader.PDFNoteRec#variable-index)**  |
 
 ## Public Attributes Documentation
 

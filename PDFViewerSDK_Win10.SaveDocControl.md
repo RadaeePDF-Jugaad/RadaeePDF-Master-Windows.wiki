@@ -15,16 +15,16 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnCloseSaveDialogHandler](Namespaces/namespacePDFViewerSDK__Win10.md#function-onclosesavedialoghandler) | **[onSaveDialogClose](Classes/classPDFViewerSDK__Win10.SaveDocControl.md#event-onsavedialogclose)**() |
+| [OnCloseSaveDialogHandler](namespacePDFViewerSDK__Win10#function-onclosesavedialoghandler) | **[onSaveDialogClose](classPDFViewerSDK__Win10.SaveDocControl#event-onsavedialogclose)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SaveDocControl](Classes/classPDFViewerSDK__Win10.SaveDocControl.md#function-savedoccontrol)**() |
-| void | **[dismiss](Classes/classPDFViewerSDK__Win10.SaveDocControl.md#function-dismiss)**() |
-| void | **[show](Classes/classPDFViewerSDK__Win10.SaveDocControl.md#function-show)**() |
-| bool | **[isShown](Classes/classPDFViewerSDK__Win10.SaveDocControl.md#function-isshown)**() |
+| | **[SaveDocControl](classPDFViewerSDK__Win10.SaveDocControl#function-savedoccontrol)**() |
+| void | **[dismiss](classPDFViewerSDK__Win10.SaveDocControl#function-dismiss)**() |
+| void | **[show](classPDFViewerSDK__Win10.SaveDocControl#function-show)**() |
+| bool | **[isShown](classPDFViewerSDK__Win10.SaveDocControl#function-isshown)**() |
 
 ## Public Events Documentation
 

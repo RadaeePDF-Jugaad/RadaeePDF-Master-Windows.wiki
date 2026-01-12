@@ -16,8 +16,8 @@ title: RDDLib.docxv.CRDVThread.QUEUE_NODE
 
 |                | Name           |
 | -------------- | -------------- |
-| unsigned int | **[mid](Classes/structRDDLib.docxv.CRDVThread.QUEUE__NODE.md#variable-mid)**  |
-| void * | **[para1](Classes/structRDDLib.docxv.CRDVThread.QUEUE__NODE.md#variable-para1)**  |
+| unsigned int | **[mid](structRDDLib.docxv.CRDVThread.QUEUE__NODE#variable-mid)**  |
+| void * | **[para1](structRDDLib.docxv.CRDVThread.QUEUE__NODE#variable-para1)**  |
 
 ## Public Attributes Documentation
 

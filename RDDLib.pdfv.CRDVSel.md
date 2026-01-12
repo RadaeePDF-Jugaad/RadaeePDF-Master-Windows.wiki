@@ -17,29 +17,29 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDVSel](Classes/classRDDLib.pdfv.CRDVSel.md#function-crdvsel)**(PDFDoc ^ doc, int pageno, double offx, double offy) |
-| void | **[Clear](Classes/classRDDLib.pdfv.CRDVSel.md#function-clear)**() |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](Classes/classRDDLib.pdfv.CRDVSel.md#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
-| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](Classes/classRDDLib.pdfv.CRDVSel.md#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
-| int | **[GetPageNo](Classes/classRDDLib.pdfv.CRDVSel.md#function-getpageno)**() |
-| void | **[SetSel](Classes/classRDDLib.pdfv.CRDVSel.md#function-setsel)**(float x1, float y1, float x2, float y2) |
-| bool | **[SetSelMarkup](Classes/classRDDLib.pdfv.CRDVSel.md#function-setselmarkup)**(unsigned int color, int type) |
-| bool | **[EsaseSel](Classes/classRDDLib.pdfv.CRDVSel.md#function-esasesel)**() |
-| String | **[GetSelString](Classes/classRDDLib.pdfv.CRDVSel.md#function-getselstring)**() |
+| | **[CRDVSel](classRDDLib.pdfv.CRDVSel#function-crdvsel)**(PDFDoc ^ doc, int pageno, double offx, double offy) |
+| void | **[Clear](classRDDLib.pdfv.CRDVSel#function-clear)**() |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect1](classRDDLib.pdfv.CRDVSel#function-getrect1)**(float scale, float page_height, float orgx, float orgy) |
+| [RDRect](RDDLib.comm.RDRect) | **[GetRect2](classRDDLib.pdfv.CRDVSel#function-getrect2)**(float scale, float page_height, float orgx, float orgy) |
+| int | **[GetPageNo](classRDDLib.pdfv.CRDVSel#function-getpageno)**() |
+| void | **[SetSel](classRDDLib.pdfv.CRDVSel#function-setsel)**(float x1, float y1, float x2, float y2) |
+| bool | **[SetSelMarkup](classRDDLib.pdfv.CRDVSel#function-setselmarkup)**(unsigned int color, int type) |
+| bool | **[EsaseSel](classRDDLib.pdfv.CRDVSel#function-esasesel)**() |
+| String | **[GetSelString](classRDDLib.pdfv.CRDVSel#function-getselstring)**() |
 | void | **[DrawSel](RDDLib.pdfv.CRDVPage) * page) |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[m_pageno](Classes/classRDDLib.pdfv.CRDVSel.md#variable-m-pageno)**  |
-| double | **[m_offx](Classes/classRDDLib.pdfv.CRDVSel.md#variable-m-offx)**  |
-| double | **[m_offy](Classes/classRDDLib.pdfv.CRDVSel.md#variable-m-offy)**  |
-| PDFPage | **[m_page](Classes/classRDDLib.pdfv.CRDVSel.md#variable-m-page)**  |
-| int | **[m_index1](Classes/classRDDLib.pdfv.CRDVSel.md#variable-m-index1)**  |
-| int | **[m_index2](Classes/classRDDLib.pdfv.CRDVSel.md#variable-m-index2)**  |
-| bool | **[m_ok](Classes/classRDDLib.pdfv.CRDVSel.md#variable-m-ok)**  |
-| bool | **[m_swiped](Classes/classRDDLib.pdfv.CRDVSel.md#variable-m-swiped)**  |
+| int | **[m_pageno](classRDDLib.pdfv.CRDVSel#variable-m-pageno)**  |
+| double | **[m_offx](classRDDLib.pdfv.CRDVSel#variable-m-offx)**  |
+| double | **[m_offy](classRDDLib.pdfv.CRDVSel#variable-m-offy)**  |
+| PDFPage | **[m_page](classRDDLib.pdfv.CRDVSel#variable-m-page)**  |
+| int | **[m_index1](classRDDLib.pdfv.CRDVSel#variable-m-index1)**  |
+| int | **[m_index2](classRDDLib.pdfv.CRDVSel#variable-m-index2)**  |
+| bool | **[m_ok](classRDDLib.pdfv.CRDVSel#variable-m-ok)**  |
+| bool | **[m_swiped](classRDDLib.pdfv.CRDVSel#variable-m-swiped)**  |
 
 ## Public Functions Documentation
 

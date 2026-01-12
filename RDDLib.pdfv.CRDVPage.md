@@ -17,13 +17,13 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[free_blks](Classes/classRDDLib.pdfv.CRDVPage.md#function-free-blks)**() |
-| void | **[free_blks_zoom](Classes/classRDDLib.pdfv.CRDVPage.md#function-free-blks-zoom)**() |
-| | **[CRDVPage](Classes/classRDDLib.pdfv.CRDVPage.md#function-crdvpage)**() |
-| void | **[init](Classes/classRDDLib.pdfv.CRDVPage.md#function-init)**(PDFDoc ^ doc, int pageno) |
-| void | **[ui_layout](Classes/classRDDLib.pdfv.CRDVPage.md#function-ui-layout)**(double x, double y, double scale) |
-| void | **[ui_alloc](Classes/classRDDLib.pdfv.CRDVPage.md#function-ui-alloc)**() |
-| void | **[ui_set_dirty](Classes/classRDDLib.pdfv.CRDVPage.md#function-ui-set-dirty)**() |
+| void | **[free_blks](classRDDLib.pdfv.CRDVPage#function-free-blks)**() |
+| void | **[free_blks_zoom](classRDDLib.pdfv.CRDVPage#function-free-blks-zoom)**() |
+| | **[CRDVPage](classRDDLib.pdfv.CRDVPage#function-crdvpage)**() |
+| void | **[init](classRDDLib.pdfv.CRDVPage#function-init)**(PDFDoc ^ doc, int pageno) |
+| void | **[ui_layout](classRDDLib.pdfv.CRDVPage#function-ui-layout)**(double x, double y, double scale) |
+| void | **[ui_alloc](classRDDLib.pdfv.CRDVPage#function-ui-alloc)**() |
+| void | **[ui_set_dirty](classRDDLib.pdfv.CRDVPage#function-ui-set-dirty)**() |
 | void | **[ui_draw_pno](RDDLib.pdfv.IVCallback)^ canvas) |
 | void | **[ui_end_pno](RDDLib.pdfv.IVCallback)^ canvas) |
 | void | **[ui_draw](RDDLib.pdfv.CRDVThread) & thread, int orgx, int orgy, int w, int h) |
@@ -31,44 +31,44 @@ inner class
 | void | **[ui_end](RDDLib.pdfv.CRDVThread) & thread) |
 | void | **[ui_end_zoom](RDDLib.pdfv.CRDVThread) & thread) |
 | void | **[ui_zoom_start](RDDLib.pdfv.CRDVThread) & thread) |
-| int | **[GetPageNo](Classes/classRDDLib.pdfv.CRDVPage.md#function-getpageno)**() |
-| int | **[GetLeft](Classes/classRDDLib.pdfv.CRDVPage.md#function-getleft)**() |
-| int | **[GetTop](Classes/classRDDLib.pdfv.CRDVPage.md#function-gettop)**() |
-| int | **[GetRight](Classes/classRDDLib.pdfv.CRDVPage.md#function-getright)**() |
-| int | **[GetBottom](Classes/classRDDLib.pdfv.CRDVPage.md#function-getbottom)**() |
-| int | **[GetWidth](Classes/classRDDLib.pdfv.CRDVPage.md#function-getwidth)**() |
-| int | **[GetHeight](Classes/classRDDLib.pdfv.CRDVPage.md#function-getheight)**() |
-| double | **[GetPDFX](Classes/classRDDLib.pdfv.CRDVPage.md#function-getpdfx)**(double vx) |
-| double | **[GetPDFY](Classes/classRDDLib.pdfv.CRDVPage.md#function-getpdfy)**(double vy) |
-| double | **[ToPDFX](Classes/classRDDLib.pdfv.CRDVPage.md#function-topdfx)**(double x, double scrollx)<br>map x position in view to PDF coordinate  |
-| double | **[ToPDFY](Classes/classRDDLib.pdfv.CRDVPage.md#function-topdfy)**(double y, double scrolly)<br>map y position in view to PDF coordinate  |
-| double | **[ToDIBX](Classes/classRDDLib.pdfv.CRDVPage.md#function-todibx)**(double x)<br>map x to DIB coordinate  |
-| double | **[ToDIBY](Classes/classRDDLib.pdfv.CRDVPage.md#function-todiby)**(double y)<br>map y to DIB coordinate  |
-| double | **[GetVX](Classes/classRDDLib.pdfv.CRDVPage.md#function-getvx)**(double pdfx) |
-| double | **[GetVY](Classes/classRDDLib.pdfv.CRDVPage.md#function-getvy)**(double pdfy) |
-| double | **[GetScale](Classes/classRDDLib.pdfv.CRDVPage.md#function-getscale)**() |
-| double | **[ToPDFSize](Classes/classRDDLib.pdfv.CRDVPage.md#function-topdfsize)**(double val) |
-| RDMatrix | **[CreateInvertMatrix](Classes/classRDDLib.pdfv.CRDVPage.md#function-createinvertmatrix)**(double scrollx, double scrolly) |
+| int | **[GetPageNo](classRDDLib.pdfv.CRDVPage#function-getpageno)**() |
+| int | **[GetLeft](classRDDLib.pdfv.CRDVPage#function-getleft)**() |
+| int | **[GetTop](classRDDLib.pdfv.CRDVPage#function-gettop)**() |
+| int | **[GetRight](classRDDLib.pdfv.CRDVPage#function-getright)**() |
+| int | **[GetBottom](classRDDLib.pdfv.CRDVPage#function-getbottom)**() |
+| int | **[GetWidth](classRDDLib.pdfv.CRDVPage#function-getwidth)**() |
+| int | **[GetHeight](classRDDLib.pdfv.CRDVPage#function-getheight)**() |
+| double | **[GetPDFX](classRDDLib.pdfv.CRDVPage#function-getpdfx)**(double vx) |
+| double | **[GetPDFY](classRDDLib.pdfv.CRDVPage#function-getpdfy)**(double vy) |
+| double | **[ToPDFX](classRDDLib.pdfv.CRDVPage#function-topdfx)**(double x, double scrollx)<br>map x position in view to PDF coordinate  |
+| double | **[ToPDFY](classRDDLib.pdfv.CRDVPage#function-topdfy)**(double y, double scrolly)<br>map y position in view to PDF coordinate  |
+| double | **[ToDIBX](classRDDLib.pdfv.CRDVPage#function-todibx)**(double x)<br>map x to DIB coordinate  |
+| double | **[ToDIBY](classRDDLib.pdfv.CRDVPage#function-todiby)**(double y)<br>map y to DIB coordinate  |
+| double | **[GetVX](classRDDLib.pdfv.CRDVPage#function-getvx)**(double pdfx) |
+| double | **[GetVY](classRDDLib.pdfv.CRDVPage#function-getvy)**(double pdfy) |
+| double | **[GetScale](classRDDLib.pdfv.CRDVPage#function-getscale)**() |
+| double | **[ToPDFSize](classRDDLib.pdfv.CRDVPage#function-topdfsize)**(double val) |
+| RDMatrix | **[CreateInvertMatrix](classRDDLib.pdfv.CRDVPage#function-createinvertmatrix)**(double scrollx, double scrolly) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| PDFDoc | **[m_doc](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-doc)**  |
-| int | **[m_pageno](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-pageno)**  |
-| double | **[m_left](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-left)**  |
-| double | **[m_top](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-top)**  |
-| double | **[m_right](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-right)**  |
-| double | **[m_bottom](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-bottom)**  |
-| double | **[m_pw](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-pw)**  |
-| double | **[m_ph](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-ph)**  |
-| double | **[m_scale](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-scale)**  |
-| bool | **[m_dirty](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-dirty)**  |
-| [CRDVBlk](RDDLib.pdfv.CRDVBlk) ** | **[m_blks](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-blks)**  |
-| int | **[m_blks_cnt](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-blks-cnt)**  |
-| [CRDVBlk](RDDLib.pdfv.CRDVBlk) ** | **[m_blks_zoom](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-blks-zoom)**  |
-| int | **[m_blks_zoom_cnt](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-blks-zoom-cnt)**  |
-| TextBlock | **[m_pno](Classes/classRDDLib.pdfv.CRDVPage.md#variable-m-pno)**  |
+| PDFDoc | **[m_doc](classRDDLib.pdfv.CRDVPage#variable-m-doc)**  |
+| int | **[m_pageno](classRDDLib.pdfv.CRDVPage#variable-m-pageno)**  |
+| double | **[m_left](classRDDLib.pdfv.CRDVPage#variable-m-left)**  |
+| double | **[m_top](classRDDLib.pdfv.CRDVPage#variable-m-top)**  |
+| double | **[m_right](classRDDLib.pdfv.CRDVPage#variable-m-right)**  |
+| double | **[m_bottom](classRDDLib.pdfv.CRDVPage#variable-m-bottom)**  |
+| double | **[m_pw](classRDDLib.pdfv.CRDVPage#variable-m-pw)**  |
+| double | **[m_ph](classRDDLib.pdfv.CRDVPage#variable-m-ph)**  |
+| double | **[m_scale](classRDDLib.pdfv.CRDVPage#variable-m-scale)**  |
+| bool | **[m_dirty](classRDDLib.pdfv.CRDVPage#variable-m-dirty)**  |
+| [CRDVBlk](RDDLib.pdfv.CRDVBlk) ** | **[m_blks](classRDDLib.pdfv.CRDVPage#variable-m-blks)**  |
+| int | **[m_blks_cnt](classRDDLib.pdfv.CRDVPage#variable-m-blks-cnt)**  |
+| [CRDVBlk](RDDLib.pdfv.CRDVBlk) ** | **[m_blks_zoom](classRDDLib.pdfv.CRDVPage#variable-m-blks-zoom)**  |
+| int | **[m_blks_zoom_cnt](classRDDLib.pdfv.CRDVPage#variable-m-blks-zoom-cnt)**  |
+| TextBlock | **[m_pno](classRDDLib.pdfv.CRDVPage#variable-m-pno)**  |
 
 ## Public Functions Documentation
 

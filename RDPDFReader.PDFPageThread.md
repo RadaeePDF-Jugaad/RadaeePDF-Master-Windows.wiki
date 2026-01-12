@@ -13,9 +13,9 @@ title: RDPDFReader.PDFPageThread
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PDFPageThread](Classes/classRDPDFReader.PDFPageThread.md#function-pdfpagethread)**() |
+| | **[PDFPageThread](classRDPDFReader.PDFPageThread#function-pdfpagethread)**() |
 | bool | **[create](RDPDFReader.PDFPageUIHandler) hand) |
-| void | **[destroy](Classes/classRDPDFReader.PDFPageThread.md#function-destroy)**() |
+| void | **[destroy](classRDPDFReader.PDFPageThread#function-destroy)**() |
 | void | **[start_render](RDPDFReader.UIPageItem) page) |
 | void | **[end_render](RDPDFReader.UIPageItem) page) |
 
@@ -23,7 +23,7 @@ title: RDPDFReader.PDFPageThread
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[onRun](Classes/classRDPDFReader.PDFPageThread.md#function-onrun)**(object obj) |
+| void | **[onRun](classRDPDFReader.PDFPageThread#function-onrun)**(object obj) |
 
 ## Public Functions Documentation
 

@@ -16,11 +16,11 @@ Inherits from IPDFJSDelegate
 |                | Name           |
 | -------------- | -------------- |
 | | **[PDFJSDelegateInner](RDDLib.pdf.PDFJSDelegate) ^ del) |
-| virtual void | **[OnConsole](Classes/classRDDLib.pdf.sealed.PDFJSDelegateInner.md#function-onconsole)**(int cmd, const char * para) |
-| virtual int | **[OnAlert](Classes/classRDDLib.pdf.sealed.PDFJSDelegateInner.md#function-onalert)**(int btn, const char * msg, const char * title) |
-| virtual bool | **[OnDocClose](Classes/classRDDLib.pdf.sealed.PDFJSDelegateInner.md#function-ondocclose)**() |
-| virtual char * | **[OnTmpFile](Classes/classRDDLib.pdf.sealed.PDFJSDelegateInner.md#function-ontmpfile)**() |
-| virtual void | **[OnUncaughtException](Classes/classRDDLib.pdf.sealed.PDFJSDelegateInner.md#function-onuncaughtexception)**(int code, const char * msg) |
+| virtual void | **[OnConsole](classRDDLib.pdf.sealed.PDFJSDelegateInner#function-onconsole)**(int cmd, const char * para) |
+| virtual int | **[OnAlert](classRDDLib.pdf.sealed.PDFJSDelegateInner#function-onalert)**(int btn, const char * msg, const char * title) |
+| virtual bool | **[OnDocClose](classRDDLib.pdf.sealed.PDFJSDelegateInner#function-ondocclose)**() |
+| virtual char * | **[OnTmpFile](classRDDLib.pdf.sealed.PDFJSDelegateInner#function-ontmpfile)**() |
+| virtual void | **[OnUncaughtException](classRDDLib.pdf.sealed.PDFJSDelegateInner#function-onuncaughtexception)**(int code, const char * msg) |
 
 ## Public Functions Documentation
 

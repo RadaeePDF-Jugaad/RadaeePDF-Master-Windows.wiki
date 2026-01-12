@@ -32,8 +32,8 @@ title: RDDLib.docxv
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[utf16_cpy](Namespaces/namespaceRDDLib.docxv.md#function-utf16-cpy)**(wchar_t * sDst, const wchar_t * sSrc) |
-| void | **[utf16_from_i32](Namespaces/namespaceRDDLib.docxv.md#function-utf16-from-i32)**(wchar_t * sVal, int iVal) |
+| void | **[utf16_cpy](namespaceRDDLib.docxv#function-utf16-cpy)**(wchar_t * sDst, const wchar_t * sSrc) |
+| void | **[utf16_from_i32](namespaceRDDLib.docxv#function-utf16-from-i32)**(wchar_t * sVal, int iVal) |
 
 
 ## Functions Documentation

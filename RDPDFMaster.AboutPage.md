@@ -16,13 +16,13 @@ Inherits from Page
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[AboutPage](Classes/classRDPDFMaster.AboutPage.md#function-aboutpage)**() |
+| | **[AboutPage](classRDPDFMaster.AboutPage#function-aboutpage)**() |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| override void | **[OnNavigatedTo](Classes/classRDPDFMaster.AboutPage.md#function-onnavigatedto)**(NavigationEventArgs e) |
+| override void | **[OnNavigatedTo](classRDPDFMaster.AboutPage#function-onnavigatedto)**(NavigationEventArgs e) |
 
 ## Public Functions Documentation
 

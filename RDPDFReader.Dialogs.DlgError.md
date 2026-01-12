@@ -15,13 +15,13 @@ Inherits from ContentDialog
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DlgError](Classes/classRDPDFReader.Dialogs.DlgError.md#function-dlgerror)**() |
+| | **[DlgError](classRDPDFReader.Dialogs.DlgError#function-dlgerror)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| String | **[m_msg](Classes/classRDPDFReader.Dialogs.DlgError.md#variable-m-msg)**  |
+| String | **[m_msg](classRDPDFReader.Dialogs.DlgError#variable-m-msg)**  |
 
 ## Public Functions Documentation
 

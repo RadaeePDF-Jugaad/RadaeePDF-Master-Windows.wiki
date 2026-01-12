@@ -15,10 +15,10 @@ Inherits from Button
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UILHeadButton](Classes/classRDPDFReader.annotui.UILHeadButton.md#function-uilheadbutton)**() |
-| int | **[getHead](Classes/classRDPDFReader.annotui.UILHeadButton.md#function-gethead)**() |
-| void | **[setHead](Classes/classRDPDFReader.annotui.UILHeadButton.md#function-sethead)**(int head) |
-| void | **[init](Classes/classRDPDFReader.annotui.UILHeadButton.md#function-init)**(RelativePanel root) |
+| | **[UILHeadButton](classRDPDFReader.annotui.UILHeadButton#function-uilheadbutton)**() |
+| int | **[getHead](classRDPDFReader.annotui.UILHeadButton#function-gethead)**() |
+| void | **[setHead](classRDPDFReader.annotui.UILHeadButton#function-sethead)**(int head) |
+| void | **[init](classRDPDFReader.annotui.UILHeadButton#function-init)**(RelativePanel root) |
 
 ## Public Functions Documentation
 

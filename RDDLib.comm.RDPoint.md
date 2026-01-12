@@ -16,8 +16,8 @@ title: RDDLib.comm.RDPoint
 
 |                | Name           |
 | -------------- | -------------- |
-| float | **[x](Classes/structRDDLib.comm.RDPoint.md#variable-x)**  |
-| float | **[y](Classes/structRDDLib.comm.RDPoint.md#variable-y)**  |
+| float | **[x](structRDDLib.comm.RDPoint#variable-x)**  |
+| float | **[y](structRDDLib.comm.RDPoint#variable-y)**  |
 
 ## Public Attributes Documentation
 

@@ -15,15 +15,15 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnViewModeSelectedHandler](Namespaces/namespaceRDPDFSetting.ui.md#function-onviewmodeselectedhandler) | **[OnViewModeSelected](Classes/classRDPDFSetting.ui.SettingsControl.md#event-onviewmodeselected)**() |
+| [OnViewModeSelectedHandler](namespaceRDPDFSetting.ui#function-onviewmodeselectedhandler) | **[OnViewModeSelected](classRDPDFSetting.ui.SettingsControl#event-onviewmodeselected)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SettingsControl](Classes/classRDPDFSetting.ui.SettingsControl.md#function-settingscontrol)**() |
-| void | **[show](Classes/classRDPDFSetting.ui.SettingsControl.md#function-show)**() |
-| void | **[dismiss](Classes/classRDPDFSetting.ui.SettingsControl.md#function-dismiss)**() |
+| | **[SettingsControl](classRDPDFSetting.ui.SettingsControl#function-settingscontrol)**() |
+| void | **[show](classRDPDFSetting.ui.SettingsControl#function-show)**() |
+| void | **[dismiss](classRDPDFSetting.ui.SettingsControl#function-dismiss)**() |
 
 ## Public Events Documentation
 

@@ -16,10 +16,10 @@ title: PDF_RECT
 
 |                | Name           |
 | -------------- | -------------- |
-| float | **[left](Classes/structPDF__RECT.md#variable-left)**  |
-| float | **[top](Classes/structPDF__RECT.md#variable-top)**  |
-| float | **[right](Classes/structPDF__RECT.md#variable-right)**  |
-| float | **[bottom](Classes/structPDF__RECT.md#variable-bottom)**  |
+| float | **[left](structPDF__RECT#variable-left)**  |
+| float | **[top](structPDF__RECT#variable-top)**  |
+| float | **[right](structPDF__RECT#variable-right)**  |
+| float | **[bottom](structPDF__RECT#variable-bottom)**  |
 
 ## Public Attributes Documentation
 

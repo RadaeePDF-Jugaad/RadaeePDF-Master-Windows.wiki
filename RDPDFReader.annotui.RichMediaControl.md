@@ -15,14 +15,14 @@ Inherits from UserControl
 
 |                | Name           |
 | -------------- | -------------- |
-| [OnRichmediaControlButtonClickHandler](Namespaces/namespaceRDPDFReader.annotui.md#function-onrichmediacontrolbuttonclickhandler) | **[OnButtonClick](Classes/classRDPDFReader.annotui.RichMediaControl.md#event-onbuttonclick)**() |
+| [OnRichmediaControlButtonClickHandler](namespaceRDPDFReader.annotui#function-onrichmediacontrolbuttonclickhandler) | **[OnButtonClick](classRDPDFReader.annotui.RichMediaControl#event-onbuttonclick)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RichMediaControl](Classes/classRDPDFReader.annotui.RichMediaControl.md#function-richmediacontrol)**() |
-| MediaElement | **[getPlayer](Classes/classRDPDFReader.annotui.RichMediaControl.md#function-getplayer)**() |
+| | **[RichMediaControl](classRDPDFReader.annotui.RichMediaControl#function-richmediacontrol)**() |
+| MediaElement | **[getPlayer](classRDPDFReader.annotui.RichMediaControl#function-getplayer)**() |
 
 ## Public Events Documentation
 

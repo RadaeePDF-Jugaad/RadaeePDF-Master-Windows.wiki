@@ -18,7 +18,7 @@ Inherited by [RDDOCXReader.DOCXReaderPage](RDPDFReader.PDFReaderPage)
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[OnPageSelected](Classes/interfaceRDDLib.reader.IThumbListener.md#function-onpageselected)**(int pageno) |
+| void | **[OnPageSelected](interfaceRDDLib.reader.IThumbListener#function-onpageselected)**(int pageno) |
 
 ## Public Functions Documentation
 
@@ -31,7 +31,7 @@ void OnPageSelected(
 ```
 
 
-**Reimplemented by**: [RDDOCXReader::DOCXReaderPage::OnPageSelected](Classes/classRDDOCXReader.DOCXReaderPage.md#function-onpageselected), [RDPDFReader::PDFReaderPage::OnPageSelected](Classes/classRDPDFReader.PDFReaderPage.md#function-onpageselected)
+**Reimplemented by**: [RDDOCXReader::DOCXReaderPage::OnPageSelected](classRDDOCXReader.DOCXReaderPage#function-onpageselected), [RDPDFReader::PDFReaderPage::OnPageSelected](classRDPDFReader.PDFReaderPage#function-onpageselected)
 
 
 -------------------------------

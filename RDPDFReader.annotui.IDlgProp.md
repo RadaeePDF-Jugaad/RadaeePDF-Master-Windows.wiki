@@ -15,7 +15,7 @@ Inherited by [RDPDFReader.annotui.DlgPropComm](RDPDFReader.annotui.DlgPropMarkup
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[updateAnnot](Classes/interfaceRDPDFReader.annotui.IDlgProp.md#function-updateannot)**() |
+| void | **[updateAnnot](interfaceRDPDFReader.annotui.IDlgProp#function-updateannot)**() |
 
 ## Public Functions Documentation
 
@@ -26,7 +26,7 @@ void updateAnnot()
 ```
 
 
-**Reimplemented by**: [RDPDFReader::annotui::DlgPropComm::updateAnnot](Classes/classRDPDFReader.annotui.DlgPropComm.md#function-updateannot), [RDPDFReader::annotui::DlgPropIcon::updateAnnot](Classes/classRDPDFReader.annotui.DlgPropIcon.md#function-updateannot), [RDPDFReader::annotui::DlgPropLine::updateAnnot](Classes/classRDPDFReader.annotui.DlgPropLine.md#function-updateannot), [RDPDFReader::annotui::DlgPropMarkup::updateAnnot](Classes/classRDPDFReader.annotui.DlgPropMarkup.md#function-updateannot)
+**Reimplemented by**: [RDPDFReader::annotui::DlgPropComm::updateAnnot](classRDPDFReader.annotui.DlgPropComm#function-updateannot), [RDPDFReader::annotui::DlgPropIcon::updateAnnot](classRDPDFReader.annotui.DlgPropIcon#function-updateannot), [RDPDFReader::annotui::DlgPropLine::updateAnnot](classRDPDFReader.annotui.DlgPropLine#function-updateannot), [RDPDFReader::annotui::DlgPropMarkup::updateAnnot](classRDPDFReader.annotui.DlgPropMarkup#function-updateannot)
 
 
 -------------------------------

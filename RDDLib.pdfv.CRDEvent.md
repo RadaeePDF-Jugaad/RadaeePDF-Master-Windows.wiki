@@ -17,17 +17,17 @@ inner class
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRDEvent](Classes/classRDDLib.pdfv.CRDEvent.md#function-crdevent)**() |
-| | **[~CRDEvent](Classes/classRDDLib.pdfv.CRDEvent.md#function-~crdevent)**() |
-| void | **[reset](Classes/classRDDLib.pdfv.CRDEvent.md#function-reset)**() |
-| void | **[notify](Classes/classRDDLib.pdfv.CRDEvent.md#function-notify)**() |
-| void | **[wait](Classes/classRDDLib.pdfv.CRDEvent.md#function-wait)**() |
+| | **[CRDEvent](classRDDLib.pdfv.CRDEvent#function-crdevent)**() |
+| | **[~CRDEvent](classRDDLib.pdfv.CRDEvent#function-~crdevent)**() |
+| void | **[reset](classRDDLib.pdfv.CRDEvent#function-reset)**() |
+| void | **[notify](classRDDLib.pdfv.CRDEvent#function-notify)**() |
+| void | **[wait](classRDDLib.pdfv.CRDEvent#function-wait)**() |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| HANDLE | **[m_event](Classes/classRDDLib.pdfv.CRDEvent.md#variable-m-event)**  |
+| HANDLE | **[m_event](classRDDLib.pdfv.CRDEvent#variable-m-event)**  |
 
 ## Public Functions Documentation
 
