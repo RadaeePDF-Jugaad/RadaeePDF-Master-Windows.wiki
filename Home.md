@@ -1,6 +1,6 @@
-# RadaeePDF SDK - Windows Documentation
+# RadaeePDF Master Windows SDK Documentation
 
-Welcome to the **RadaeePDF SDK** documentation for Windows (UWP).
+Welcome to the **RadaeePDF Master Windows SDK** documentation.
 
 ## 📚 Quick Navigation
 
